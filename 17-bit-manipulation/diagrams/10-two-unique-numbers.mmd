@@ -1,0 +1,7 @@
+flowchart TD
+  A[Array of pairs and two singles] --> B[XOR every value]
+  B --> C[The two singles combined]
+  C --> D[Take its lowest set bit]
+  D --> E[Split the array by that bit]
+  E --> F[XOR each side]
+  F --> G[Both singles]

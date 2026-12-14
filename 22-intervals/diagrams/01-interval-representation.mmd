@@ -1,0 +1,5 @@
+flowchart TD
+    A[Write the interval as two numbers] --> B[Compare starts and ends]
+    B --> C[Overlap if the later start is not past the earlier end]
+    C --> D[Sort starts and ends apart]
+    D --> E[Pair them by position for the union]

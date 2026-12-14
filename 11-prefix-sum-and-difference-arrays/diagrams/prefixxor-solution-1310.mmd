@@ -1,0 +1,5 @@
+flowchart TD
+ A["pre[0] = 0"] --> B
+ B["pre[i+1] = pre[i] ^ arr[i]"] --> C
+ C["Query l..r"] --> D
+ D["pre[r+1] ^ pre[l]"]

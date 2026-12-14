@@ -1,0 +1,6 @@
+flowchart TD
+ A["Visit one distinct value x<br/>Check its predecessor"] --> B["Predecessor present: skip x<br/>An earlier value owns this run"]
+ C["Predecessor absent: start at x<br/>Walk its present successors"]
+ D["Across distinct starts<br/>Extensions equal d minus r"]
+ B ~~~ C
+ C --> D

@@ -1,0 +1,10 @@
+graph TD
+    A[A number and a degree] --> B[Floor: one]
+    B --> C[Ceiling: the number]
+    C --> D[Test a middle candidate]
+    D --> E[Raise it to the degree]
+    E --> F{Power within the number?}
+    F -->|yes| G[Keep it and move up]
+    F -->|no| H[Move down]
+    G --> I[The last passing candidate]
+    H --> I

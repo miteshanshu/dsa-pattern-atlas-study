@@ -1,0 +1,10 @@
+flowchart TD
+    A[Graph] --> B[Edge list]
+    A --> C[Table of cells]
+    A --> D[Neighbour list]
+    B --> E[Space: edges]
+    C --> F[Space: n squared]
+    D --> G[Space: entries]
+    E --> H[Lookup: scan]
+    F --> I[Lookup: one cell]
+    G --> J[Lookup: scan a row]

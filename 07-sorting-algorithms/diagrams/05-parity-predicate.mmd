@@ -1,0 +1,7 @@
+flowchart TD
+ A["Processed prefix contains only even values"] --> B["Scan next input value"]
+ B --> C{"Value even?"}
+ C -->|yes| D["Swap with evenEnd; grow even prefix"]
+ C -->|no| E["Keep it in processed odd region"]
+ D --> F["Advance scan"]
+ E --> F

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Endpoints 12 and 4<br/>Both original payloads are needed"] --> B["saved gets old left 12<br/>Array endpoints still 12 and 4"]
+ B --> C["left gets old right 4<br/>Array endpoints now 4 and 4<br/>Old 12 survives only in saved"]
+ C --> D["right gets saved 12<br/>Endpoints now 4 and 12<br/>Then advance the boundaries"]
+ style D fill:#e5f2ed,stroke:#347568

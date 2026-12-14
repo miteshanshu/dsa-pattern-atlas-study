@@ -1,0 +1,6 @@
+flowchart TD
+  A[Every array is already sorted] --> B[The smallest untaken value is an array front]
+  B --> C[One heap of cursors takes each value once]
+  C --> D[Or merge the arrays in pairs, round by round]
+  D --> E[A value is compared once per round]
+  E --> F[Arrays in memory favour the pairs]

@@ -1,0 +1,7 @@
+graph TD
+    A[The divisor to test] --> B[Add the ceilings]
+    B --> C{Sum within budget?}
+    C -->|yes| D[Search lower]
+    C -->|no| E[Search higher]
+    D --> F[The smallest divisor]
+    E --> F

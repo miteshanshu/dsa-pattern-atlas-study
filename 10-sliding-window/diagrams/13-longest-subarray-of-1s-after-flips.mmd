@@ -1,0 +1,6 @@
+flowchart TB
+A["Independent zero flips"] --> B["Range cost = zero count"]
+B --> C["Append right bit"]
+C --> D["Too many zeros? Remove left until affordable"]
+D --> E["Record longest valid range ending here"]
+E --> F["Keep earliest start on equal length"]

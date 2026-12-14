@@ -1,0 +1,8 @@
+flowchart TD
+ N0["Rotated values: 4 5 6 7 0 1 2"] --> N1
+ N1["Keep a minimum in indices 0 to 6"] --> N2
+ N2["Mid 3 value 7 exceeds right value 2"] --> N3
+ N3["Discard through mid; keep 4 to 6"] --> N4
+ N4["Mid 5 value 1: keep 4 to 5"] --> N5
+ N5["Mid 4 value 0: keep 4 to 4"] --> N6
+ N6["Return index 4; minimum value 0"]

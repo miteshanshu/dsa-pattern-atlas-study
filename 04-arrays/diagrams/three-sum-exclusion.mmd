@@ -1,0 +1,8 @@
+flowchart TD
+ A["Fix anchor; consider only strict comparisons here"] --> B["If sum is below target"]
+ B --> C["Even largest current partner is too small"]
+ C --> D["Discard every pair using this left; left++"]
+ D -.-> E["Alternative case: sum is above target"]
+ E --> F["Even smallest current partner is too large"]
+ F --> G["Discard every pair using this right; right--"]
+ G -.-> H["Equality uses separate output-specific logic"]

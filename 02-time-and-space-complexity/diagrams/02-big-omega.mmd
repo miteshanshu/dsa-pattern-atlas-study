@@ -1,0 +1,6 @@
+flowchart TD
+ A["target 1; first 3 reads are 0"] --> B["one unread cell remains"]
+ B --> C["0 means absent"]
+ B --> D["1 means present"]
+ C --> E["must distinguish the final cell"]
+ D --> E

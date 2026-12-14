@@ -1,0 +1,6 @@
+flowchart TD
+ A["State: n numbers, pass from the left"] --> B
+ B["One pass keeps 2, 4, 6 and so on"] --> C
+ C["That is n / 2 numbers, pass from the right"] --> D
+ D["The mirror gives n / 2 + 1 minus it"] --> E
+ E["Double the survivor"]

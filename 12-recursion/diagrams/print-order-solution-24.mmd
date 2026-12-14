@@ -1,0 +1,6 @@
+flowchart TD
+ A["No node or one node: return head"] --> B
+ B["second is head.next"] --> C
+ C["Call on the list after second"] --> D
+ D["Link head to the swapped rest"] --> E
+ E["Point second at head and return it"]

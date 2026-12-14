@@ -1,0 +1,13 @@
+%%{init: {"themeVariables":{"fontSize":"24px"},"flowchart":{"padding":24,"wrappingWidth":320}}}%%
+flowchart TD
+ A["Closed candidates low..high"] --> B["If low exceeds high
+Return minus one"]
+ B --> C["Otherwise read the middle
+low + half the distance"]
+ C --> D["If middle value equals target
+Return its original index"]
+ D --> E["Otherwise discard one side
+Too small: low = middle + 1
+Too large: high = middle - 1"]
+ E --> F["Repeat with fewer candidates
+Every possible match remains"]

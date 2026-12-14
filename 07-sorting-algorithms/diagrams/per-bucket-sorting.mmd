@@ -1,0 +1,5 @@
+flowchart TD
+ A["Local slice: 42, 38, 30"] --> B["Save 38<br/>Shift larger predecessor 42"]
+ B --> C["Sorted prefix: 38, 42<br/>Uninserted: 30"]
+ C --> D["Save 30<br/>Shift 42 and 38 within slice"]
+ D --> E["Sorted slice: 30, 38, 42<br/>Strict shifts keep equal ties stable"]

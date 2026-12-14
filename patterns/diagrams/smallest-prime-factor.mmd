@@ -1,0 +1,6 @@
+flowchart TD
+ A["prepare SPF through 72"] --> B["2 owns even entries<br/>3 fills still-empty multiples"]
+ B --> C["query 72<br/>read 2; residual 36"]
+ C --> D["read 2, then 2<br/>residual 9"]
+ D --> E["read 3, then 3<br/>residual 1"]
+ E --> F["output 2, 2, 2, 3, 3"]

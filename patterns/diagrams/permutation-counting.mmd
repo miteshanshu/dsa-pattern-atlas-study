@@ -1,0 +1,5 @@
+flowchart TD
+ A["5 distinct candidates<br/>Choose 2 ordered roles"] --> B["First role: 5 choices<br/>Prefix count = 5"]
+ B --> C["Second role: 4 unused choices<br/>Prefix count = 5 times 4 = 20"]
+ C --> D["P(5,2) = 20 ordered selections<br/>This is one number, not 20 lists"]
+ D --> E["If order is irrelevant instead:<br/>20 / 2! = 10 committees"]

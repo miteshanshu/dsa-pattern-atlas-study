@@ -1,0 +1,5 @@
+flowchart TD
+  A[A bottom-up walk returns a fact from every subtree] --> B[The node above uses those facts without asking again]
+  B --> C[A height, a range, or a sentinel for failure]
+  C --> D[So the whole tree is checked in one pass]
+  D --> E[Top-down would recheck the same subtree many times]

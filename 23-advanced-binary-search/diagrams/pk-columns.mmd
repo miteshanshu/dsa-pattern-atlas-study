@@ -1,0 +1,8 @@
+graph TD
+    A[Column interval holds a peak] --> B[Halve the columns]
+    B --> C[Scan the middle column for its maximum]
+    C --> D[Compare that row's left and right values]
+    D --> E[Keep the half that must hold a peak]
+    E --> F{One column left?}
+    F -->|no| B
+    F -->|yes| G[Answer that column's maximum]

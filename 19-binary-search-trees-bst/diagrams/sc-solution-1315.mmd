@@ -1,0 +1,4 @@
+flowchart TD
+  A[Carry the parent and the grandparent] --> B[At each node, look two levels up]
+  B --> C[Add the value when that ancestor is even]
+  C --> D[Pass this value down as the parent]

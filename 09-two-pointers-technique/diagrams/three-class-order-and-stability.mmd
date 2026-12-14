@@ -1,0 +1,12 @@
+flowchart TD
+ subgraph A["Scalar categories"]
+ A1["Counts then rewrite"] --> A2["Linear; constant words<br/>payload cannot be reconstructed"]
+ end
+ subgraph B["Unstable permutation allowed"]
+ B1["Low-mid-high partition"] --> B2["Linear; constant words<br/>actual occurrences retained"]
+ end
+ subgraph C["Stable encounter order required"]
+ C1["Count ranges, then scatter originals"] --> C2["Linear; fresh output array<br/>references and order retained"]
+ end
+ A2 ~~~ B1
+ B2 ~~~ C1

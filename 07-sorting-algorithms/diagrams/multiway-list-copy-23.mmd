@@ -1,0 +1,5 @@
+flowchart TD
+ A["Source heads 1, 1, 2<br/>Each node stands for its sorted suffix"] --> B["Remove the minimum source head<br/>Copy its value into a fresh result node"]
+ B --> C["Offer only that node's successor<br/>Never edit an input next pointer"]
+ C --> D["Continue until all sources end<br/>Output 1, 1, 2, 3, 4, 4, 5, 6"]
+ D --> E["New result nodes own their links<br/>Original lists remain unchanged"]

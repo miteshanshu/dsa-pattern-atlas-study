@@ -1,0 +1,5 @@
+flowchart TD
+  A[Put the root in a queue] --> B[Drain one level and count it]
+  B --> C[Push the children of that level]
+  C --> D[Repeat until the queue is empty]
+  D --> E[The number of levels is the depth]

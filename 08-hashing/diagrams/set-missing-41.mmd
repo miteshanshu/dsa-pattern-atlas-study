@@ -1,0 +1,5 @@
+flowchart TD
+ A["Array 3, 4, -1, 1<br/>3 moves to its home index 2"] --> B["Array -1, 4, 3, 1<br/>4 moves to index 3"]
+ B --> C["Array -1, 1, 3, 4<br/>1 moves to index 0"]
+ C --> D["Array 1, -1, 3, 4<br/>Index 1 does not contain 2"]
+ D --> E["Return 2<br/>Input order was changed"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Weights 2, 7, 4, 1, 8, 1<br/>Remove 8 and 7, insert 1"] --> B["Remove 4 and 2<br/>Insert their difference 2"]
+ B --> C["Remove 2 and 1<br/>Insert their difference 1"]
+ C --> D["Remove 1 and 1<br/>Both disappear"]
+ D --> E["One weight 1 remains<br/>Return 1"]

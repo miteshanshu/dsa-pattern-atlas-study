@@ -1,0 +1,5 @@
+flowchart TD
+ A["m appends from empty vector"] --> B["resize copies: 1,2,4,..."]
+ B --> C["geometric total below 2m"]
+ C --> D["plus m writes: linear sequence<br/>work"]
+ D --> E["one resize may still be linear"]

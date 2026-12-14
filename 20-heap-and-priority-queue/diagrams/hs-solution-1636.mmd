@@ -1,0 +1,5 @@
+flowchart TD
+  A[Count every value once] --> B[Collect the distinct values]
+  B --> C[Build a heap that ranks frequent values as larger]
+  C --> D[Extract to the end until one value is left]
+  D --> E[Write each value back out as often as it was counted]

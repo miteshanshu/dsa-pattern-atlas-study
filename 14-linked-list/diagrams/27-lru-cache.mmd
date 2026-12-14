@@ -1,0 +1,7 @@
+flowchart TD
+ A["Cache of two entries"]
+ A --> B["Map finds the node"]
+ B --> C["List keeps recency"]
+ C --> D["Read moves to front"]
+ D --> E["Write evicts the tail"]
+ E --> F["Both constant time"]

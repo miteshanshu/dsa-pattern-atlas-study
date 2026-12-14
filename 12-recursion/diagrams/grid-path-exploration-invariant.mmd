@@ -1,0 +1,6 @@
+flowchart TD
+ A["Claim: a call marks all it can reach"] --> B
+ B["Base: no unmarked land, no work"] --> C
+ C["Mark the cell, then four calls"] --> D
+ D["Each call marks what it can reach"] --> E
+ E["So the region is marked once"]

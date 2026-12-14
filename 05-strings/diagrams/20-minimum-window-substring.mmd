@@ -1,0 +1,13 @@
+flowchart TD
+ A["Target ABC
+Missing copies: 3"] --> B["Expand right
+Update required deficit"]
+ B --> C{"Missing = 0?"}
+ C -->|No| B
+ C -->|Yes| D["Record shorter range
+Before removing left"]
+ D --> E["Remove left unit
+Update its deficit"]
+ E --> F{"Still covered?"}
+ F -->|Yes| D
+ F -->|No| B

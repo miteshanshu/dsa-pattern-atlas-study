@@ -1,0 +1,7 @@
+flowchart TD
+ A["Values with repeats"] --> B["Sort them first"]
+ B --> C["Take a copy"]
+ C --> D["Skip an equal copy before it"]
+ D --> E["Place the value"] --> F
+ F["Undo and try the next"] --> G
+ G["Every different order once"]

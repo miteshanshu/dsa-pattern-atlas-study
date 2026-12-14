@@ -1,0 +1,6 @@
+flowchart TD
+ A["Loop found by the two rates"]
+ A --> B["Find the loop's first node"]
+ B --> C["Walk to the node that points at it"]
+ C --> D["Set that one reference to nothing"]
+ D --> E["The chain ends again"]

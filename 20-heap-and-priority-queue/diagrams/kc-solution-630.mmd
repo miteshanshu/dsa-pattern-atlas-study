@@ -1,0 +1,5 @@
+flowchart TD
+  A[Sort the courses by their last day] --> B[Add each length to a max heap]
+  B --> C[Add the length to the running total]
+  C --> D[When the total passes the last day drop the longest]
+  D --> E[The heap size is the answer]

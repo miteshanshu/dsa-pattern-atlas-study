@@ -1,0 +1,8 @@
+graph TD
+    A[One capacity] --> B[Walk the books in order]
+    B --> C[Add while it fits]
+    C --> D[Open a student when it does not]
+    D --> E[Count of students]
+    E --> F{At most allowed?}
+    F -->|yes| G[Capacity is feasible]
+    F -->|no| H[Capacity is too small]

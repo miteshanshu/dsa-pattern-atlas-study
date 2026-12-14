@@ -1,0 +1,6 @@
+flowchart TD
+ A["Start at the given cell"] --> B
+ B["Mark it as seen"] --> C
+ C["Look at four neighbours"] --> D
+ D["Outside or other value: border"] --> E
+ E["Unseen same value: call for it"]

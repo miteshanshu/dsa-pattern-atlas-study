@@ -1,0 +1,5 @@
+flowchart TD
+  A[Compare the value with the range] --> B[Below the low end means the left subtree is below too]
+  B --> C[So the walk goes right and skips it]
+  C --> D[Above the high end mirrors the rule to the left]
+  D --> E[Inside the range the value is added and both sides are visited]

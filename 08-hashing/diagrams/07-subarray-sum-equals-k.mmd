@@ -1,0 +1,4 @@
+flowchart TD
+ A["Read next value<br/>Advance the prefix boundary"] --> B["Needed earlier prefix value<br/>Current prefix minus target"]
+ B --> C["Add every earlier occurrence<br/>Each is a distinct nonempty start"]
+ C --> D["Record current prefix after lookup<br/>Only now eligible for future ranges"]

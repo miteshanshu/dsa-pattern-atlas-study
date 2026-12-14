@@ -1,0 +1,7 @@
+flowchart TD
+    A[Channels] --> B[Undirected lists]
+    B --> C[Walk from master]
+    C --> D[Distance per server]
+    D --> E[Round trip is twice d]
+    E --> F[Last send below it]
+    F --> G[Latest reply plus one]

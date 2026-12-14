@@ -1,0 +1,11 @@
+flowchart TD
+ A[Save run character and start] --> B[Advance read across full run]
+ B --> C[Write saved character]
+ C --> D{Run count above one?}
+ D -->|No| G[Completed output fits consumed input]
+ D -->|Yes| E[Emit decimal remainders]
+ E --> F[Reverse only emitted digits]
+ F --> G
+ G --> H{Unread input remains?}
+ H -->|Yes| A
+ H -->|No| I[Return encoded prefix length]

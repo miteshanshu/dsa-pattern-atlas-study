@@ -1,0 +1,8 @@
+flowchart TB
+A["Zero positions: 1, 4, 5, 9; budget 2"] --> B["First block includes zeros 1 and 4"]
+B --> C["Candidate [0,5), length 5"]
+C --> D["Next block includes zeros 4 and 5"]
+D --> E["Candidate [2,9), length 7"]
+E --> F["Last block includes zeros 5 and 9"]
+F --> G["Candidate [5,10), length 5"]
+G --> H["Choose [2,9); exclude neighbors 1 and 9"]

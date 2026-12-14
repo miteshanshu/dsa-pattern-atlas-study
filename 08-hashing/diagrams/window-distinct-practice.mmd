@@ -1,0 +1,12 @@
+flowchart TB
+ subgraph A["Easy 219"]
+ a["k is index distance<br/>query previous k positions"]
+ end
+ subgraph B["Medium 2461"]
+ b["k is fixed width<br/>keep sum and frequencies"]
+ end
+ subgraph C["Hard 992"]
+ c["k is distinct budget<br/>subtract at-most counts"]
+ end
+ A ~~~ B
+ B ~~~ C

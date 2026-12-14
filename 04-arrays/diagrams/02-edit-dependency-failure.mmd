@@ -1,0 +1,5 @@
+flowchart TD
+ A["Wrong block insertion<br/>Used: 2, 8, 10<br/>Open two slots at gap 1"] --> B["Copy old index 1 to 3<br/>Then write block 4, 6 early<br/>Index 2 now contains 6"]
+ B --> C["Later read index 2<br/>Original 10 is gone<br/>Result cannot preserve old sequence"]
+ C --> D["Correct: move whole old suffix<br/>from high index down to gap<br/>before copying the external block"]
+ D --> E["Also check source aliasing<br/>An external block must not be<br/>the mutable destination object"]

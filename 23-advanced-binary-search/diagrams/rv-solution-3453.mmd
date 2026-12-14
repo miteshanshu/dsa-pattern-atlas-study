@@ -1,0 +1,11 @@
+graph TD
+    A[Total area of every square] --> B[Half of the total]
+    B --> C[Candidate line in the middle of the range]
+    C --> D[Area below the line]
+    D --> E{At least half?}
+    E -->|no| F[Line rises]
+    E -->|yes| G[Line falls]
+    F --> H{Halvings left?}
+    G --> H
+    H -->|yes| C
+    H -->|no| I[Report the lowest balanced line]

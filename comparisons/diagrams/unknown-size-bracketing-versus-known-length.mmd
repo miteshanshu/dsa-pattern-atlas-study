@@ -1,0 +1,6 @@
+flowchart TD
+A["Known n? Use ordinary binary bounds"] --> B["Hidden n with indexed reads? Discover bracket"]
+ B --> C["Need first duplicate? Use lower bound"]
+ C --> D["Only sequential access? Count prefix traversal"]
+ D --> E["Full validation or copy? Count O(n) setup"]
+ E --> F["Choose from access contract, not algorithm name"]

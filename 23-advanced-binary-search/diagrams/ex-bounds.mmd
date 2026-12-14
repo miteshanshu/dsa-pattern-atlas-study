@@ -1,0 +1,9 @@
+flowchart TD
+    A[A value and a sorted array] --> B[Lower bound: first index at or above]
+    A --> C[Upper bound: first index above]
+    C --> D[One step back is the last at or below]
+    B --> E[Count of values too small]
+    D --> F[Best entry that fits the query]
+    C --> G[Count of values too big]
+    E --> H[Partners between the two bounds]
+    G --> H

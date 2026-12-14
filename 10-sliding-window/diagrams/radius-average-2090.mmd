@@ -1,0 +1,12 @@
+flowchart TD
+ A[Compute width in long
+two times radius plus one] --> B[If width exceeds n
+return all missing markers]
+ B --> C[Otherwise build first sum
+write center k]
+ C --> D[Remove outgoing item
+add incoming item]
+ D --> E[Write truncated mean
+at right minus k]
+ E --> F[Visit each complete center
+boundaries remain missing]

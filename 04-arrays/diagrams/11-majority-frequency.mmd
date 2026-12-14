@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original input [1, 1, 2, 2, 2], threshold 2"] --> B["Read first 1: count 1 is one"]
+ B --> C["Read next 1: count 1 is two, not enough"]
+ C --> D["Read 2, 2: count 2 is two, not enough"]
+ D --> E["Read final 2: count 2 is three"]
+ E --> F["3 > original 5 / 2, return 2"]

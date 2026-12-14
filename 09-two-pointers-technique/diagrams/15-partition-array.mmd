@@ -1,0 +1,8 @@
+flowchart TD
+ A["What does the returned number certify?"]
+ A --> B["ONE OPTION: predicate border<br/>true prefix, false suffix<br/>may equal either endpoint"]
+ A --> C["OR: pivot-final index<br/>one occurrence at sorted rank<br/>exclude only that index"]
+ A --> D["OR: Hoare split<br/>two nonempty ordered sides<br/>NO fixed pivot index"]
+ B ~~~ C
+ C ~~~ D
+ D --> E["Use bounds from THAT contract<br/>Never exchange the return meanings"]

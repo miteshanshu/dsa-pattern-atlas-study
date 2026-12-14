@@ -1,0 +1,8 @@
+flowchart TD
+ A["Choose ONE<br/>contract"] --> B["One head, shape only<br/>Floyd and reset<br/>constant extra space"]
+ A --> C["OR one head, path history<br/>record identities<br/>linear extra space"]
+ A --> D["OR all components<br/>outdegree at most one<br/>global stamps"]
+ A --> E["OR branching graph<br/>different invariant<br/>one next is insufficient"]
+ B ~~~ C
+ C ~~~ D
+ D ~~~ E

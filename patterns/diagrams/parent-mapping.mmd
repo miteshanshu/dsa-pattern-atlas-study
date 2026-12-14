@@ -1,0 +1,4 @@
+flowchart TD
+  A[Map each value to its parent] --> B[Mark every ancestor of one value]
+  B --> C[Walk up from the other]
+  C --> D[The first marked value is shared]

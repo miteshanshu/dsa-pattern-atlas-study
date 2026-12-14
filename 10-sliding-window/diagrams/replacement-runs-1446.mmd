@@ -1,0 +1,6 @@
+flowchart TD
+ A[Read the next lowercase letter] --> B[Compare with previous letter]
+ B --> C[If equal extend the current run]
+ C --> D[Otherwise reset the run to one]
+ D --> E[Save the maximum after either update]
+ E --> F[Return saved best not the final run]

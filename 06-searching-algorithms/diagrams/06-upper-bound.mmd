@@ -1,0 +1,8 @@
+flowchart TD
+ A["Sorted selected range"] --> B["Unknown elements are between low and high"]
+ B --> C["If low equals high, return that boundary"]
+ C --> D["Otherwise read middle inside the range"]
+ D --> E["If value is greater: high becomes middle"]
+ E --> F["Otherwise: low becomes middle plus one"]
+ F --> G["Repeat with a strictly shorter interval"]
+ G --> H["No qualifying value means the to sentinel"]

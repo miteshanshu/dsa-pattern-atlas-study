@@ -1,0 +1,7 @@
+flowchart TD
+ A["Text a b a c a b a"] --> B["Odd radii 1 2 1 4 1 2 1"]
+ B --> C["Centre 3 radius 4 covers positions 0 through 6"]
+ C --> D["Centre 5 mirrors centre 1"]
+ D --> E["Known boundary allows radius 2"]
+ E --> F["Outside comparison stops at text end"]
+ F --> G["Range 0 through 7 is the whole answer"]

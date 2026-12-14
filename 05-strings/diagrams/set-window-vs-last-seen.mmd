@@ -1,0 +1,8 @@
+flowchart TD
+ A[Need distinct contiguous range] --> B{Need exact live membership?}
+ B -->|Yes| C[Set and repeated removal]
+ B -->|No| D{Know latest positions?}
+ D -->|Yes| E[Map and forward jump]
+ D -->|No| C
+ C --> F[Each value enters and leaves once]
+ E --> G[Historical keys stay in map]

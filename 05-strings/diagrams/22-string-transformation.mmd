@@ -1,0 +1,7 @@
+flowchart TD
+ A["Write the legal operation"] --> B["XL to LX; RX to XR?"]
+ B --> C["Match non-X tokens in order"]
+ C --> D["L only left; R only right"]
+ D --> E["Construct a greedy witness"]
+ A --> F["Delete from either string?"]
+ F --> G["Keep competing prefix costs in DP"]

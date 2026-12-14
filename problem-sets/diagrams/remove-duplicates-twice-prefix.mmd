@@ -1,0 +1,7 @@
+flowchart TD
+ A["Input 1 1 1 2 2 3; write 0"] --> B["Keep first two 1 values; write 2"]
+ B --> C["Third 1 equals output at write minus 2; skip"]
+ C --> D["Read first 2; compare output slot 0 containing 1; keep"]
+ D --> E["Read next 2; compare output slot 1 containing 1; keep"]
+ E --> F["Read 3; compare output slot 2 containing 2; keep"]
+ F --> G["Return count 5; prefix 1 1 2 2 3; tail ignored"]

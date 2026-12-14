@@ -1,0 +1,4 @@
+flowchart TD
+  A[Sort the intervals by their left end] --> B[Keep a heap of the right ends]
+  B --> C[If the earliest end is before the new start, reuse that group]
+  C --> D[Otherwise the interval needs a new group]

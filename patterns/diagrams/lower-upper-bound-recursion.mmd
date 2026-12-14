@@ -1,0 +1,6 @@
+flowchart TD
+  A[Start with a range open at both ends] --> B[The left child takes the node as ceiling]
+  B --> C[The right child takes it as floor]
+  C --> D[The range narrows on the way down]
+  D --> E[A value outside it is refused]
+  E --> F[The bounds also answer a range question]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Everything before prev is reversed"]
+ A --> B["prev is its last node"]
+ B --> C["curr is the first unreversed"]
+ C --> D["next is saved before the write"]
+ D --> E["No node is lost"]

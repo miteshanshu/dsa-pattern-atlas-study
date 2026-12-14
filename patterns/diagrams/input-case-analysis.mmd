@@ -1,0 +1,9 @@
+flowchart TD
+ subgraph Cases["Compare input cases, not sequential steps"]
+ B["Best present position<br/>1 test"]
+ C["Uniform present positions<br/>mean 2.5 tests"]
+ D["Last or absent target<br/>4 tests"]
+ B ~~~ C
+ C ~~~ D
+ end
+ D --> E["A different distribution<br/>changes the expectation"]

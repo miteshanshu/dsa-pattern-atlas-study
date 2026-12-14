@@ -1,0 +1,6 @@
+flowchart TD
+ A["Count subarrays with a monotone rule"] --> B
+ B["Add right, update the count"] --> C
+ C["Rule broken? Move left"] --> D
+ D["Add right minus left plus one"] --> E
+ E["Exactly k is atMost k minus atMost k minus one"]

@@ -1,0 +1,6 @@
+flowchart TD
+    A[Lists of neighbours] --> B[Depth-first walk]
+    B --> C[797: add the path at the end]
+    C --> D[Remove it on the way out]
+    B --> E[802: write a verdict]
+    E --> F[Cycle means unsafe]

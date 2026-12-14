@@ -1,0 +1,5 @@
+flowchart TD
+ A["Map: prefix 0 seen once"] --> B
+ B["Add the next value to the prefix"] --> C
+ C["Each earlier equal prefix closes one run"] --> D
+ D["Then record the prefix count"]

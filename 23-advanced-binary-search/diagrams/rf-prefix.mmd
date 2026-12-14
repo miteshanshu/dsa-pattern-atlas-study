@@ -1,0 +1,7 @@
+graph TD
+    A[Sorted values] --> B[Prefix built once]
+    A --> C[Lower bound gives the count below]
+    B --> D[Two entries give the total below]
+    C --> D
+    D --> E[Level times count less total]
+    E --> F{Inside the budget?}

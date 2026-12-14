@@ -1,0 +1,8 @@
+flowchart TD
+ A["Input: -8, -2, -6<br/>Every actual value is negative"] --> B["Wrong seed: maximum 0<br/>No input value exceeds 0"]
+ B --> C["Wrong answer stays 0<br/>It is not even in the input"]
+ C -. "Restart with a real input seed" .-> D["Correct seed: first value -8<br/>Read -2: maximum becomes -2<br/>Read -6: keep -2"]
+ D --> E["Correct maximum is -2<br/>First original index is 1"]
+ style B fill:#fce9e7,stroke:#ca382f
+ style C fill:#fce9e7,stroke:#ca382f
+ style E fill:#e5f2ed,stroke:#347568

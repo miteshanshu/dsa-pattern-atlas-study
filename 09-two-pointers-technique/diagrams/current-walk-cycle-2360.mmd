@@ -1,0 +1,6 @@
+flowchart TD
+ A["Stop a fresh walk<br/>choose ONE outcome"] --> B["Node is -1<br/>terminated<br/>no new cycle"]
+ A --> C["OR stamp below firstTime<br/>merged into old component<br/>no new cycle"]
+ A --> D["OR stamp at least firstTime<br/>current-walk repeat<br/>length = time - stamp + 1"]
+ B ~~~ C
+ C ~~~ D

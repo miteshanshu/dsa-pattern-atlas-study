@@ -1,0 +1,7 @@
+flowchart TD
+ A["caa: a2 b0 c1, unequal 2"] --> B["aaa: a3 b0 c0, unequal 2"]
+ B --> C["Insert b: b reaches quota"]
+ C --> D["Expire a: a reaches quota"]
+ D --> E["aab: unequal zero, first start two"]
+ E --> F["Trace continues: aba also matches"]
+ F --> G["Final bac: a short, c surplus"]

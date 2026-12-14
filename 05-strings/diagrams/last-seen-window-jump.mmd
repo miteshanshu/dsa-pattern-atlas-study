@@ -1,0 +1,7 @@
+flowchart TD
+ A[Read a b b a] --> B[Second b moves left to 2]
+ B --> C[Last a was at 0]
+ C --> D{Is old a inside live range?}
+ D -->|No| E[Keep left at 2]
+ D -->|Yes in general| F[Move after previous position]
+ E --> G[Valid suffix b a]

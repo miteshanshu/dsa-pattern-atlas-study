@@ -1,0 +1,7 @@
+flowchart TD
+ A["A call takes a root"] --> B
+ B["Walk the left spine, count"] --> C
+ C["Walk the right spine, count"] --> D
+ D["Equal: perfect, 2 to h minus 1"] --> E
+ E["Else 1 plus both children"] --> F
+ F["Only one child goes deep"]

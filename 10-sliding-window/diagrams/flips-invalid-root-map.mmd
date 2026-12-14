@@ -1,0 +1,7 @@
+flowchart TB
+A["Choose a contiguous binary range"] --> B["Each original zero needs one independent change"]
+B --> C["Append right; update the exact zero count"]
+C --> D["Over budget: remove left until affordable"]
+D --> E["Record this valid longest range ending here"]
+E --> F["Keep the earlier start on equal lengths"]
+F --> G["For a plan, collect the chosen original zero indices"]

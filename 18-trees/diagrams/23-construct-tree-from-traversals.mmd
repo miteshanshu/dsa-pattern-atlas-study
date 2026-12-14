@@ -1,0 +1,5 @@
+flowchart TD
+  A[Read the root from one traversal] --> B[Find it in the inorder]
+  B --> C[Split into two pieces]
+  C --> D[Build both subtrees]
+  D --> E[One lookup per node]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["exact n = 10^18 - 1<br/>18 decimal digits"] --> B["double conversion rounds<br/>to exactly 10^18"]
+ B --> C["unchecked log estimate: 19"]
+ C --> D["exact n is below<br/>the long threshold 10^18"]
+ D --> E["decrement to 18<br/>both integer bounds hold"]

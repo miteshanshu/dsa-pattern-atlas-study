@@ -1,0 +1,10 @@
+graph TD
+    A[Array, pieces] --> B[Floor: largest element]
+    B --> C[Ceiling: total sum]
+    C --> D[Test the middle limit]
+    D --> E[Count the pieces in order]
+    E --> F{Pieces within budget?}
+    F -->|yes| G[Keep it, search below]
+    F -->|no| H[Search above]
+    G --> I[Smallest largest sum]
+    H --> I

@@ -1,0 +1,6 @@
+flowchart TD
+  A[A queue reads a tree one level at a time] --> B[It holds the children of the level just read]
+  B --> C[Its size is the width of the next level]
+  C --> D[Take exactly that many nodes out]
+  D --> E[Push each node's children behind]
+  E --> F[A marker can end a level instead of a count]

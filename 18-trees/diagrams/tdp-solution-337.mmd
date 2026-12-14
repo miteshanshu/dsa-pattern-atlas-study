@@ -1,0 +1,4 @@
+flowchart TD
+  A[Ask each subtree for taken and skipped] --> B[Taken is this value plus both skipped]
+  B --> C[Skipped is the better of each child]
+  C --> D[Return both and let the parent choose]

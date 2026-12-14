@@ -1,0 +1,9 @@
+flowchart TD
+    A[Graph of n vertices] --> B[Table of n rows and n columns]
+    B --> C{Directed?}
+    C -->|no| D[Two cells, one each way]
+    C -->|yes| E[One cell at tail and head]
+    D --> F[Symmetric across the diagonal]
+    E --> G[Not symmetric]
+    B --> H[Lookup one cell]
+    B --> I[Walk one whole row]

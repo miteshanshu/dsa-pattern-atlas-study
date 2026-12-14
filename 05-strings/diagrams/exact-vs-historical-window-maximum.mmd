@@ -1,0 +1,6 @@
+flowchart TD
+ A[What must the caller receive] --> B[Positions need a valid live range]
+ B --> C[Recompute the exact maximum]
+ C --> D[Length alone permits historical high]
+ D --> E[Prove each growth had a witness]
+ E --> F[Never return stale live positions]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Read lowercase unit"] --> B{"Between a and z?"}
+ B -->|no| C["Reject invalid alphabet"]
+ B -->|yes| D["index = value minus a"]
+ D --> E["counts at index increases by one"]
+ E --> F["Other slots unchanged"]

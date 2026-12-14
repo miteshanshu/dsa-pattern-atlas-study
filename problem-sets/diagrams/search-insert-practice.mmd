@@ -1,0 +1,7 @@
+flowchart TD
+ A["35: distinct sorted values"] --> B["Need element index or absent-key gap"]
+ B --> C["Half-open array search permits length result"]
+ C --> D["278: stable good then bad callback"]
+ D --> E["At least one actual bad version exists"]
+ E --> F["Inclusive upper candidate avoids n plus 1"]
+ F --> G["Check probe domains and call counts"]

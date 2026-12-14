@@ -1,0 +1,5 @@
+flowchart TD
+ A["Matrix rows: 1,-1 and -1,1<br/>Target zero"] --> B["Top 0, bottom 0<br/>Strip 1,-1 contributes 1"]
+ B --> C["Top 0, bottom 1<br/>Strip 0,0 contributes 3"]
+ C --> D["Top 1, bottom 1<br/>Strip -1,1 contributes 1"]
+ D --> E["Total 5 rectangles<br/>Fresh prefix map for every band"]

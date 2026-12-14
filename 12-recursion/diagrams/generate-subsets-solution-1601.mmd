@@ -1,0 +1,6 @@
+flowchart TD
+ A["Net change for each building"] --> B
+ B["A call looks at one request"] --> C
+ C["Exclude it: call for the next"] --> D
+ D["Include it: move one, call, move back"] --> E
+ E["At the end: every net change is 0"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Earlier boundary XOR is 4<br/>It occurred twice"] --> B["New boundary XOR is 2<br/>Target is 6"]
+ B --> C["Needed key is 2 XOR 6<br/>That key is 4"]
+ C --> D["Add both earlier boundaries<br/>Two nonempty ranges end here"]
+ D --> E["Record the new prefix 2<br/>Only after counting"]

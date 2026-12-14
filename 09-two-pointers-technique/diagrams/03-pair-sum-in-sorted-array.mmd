@@ -1,0 +1,8 @@
+flowchart TD
+ A[Sorted occurrence positions] --> B[Compare widened endpoint sum]
+ B --> C{Strictly below target?}
+ C -->|Yes| D[Add number of remaining partners]
+ D --> E[Retire the left row]
+ C -->|No| F[Retire the failing right column]
+ E --> G[Repeat while left is before right]
+ F --> G

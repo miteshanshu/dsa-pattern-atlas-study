@@ -1,0 +1,6 @@
+flowchart TD
+ A["need = total mod p"] --> B
+ B["need 0 means answer 0"] --> C
+ C["Fold prefix, want prefix - need"] --> D
+ D["Latest position gives shortest run"] --> E
+ E["Best n means -1"]

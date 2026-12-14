@@ -1,0 +1,7 @@
+flowchart TD
+ A["One bin changes: old value zero"] --> B["Remove old contribution: subtract zero"]
+ B --> C["Incoming letter makes value minus one"]
+ C --> D["Add new contribution: nonzero plus one"]
+ D --> E["Outgoing same letter restores zero"]
+ E --> F["Remove old one, add new zero"]
+ F --> G["Full slide restores the mismatch count"]

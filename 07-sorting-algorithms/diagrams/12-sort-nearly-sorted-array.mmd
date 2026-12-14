@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input 6, 5, 3, 2, 8, 10, 9<br/>Promised displacement k = 3"] --> B["Read first four candidates<br/>Logical minimum is 2"]
+ B --> C["Emit 2, then admit 8<br/>Next candidates: 3, 5, 6, 8"]
+ C --> D["Emit 3, then admit 10<br/>Read frontier advances once"]
+ D --> E["Every value enters and leaves once<br/>Drain to 2, 3, 5, 6, 8, 9, 10"]

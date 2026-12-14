@@ -1,0 +1,8 @@
+graph TD
+    A[Two sorted arrays] --> B[Cut the shorter one]
+    B --> C[The longer cut follows]
+    C --> D[Read four values at the cut]
+    D --> E{Lower at most upper?}
+    E -->|yes| F[Read the median]
+    E -->|too far left| G[Move the cut right]
+    E -->|too far right| H[Move the cut left]

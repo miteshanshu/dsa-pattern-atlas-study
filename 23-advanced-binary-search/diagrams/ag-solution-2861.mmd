@@ -1,0 +1,7 @@
+graph TD
+    A[Halve the count x] --> B[For every machine]
+    B --> C[Shortfall of each metal times its price]
+    C --> D[Keep the cheapest machine]
+    D --> E{Cheapest at most budget?}
+    E -->|yes| F[x passes, raise the low end]
+    E -->|no| G[x fails, lower the high end]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["abcdefd has d at 3 and 6<br/>The contract says first occurrence"] --> B["Correct endpoint 3<br/>Reverse only a,b,c,d<br/>Result dcbaefd"]
+ B -. "Tempting wrong endpoint" .-> C["Last endpoint 6 reverses everything<br/>Result dfedcba<br/>Suffix e,f,d no longer preserved"]
+ C --> D["Find the boundary before mutating<br/>Return a String, not a changed input<br/>No match means unchanged content"]
+ style C fill:#fbe9e7,stroke:#b24a42

@@ -1,0 +1,4 @@
+flowchart TD
+    A["Count every incoming edge"] --> B["Zero? It is free"]
+    B --> C["Take it, lower its targets"]
+    C --> D["New zeros join the queue"]

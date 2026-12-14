@@ -1,0 +1,10 @@
+flowchart TD
+ A["Reach a fixed target?"] --> B["Check preserved order and direction"]
+ B --> C["Boolean answer
+Linear scan"]
+ A --> D["Make both inputs equal by deletion?"]
+ D --> E["Minimum cost
+Prefix DP"]
+ C --> F["Need a witness?
+Account for output size"]
+ E --> F

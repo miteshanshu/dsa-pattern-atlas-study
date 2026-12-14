@@ -1,0 +1,6 @@
+flowchart TD
+ A["flower, flow, flight"] --> B["Column 0: f in all words"]
+ B --> C["Column 1: l in all words"]
+ C --> D["Column 2: o, o, i"]
+ D --> E["First mismatch ends the common prefix"]
+ E --> F["Return fl; later matches cannot repair column 2"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["One range: scan it"] --> B
+ B["Many ranges: prefix per category"] --> C
+ C["Table fills once, O(26 n)"] --> D
+ D["Edits make the arrays stale"] --> E
+ E["Edits and questions: dynamic structure"]

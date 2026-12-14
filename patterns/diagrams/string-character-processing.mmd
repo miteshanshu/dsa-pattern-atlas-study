@@ -1,0 +1,6 @@
+flowchart TD
+ A["UTF-16 unit scan<br/>charAt visits every index"] --> B["A paired supplementary value<br/>occupies two separate units"]
+ B --> C["Code-point scan<br/>codePointAt consumes a pair together"]
+ C --> D["Advance by charCount<br/>A lone surrogate consumes one unit"]
+ D --> E["ASCII conversion is narrower<br/>Change only A through Z"]
+ E --> F["None promises grapheme counting<br/>or locale-sensitive casing"]

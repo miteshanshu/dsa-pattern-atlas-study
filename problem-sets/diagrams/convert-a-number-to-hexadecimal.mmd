@@ -1,0 +1,5 @@
+flowchart TD
+ A["int -26<br/>32-bit pattern ffffffe6"] --> B["take digit 6, unsigned shift<br/>remaining 0ffffffe"]
+ B --> C["take digit e, unsigned shift<br/>remaining 00ffffff"]
+ C --> D["take six more f digits<br/>remaining zero"]
+ D --> E["reverse 6effffff<br/>output ffffffe6"]

@@ -1,0 +1,6 @@
+graph TD
+    A[4 5 6 7 0 1 2, target 0] --> B[Midpoint is 7]
+    B --> C[Left half sorted]
+    C --> D[0 is not inside it]
+    D --> E[Keep the right half]
+    E --> F[Found at index 4]

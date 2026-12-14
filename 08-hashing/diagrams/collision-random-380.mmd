@@ -1,0 +1,5 @@
+flowchart TB
+ A["Dense values:10,20,30<br/>index map:10 to 0,20 to 1,30 to 2"] --> B["Remove 20<br/>save removed index 1"]
+ B --> C["Pop last 30<br/>move 30 to index 1"]
+ C --> D["Update map 30 to 1<br/>erase 20"]
+ D --> E["Choose uniform index 0 or 1<br/>each live value has one slot"]

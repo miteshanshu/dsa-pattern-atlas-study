@@ -1,0 +1,7 @@
+flowchart TD
+ A["Single zero; target zero"] --> B["Seed earlier zero count 1"]
+ B --> C["Consume item; current prefix zero"]
+ C --> D["Correct order: query count 1"]
+ D --> E["Count range 0..1, then record boundary 1"]
+ E --> F["Contrast: inserting first makes query count 2"]
+ F --> G["That extra match is an empty range, start equals end"]

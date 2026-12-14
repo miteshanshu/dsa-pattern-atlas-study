@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input: 4, 2, 4, 7, 2, 4, 9"] --> B["Count each key<br/>4:3, 2:2, 7:1, 9:1"]
+ B --> C["Freeze groups with first index<br/>Counts stop changing"]
+ C --> D["Sort count descending<br/>Tie: first appearance"]
+ D --> E["Groups: 4, 2, 7, 9<br/>Counts: 3, 2, 1, 1"]
+ E --> F["Expand complete groups<br/>4, 4, 4, 2, 2, 7, 9"]

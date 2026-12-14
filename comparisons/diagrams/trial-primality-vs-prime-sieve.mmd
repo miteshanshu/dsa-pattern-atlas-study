@@ -1,0 +1,9 @@
+flowchart TD
+ subgraph SINGLE["One request"]
+ A["is 97 prime?"] --> B["trial divisors<br/>3,5,7,9"]
+ end
+ subgraph MANY["Many bounded requests"]
+ C["all values<br/>through 100000"] --> D["sieve once<br/>table fits"]
+ D --> E["later queries<br/>read one flag"]
+ end
+ B ~~~ C

@@ -1,0 +1,8 @@
+graph TD
+    A[k easiest tasks, k strongest workers] --> B[Hardest task first]
+    B --> C{Strongest free worker covers it?}
+    C -->|yes| D[Take that worker, no booster]
+    C -->|no| E[Take the weakest worker the booster rescues]
+    D --> F[Every earlier pair still covered]
+    E --> F
+    F --> G[The loop builds a pairing whenever one exists]

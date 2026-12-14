@@ -1,0 +1,5 @@
+flowchart TD
+  A[Keep the running balance of what comes in and what goes out] --> B[When it turns negative, the current start fails]
+  B[When it turns negative, the current start fails] --> C[So does every start up to that point]
+  C[So does every start up to that point] --> D[Restart at the next point]
+  D[Restart at the next point] --> E[The total decides whether any start works]

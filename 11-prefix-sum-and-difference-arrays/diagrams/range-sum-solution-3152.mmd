@@ -1,0 +1,5 @@
+flowchart TD
+ A["Flag each adjacent pair: same parity"] --> B
+ B["Prefix counts of the flags"] --> C
+ C["Query: count[to + 1] minus count[from + 1]"] --> D
+ D["Zero flags means special"]

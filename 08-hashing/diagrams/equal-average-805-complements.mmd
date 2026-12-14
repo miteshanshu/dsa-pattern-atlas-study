@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input 1, 2, 3, 4<br/>n = 4; total = 10"] --> B["Transform n*x minus total<br/>-6, -2, 2, 6"]
+ B --> C["Enumerate two halves<br/>Left sums; right sum-to-size bits"]
+ C --> D["Left -6 needs right 6<br/>Select original 1 and 4"]
+ D --> E["Reject empty and complete unions<br/>This union has size 2, so valid"]
+ E --> F["Both side averages are 2.5"]

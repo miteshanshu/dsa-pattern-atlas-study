@@ -1,0 +1,5 @@
+flowchart TD
+ A["Original: 1, 7, 3, 6, 5, 6<br/>Prepare total 28; left starts 0"] --> B["Candidate 0<br/>left 0, current 1, right 27<br/>Fail; extend left to 1"]
+ B --> C["Candidate 1<br/>left 1, current 7, right 20<br/>Fail; extend left to 8"]
+ C --> D["Candidate 2<br/>left 8, current 3, right 17<br/>Fail; extend left to 11"]
+ D --> E["Candidate 3<br/>left 11, current 6, right 11<br/>First equality; return 3"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Sorted 2, 3, 4; target 6"] --> B["Zero-based endpoints 0 and 2"]
+ B --> C["2 plus 4 is 6; distinct positions match"]
+ C --> D["Repository result: first 0, second 2"]
+ D --> E["Judge requires one-based positions: return 1 and 3"]
+ E --> F["Only add one at the judge boundary"]

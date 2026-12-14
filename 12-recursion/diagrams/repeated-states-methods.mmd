@@ -1,0 +1,6 @@
+flowchart TD
+ A["Plain recursion: every call computes"] --> B
+ B["Memo: ask the table first"] --> C
+ C["Table: fill states in order"] --> D
+ D["Same answers on every case"] --> E
+ E["Calls follow the states"]

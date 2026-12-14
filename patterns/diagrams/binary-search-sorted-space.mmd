@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original data 9,1,4<br/>Find target 9 at original index 0"] --> B["No sorted order<br/>Scan is valid; midpoint discard is not"]
+ B --> C["Explicitly sort a copy<br/>New ordering is 1,4,9"]
+ C --> D["Binary search now returns index 2"]
+ D --> E["That is a sorted coordinate<br/>Not the requested original index 0"]
+ E --> F["Keep original-index mapping<br/>or keep the scan"]

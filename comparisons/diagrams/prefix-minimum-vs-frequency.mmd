@@ -1,0 +1,7 @@
+flowchart TD
+ A["Same prefix equation; choose the requested output"] --> B["Greatest sum: smallest earlier prefix"]
+ B --> C["Retain one minimum and tie-selected position"]
+ C --> D["Exact target count: match current - target"]
+ D --> E["Retain frequency of every equal prefix"]
+ E --> F["Longest exact target: earliest matching position"]
+ F --> G["Different position policy; later source work"]

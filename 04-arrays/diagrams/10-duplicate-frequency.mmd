@@ -1,0 +1,6 @@
+flowchart TD
+ A["4, 2, 4, 1; domain 0 through 4"] --> B["Validate every value before counting"]
+ B --> C["First 4: counts at 4 becomes 1"]
+ C --> D["2: counts at 2 becomes 1"]
+ D --> E["Next 4: counts at 4 becomes 2"]
+ E --> F["true: two distinct positions contain 4"]

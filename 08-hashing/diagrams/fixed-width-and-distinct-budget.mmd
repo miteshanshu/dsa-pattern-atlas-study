@@ -1,0 +1,12 @@
+flowchart TB
+ subgraph F["Fixed width: k counts positions"]
+ f["Expire one old position<br/>Add one new position<br/>Emit distinct key count"]
+ end
+ subgraph V["Distinct budget: k counts values"]
+ v["Shrink while over budget<br/>Count all valid suffix starts"]
+ end
+ subgraph E["Exactly k different values"]
+ e["Count atMost k<br/>Subtract atMost k-1"]
+ end
+ F ~~~ V
+ V ~~~ E

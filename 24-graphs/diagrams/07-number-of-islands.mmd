@@ -1,0 +1,9 @@
+flowchart TD
+    A[Read the next cell] --> B{Land?}
+    B -->|no| A
+    B -->|yes| C[Start a patch]
+    C --> D[Spread to the four sides]
+    D --> E[Turn each cell to water]
+    E --> A
+    A --> F[All cells read]
+    F --> G[Count is the number of starts]

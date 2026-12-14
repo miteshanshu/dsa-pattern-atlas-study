@@ -1,0 +1,6 @@
+flowchart TD
+ A["Name the requested frequency output"] --> B["Every exact count or arbitrary mode: keep exact frequencies"]
+ B --> C["Only strict n / 2: one possible candidate"]
+ C --> D["Only strict n / 3: at most two possible candidates"]
+ D --> E["Candidate method needs original verification unless existence suffices"]
+ E --> F["One-shot input: replay and storage contract matter"]

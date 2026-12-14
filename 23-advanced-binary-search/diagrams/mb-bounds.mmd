@@ -1,0 +1,6 @@
+graph TD
+    A[Floor: first bloom] --> B[Ceiling: last bloom]
+    B --> C{Enough flowers?}
+    C -->|no| D[Answer minus one]
+    C -->|yes| E[Search the days]
+    E --> F[The fewest day that fits]

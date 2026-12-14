@@ -1,0 +1,7 @@
+flowchart TD
+ A["Initial A / A<br/>not tested as collision"] --> B["Round 1: B / C"]
+ B --> C["Round 2: C / E"]
+ C --> D["Round 3: D / D<br/>COLLISION, not entry"]
+ D --> E["Reset: A / D"]
+ E --> F["One move: B / E"]
+ F --> G["Two moves: C / C<br/>ENTRY, mu 2, lambda 3"]

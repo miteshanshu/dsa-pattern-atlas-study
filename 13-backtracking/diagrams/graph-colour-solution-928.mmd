@@ -1,0 +1,4 @@
+flowchart TD
+ A["Remove one infected node"] --> B["Flood from the rest"]
+ B --> C["Count the healthy nodes left alone"]
+ C --> D["Keep the smallest index on a tie"]

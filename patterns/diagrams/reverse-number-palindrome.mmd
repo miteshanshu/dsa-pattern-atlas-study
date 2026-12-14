@@ -1,0 +1,6 @@
+flowchart TD
+ A["12321<br/>prefix whole; reversed suffix 0"] --> B["prefix 1232<br/>suffix 1"]
+ B --> C["prefix 123<br/>suffix 12"]
+ C --> D["prefix 12<br/>suffix 123; stop"]
+ D --> E["odd middle digit is 3<br/>123 / 10 = 12"]
+ E --> F["halves match: true"]

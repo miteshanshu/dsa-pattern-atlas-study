@@ -1,0 +1,4 @@
+flowchart TD
+ A["Original 9,2,7,4,5<br/>Requested half-open range 1 to 4<br/>Only 2,7,4 belongs to it"] --> B["left 1, right 3<br/>Save 2; move 4 then restore 2<br/>9,4,7,2,5"]
+ B --> C["Outside 9 and 5 stays unchanged<br/>Center 7 stays in its slot<br/>Caller aliases see these writes"]
+ C -. "Different result contract" .-> D["copyReversedRange returns 4,7,2<br/>A fresh three-slot array<br/>Original remains 9,2,7,4,5"]

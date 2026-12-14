@@ -1,0 +1,4 @@
+flowchart TD
+ A["negative, or nonzero<br/>with trailing zero?<br/>return false"] -->|otherwise| B["reverse suffix<br/>until reaching the midpoint"]
+ B --> C["return prefix equals suffix<br/>OR prefix equals suffix / 10"]
+ C --> D["first equality covers even length<br/>second ignores an odd middle digit"]

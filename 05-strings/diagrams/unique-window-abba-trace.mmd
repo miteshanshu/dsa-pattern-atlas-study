@@ -1,0 +1,8 @@
+flowchart TD
+ A[a: left 0 length 1] --> B[ab: left 0 length 2]
+ B --> C[Second b: previous 1]
+ C --> D[Set left to 2]
+ D --> E[Final a: previous 0]
+ E --> F[Keep left at max of 2 and 1]
+ F --> G[ba ties earliest ab]
+ G --> H[Return offsets 0 to 2]

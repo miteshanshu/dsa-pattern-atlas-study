@@ -1,0 +1,14 @@
+flowchart TB
+ subgraph A["Aligned renaming"]
+ a["Partner maps<br/>actual renaming witness"]
+ b["Previous positions<br/>occurrence-chain equality"]
+ c["Canonical names<br/>partition key"]
+ a ~~~ b
+ b ~~~ c
+ end
+ subgraph B["Different questions"]
+ d["Frequency counts<br/>multiplicity, not position"]
+ e["Hash code alone<br/>bucket, not equality proof"]
+ d ~~~ e
+ end
+ A ~~~ B

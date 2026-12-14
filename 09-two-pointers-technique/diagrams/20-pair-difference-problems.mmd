@@ -1,0 +1,8 @@
+flowchart TD
+ A["Unsorted occurrences 3,1,1,2,2,3"] --> B["Copy and sort 1,1,2,2,3,3"]
+ B --> C["Distance 1: distinct pairs 2"]
+ B --> D["Distance 1: index pairs 8"]
+ B --> E["Distance 0: index pairs 3"]
+ C --> F["Decide output before equality action"]
+ D --> F
+ E --> F

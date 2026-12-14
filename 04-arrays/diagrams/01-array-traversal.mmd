@@ -1,0 +1,5 @@
+flowchart TD
+ A["Original: 8, 3, 9, 2<br/>Last output is -1<br/>rightMaximum starts at original 2"] --> B["i = 2, original value 9<br/>Write known right maximum 2<br/>Extend summary: max of 2 and 9 is 9"]
+ B --> C["i = 1, original value 3<br/>Write 9<br/>Summary remains 9"]
+ C --> D["i = 0, original value 8<br/>Write 9<br/>All required outputs settled"]
+ D --> E["Return 9, 9, 2, -1<br/>Direction made the needed suffix available"]

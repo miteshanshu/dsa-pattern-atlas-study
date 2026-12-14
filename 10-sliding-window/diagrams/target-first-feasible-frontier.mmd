@@ -1,0 +1,7 @@
+flowchart TD
+ A["Before insertion, remaining positive-target sum is insufficient"] --> B
+ B["Add one right value"] --> C
+ C["Each sufficient start records its earliest useful end"] --> D
+ D["Retired start cannot become shorter at a later end"] --> E
+ E["First insufficient remainder blocks every later start"] --> F
+ F["Each start retires at most once"]

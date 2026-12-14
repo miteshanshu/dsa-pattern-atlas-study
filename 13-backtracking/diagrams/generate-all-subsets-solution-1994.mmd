@@ -1,0 +1,7 @@
+flowchart TD
+ A["Count each value"] --> B
+ B["Ten bits, one per prime"] --> C
+ C["Skip values with a repeated prime"] --> D
+ D["Add a value to the masks"] --> E
+ E["Each 1 may be added or not"] --> F
+ F["Total modulo 1000000007"]

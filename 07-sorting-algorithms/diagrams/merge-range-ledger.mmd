@@ -1,0 +1,10 @@
+flowchart TD
+    N0["4,1,3,2: merge indices 0 through 1"]
+    N1["1,4,3,2: merge indices 2 through 3"]
+    N2["1,4,2,3: merge both sorted halves"]
+    N3["1,2,3,4: five comparisons overall"]
+    N4["8 buffer writes plus 8 destination writes"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Buggy skip on 1, 2, 3<br/>Swap first and last: 3, 2, 1"] --> B["Wrongly advance left past incoming 3<br/>Then advance over even 2"]
+ B --> C["Boundaries meet at 2<br/>Claimed even prefix is 3, 2: invalid"]
+ C --> D["Correct loop rechecks incoming 3<br/>Swaps again; only 2 enters even prefix"]
+ D --> E["Alternation is another contract<br/>Positive slots 0,2,4; negative slots 1,3,5"]

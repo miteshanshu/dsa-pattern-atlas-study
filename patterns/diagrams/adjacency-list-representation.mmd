@@ -1,0 +1,9 @@
+flowchart TD
+A["Clue: the graph is walked, and mostly unjoined"] --> B["One list per vertex"]
+B --> C["Entry per neighbour, in the order added"]
+C --> D{"Undirected?"}
+D -->|"yes"| E["Two entries, one each way"]
+D -->|"no"| F["One entry at the tail"]
+B --> G["Walk costs the degree"]
+B --> H["Lookup scans one row"]
+B --> I["Space costs the entries"]

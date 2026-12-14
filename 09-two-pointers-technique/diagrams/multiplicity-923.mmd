@@ -1,0 +1,7 @@
+flowchart TD
+ A["Exact matching suffix"] --> B{"Endpoint values equal?"}
+ B -->|Yes| C["w positions: add choose w,2"]
+ C --> D["Finish this anchor"]
+ B -->|No| E["Count low and high runs"]
+ E --> F["Add run-length product"]
+ F --> G["Continue between runs"]

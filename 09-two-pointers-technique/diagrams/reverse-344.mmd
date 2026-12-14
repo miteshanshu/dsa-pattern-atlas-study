@@ -1,0 +1,8 @@
+flowchart TD
+ A[Unresolved char interval] --> B{left below right?}
+ B -->|No| C[Every destination is final]
+ B -->|Yes| D[Save left char]
+ D --> E[Put right char at left]
+ E --> F[Put saved char at right]
+ F --> G[Move both endpoints inward]
+ G --> B

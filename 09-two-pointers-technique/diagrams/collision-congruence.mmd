@@ -1,0 +1,6 @@
+flowchart TD
+ A["Confirmed moved collision<br/>slow distance d<br/>fast distance 2d"] --> B["Same cycle node<br/>d mod lambda = 0"]
+ B --> C["Meeting offset<br/>(d - mu) mod lambda"]
+ C --> D["Reset ONE to head<br/>other stays at meeting"]
+ D --> E["Both move mu hops<br/>head reaches entry<br/>meeting offset becomes zero"]
+ E --> F["First equality is ENTRY<br/>mu = 0 needs zero moves"]

@@ -1,0 +1,14 @@
+flowchart TD
+ N0["Unknown elements: low to high exclusive"]
+ N1["If low equals high: return boundary"]
+ N2["Otherwise probe safe middle"]
+ N3["True: high becomes middle, keeping candidate"]
+ N4["False: low becomes middle plus one"]
+ N5["Either update strictly shrinks unknown range"]
+ N6["Repeat until false and true regions meet"]
+ N0 --> N1
+ N1 --> N2
+ N2 --> N3
+ N3 --> N4
+ N4 --> N5
+ N5 --> N6

@@ -1,0 +1,9 @@
+flowchart TD
+ A[Mixed case input] --> B{Unread unit remains?}
+ B -->|No| H[Return constructed string]
+ B -->|Yes| C[Read next unit and add to set]
+ C --> D{New insertion?}
+ D -->|Yes| E[Append current unit]
+ D -->|No| F[Append nothing]
+ E --> B
+ F --> B

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input 9,12,5,10,14,3,10<br/>Pivot 10"] --> B["Pass 1,less values<br/>Append 9,5,3"]
+ B --> C["Pass 2,equal values<br/>Append 10,10"]
+ C --> D["Pass 3,greater values<br/>Append 12,14"]
+ D --> E["Fresh result<br/>9,5,3,10,10,12,14"]

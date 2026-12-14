@@ -1,0 +1,5 @@
+flowchart TD
+ A["Counts: 1 has 1, 2 has 3<br/>3 has 2, 5 has 1, 7 has 1"] --> B["Pair 1 and 2<br/>Both present: length 4"]
+ B --> C["Pair 2 and 3<br/>Both present: length 5"]
+ C --> D["Other next keys absent<br/>No spread-one candidate"]
+ D --> E["Answer 5<br/>Repeated occurrences matter"]

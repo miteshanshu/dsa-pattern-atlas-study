@@ -1,0 +1,6 @@
+flowchart TD
+ A["Push: 5, 7, 5, 7, 4, 5"] --> B["Highest immutable level<br/>5 at level 3, time 5"]
+ B --> C["Pop 5, now tied level 2<br/>7 time 3 beats 5 time 2"]
+ C --> D["Pop 7, then 5 at level 2"]
+ D --> E["All remaining level 1<br/>4 time 4 is most recent"]
+ E --> F["Pop 4<br/>Older lower-level records remain useful"]

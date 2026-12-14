@@ -1,0 +1,5 @@
+flowchart TD
+ A["Original: 3, -1, 3, 2, -1"] --> B["Left child adds 1<br/>Right subtree adds 3"]
+ B --> C["Final halves: -1, 3 and -1, 2, 3"]
+ C --> D["Right -1 beats remaining 3: add 1<br/>Right 2 beats remaining 3: add 1"]
+ D --> E["Total 6<br/>Sorted: -1, -1, 2, 3, 3"]

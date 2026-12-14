@@ -1,0 +1,8 @@
+graph TD
+    A[The value to test] --> B[Sum the left side]
+    B --> C[Sum the right side]
+    C --> D{Total within the bound?}
+    D -->|yes| E[Search above]
+    D -->|no| F[Search below]
+    E --> G[The largest value]
+    F --> G

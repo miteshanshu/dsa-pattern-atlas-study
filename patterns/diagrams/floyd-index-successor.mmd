@@ -1,0 +1,7 @@
+flowchart TD
+ A["Positive domain: zero has no incoming edge"] --> B["Walk from zero has nonempty tail"]
+ B --> C["Finite successor walk enters a cycle"]
+ C --> D["Positive collision index t is a cycle-length multiple"]
+ D --> E["Reset one pointer to zero; both move one step"]
+ E --> F["First equality is entry after tail-length moves"]
+ F --> G["Tail and cycle predecessors prove repeated value"]

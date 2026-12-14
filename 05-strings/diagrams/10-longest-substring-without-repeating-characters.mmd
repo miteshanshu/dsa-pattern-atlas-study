@@ -1,0 +1,7 @@
+flowchart TD
+ A[Start with empty live set] --> B[Read incoming unit]
+ B --> C[Remove left units until incoming absent]
+ C --> D[Add incoming unit]
+ D --> E[Record only a longer range]
+ E --> F[Repeat for remaining input]
+ F --> G[Return earliest best offsets]

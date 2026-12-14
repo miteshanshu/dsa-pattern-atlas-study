@@ -1,0 +1,5 @@
+flowchart TD
+  A[Keep exactly k points in a max heap] --> B[The root is the furthest keeper]
+  B --> C[A further point is dropped at one comparison]
+  C --> D[A nearer point takes the root and walks down]
+  D --> E[At the end the heap holds the k nearest]

@@ -1,0 +1,6 @@
+flowchart TD
+  A["304: inclusive coordinates supplied"] --> B["Convert end boundaries once; four table reads"]
+  B --> C["1074: coordinates are not supplied"]
+  C --> D["Fix one boundary pair; count band intervals"]
+  D --> E["One operation sequence plus three count examples"]
+  E --> F["Local ordinary-class checks, not online acceptance"]

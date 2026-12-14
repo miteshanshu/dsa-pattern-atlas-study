@@ -1,0 +1,7 @@
+flowchart TD
+ A["Mutable unit array<br/>left0, right n minus1"] --> B{"left less than right?"}
+ B -->|No| F["Finish: caller array reversed<br/>center if any maps to itself"]
+ B -->|Yes| C["Save left unit<br/>copy right unit to left"]
+ C --> D["Copy saved unit to right<br/>both destinations now final"]
+ D --> E["Increase left<br/>decrease right"]
+ E --> B

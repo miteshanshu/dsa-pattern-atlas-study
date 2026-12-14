@@ -1,0 +1,6 @@
+flowchart TD
+ A["exact decimal thresholds"] --> B["100 <= 507 < 1000"]
+ B --> C["10^2 <= 507 < 10^3"]
+ C --> D["2 <= log10 of 507 < 3"]
+ D --> E["floor of log10, plus 1<br/>gives 3 digits"]
+ E --> F["floating estimates still need<br/>exact threshold checks"]

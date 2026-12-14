@@ -1,0 +1,10 @@
+graph TD
+    A[Stations on a line and a budget] --> B[Candidate width in the middle of the range]
+    B --> C[Stations each gap needs at that width]
+    C --> D{Total within budget?}
+    D -->|no| E[Keep the wider half]
+    D -->|yes| F[Keep the narrower half]
+    E --> G{Range narrow enough?}
+    F --> G
+    G -->|no| B
+    G -->|yes| H[Report the passing width]

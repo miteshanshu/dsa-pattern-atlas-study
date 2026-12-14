@@ -1,0 +1,5 @@
+flowchart TD
+    A[A part holds every occurrence] --> B[So it must reach the furthest last index]
+    B --> C[Cutting earlier is illegal]
+    C --> D[Cutting later only merges parts]
+    D --> E[The earliest legal cut is the answer]

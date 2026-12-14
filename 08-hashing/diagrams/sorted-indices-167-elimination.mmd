@@ -1,0 +1,5 @@
+flowchart TD
+ A["Sorted 1, 2, 3, 8<br/>Target 5"] --> B["Boundaries 1 plus 8 = 9<br/>Too large: discard 8"]
+ B --> C["Boundaries 1 plus 3 = 4<br/>Too small: discard 1"]
+ C --> D["Boundaries 2 plus 3 = 5<br/>Distinct positions match"]
+ D --> E["Return one-based indices 2 and 3"]

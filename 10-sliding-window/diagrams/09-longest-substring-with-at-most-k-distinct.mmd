@@ -1,0 +1,7 @@
+flowchart TD
+ A["Keep one live contiguous token range"] --> B
+ B["Count copies of each live token"] --> C
+ C["Incoming token may exceed type budget"] --> D
+ D["Expire copies until positive support fits"] --> E
+ E["Measure earliest valid suffix"] --> F
+ F["Keep earliest best witness"]

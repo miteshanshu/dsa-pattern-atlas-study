@@ -1,0 +1,10 @@
+flowchart TD
+ A[Choose ONE alternative query]
+ B[Nested scans: direct baseline]
+ C[OR identity set: extra memory]
+ D[OR align lengths: count first]
+ E[OR switch paths: no counters]
+ A ~~~ B
+ B ~~~ C
+ C ~~~ D
+ D ~~~ E

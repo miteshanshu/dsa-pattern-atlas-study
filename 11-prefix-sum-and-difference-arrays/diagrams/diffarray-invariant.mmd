@@ -1,0 +1,6 @@
+flowchart TD
+ A["diff[l] += d marks the start"] --> B
+ B["diff[r+1] -= d marks the end"] --> C
+ C["Prefix sum at i adds every start"] --> D
+ D["and removes every finished update"] --> E
+ E["value[i] is exact"]

@@ -1,0 +1,7 @@
+flowchart TD
+  A[Value n] --> B{n greater than zero}
+  B -->|no| C[Not a power]
+  B -->|yes| D[And n with n minus one]
+  D --> E{Result zero}
+  E -->|yes| F[Power of two]
+  E -->|no| C

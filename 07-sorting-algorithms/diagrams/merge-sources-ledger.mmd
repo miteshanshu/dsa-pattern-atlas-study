@@ -1,0 +1,5 @@
+flowchart TD
+ A["Heads A0=-3, C0=-3, D0=2<br/>Emit A0, expose A1=2"] --> B["Heads C0=-3, A1=2, D0=2<br/>Emit C0, expose C1=0"]
+ B --> C["Emit C1=0, expose C2=7<br/>A1 and D0 still wait"]
+ C --> D["Emit A1=2, then A2=2<br/>Earlier source wins equal values"]
+ D --> E["Emit D0=2, then C2=7<br/>All seven occurrences preserved"]

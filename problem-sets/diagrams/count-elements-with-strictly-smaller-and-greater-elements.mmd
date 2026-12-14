@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input: -3, 3, 3, 90<br/>Seed min -3 count 1<br/>max -3 count 1"] --> B["Read first 3<br/>min -3 count 1<br/>new max 3 count 1"]
+ B --> C["Read second 3<br/>min -3 count 1<br/>max 3 count becomes 2"]
+ C --> D["Read 90<br/>min -3 count 1<br/>new max 90 resets its count to 1"]
+ D --> E["Four occurrences minus the two boundaries<br/>4 - 1 - 1 = 2<br/>Both 3s are strictly interior"]
+ style E fill:#e5f2ed,stroke:#347568

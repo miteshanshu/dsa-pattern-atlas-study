@@ -1,0 +1,5 @@
+flowchart TD
+  A[One token per value] --> B[A marker per empty child]
+  B --> C[Preorder writes the shape]
+  C --> D[Level order trims the tail]
+  D --> E[The same walk reads it back]

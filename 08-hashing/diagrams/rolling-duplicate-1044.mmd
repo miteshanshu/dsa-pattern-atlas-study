@@ -1,0 +1,8 @@
+flowchart TD
+ A["Choose middle length L"] --> B["Scan all length-L fingerprints"]
+ B --> C["For each bucket: verify all earlier candidates"]
+ C --> D{"Actual duplicate found?"}
+ D -->|Yes| E["Save witness; search larger lengths"]
+ D -->|No| F["Search smaller lengths"]
+ E --> G["Stop when length interval is empty"]
+ F --> G

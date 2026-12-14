@@ -1,0 +1,6 @@
+flowchart TD
+  A[Compare with the root] --> B[Smaller goes left]
+  B --> C[Larger goes right]
+  C --> D[One comparison per level]
+  D --> E[A missing value ends at a leaf]
+  E --> F[The walk in order reads them sorted]

@@ -1,0 +1,9 @@
+graph TD
+    A[Every candidate inside the interval] --> B[Midpoint equals the target?]
+    B -->|yes| C[Answer]
+    B -->|no| D[Compare the left end with the midpoint]
+    D --> E{Left end no greater?}
+    E -->|yes| F[Left half sorted, test its range]
+    E -->|no| G[Right half sorted, test its range]
+    F --> H[Keep the half that can hold it]
+    G --> H

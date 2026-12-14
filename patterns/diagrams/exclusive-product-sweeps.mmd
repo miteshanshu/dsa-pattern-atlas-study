@@ -1,0 +1,6 @@
+flowchart TD
+ A["Start reverse pass:<br/>output = 1, 1, 2, 6<br/>suffix = 1"] --> B["i = 3: output 6 times 1 = 6<br/>then suffix = 4"]
+ B --> C["i = 2: output 2 times 4 = 8<br/>then suffix = 12"]
+ C --> D["i = 1: output 1 times 12 = 12<br/>then suffix = 24"]
+ D --> E["i = 0: output 1 times 24 = 24<br/>no further suffix needed"]
+ E --> F["Combine before including<br/>the current input value"]

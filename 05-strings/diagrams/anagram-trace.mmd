@@ -1,0 +1,5 @@
+flowchart TD
+ A["aab versus abb; lengths agree"] --> B["Presence sets both contain a and b"]
+ B --> C["Counts differ: first has two a, second has two b"]
+ C --> D["Second b has no remaining count"]
+ D --> E["False; presence alone lost required multiplicity"]

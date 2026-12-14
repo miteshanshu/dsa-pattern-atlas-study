@@ -1,0 +1,5 @@
+flowchart TD
+  A[Keep as many as possible] --> B[The rest is the removal count]
+  B[The rest is the removal count] --> C[The earliest end is safe]
+  C[The earliest end is safe] --> D[The test is at or after]
+  D[The test is at or after] --> E[A shared endpoint keeps both]

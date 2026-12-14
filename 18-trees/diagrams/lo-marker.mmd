@@ -1,0 +1,5 @@
+flowchart TD
+  A[Push the root and a marker] --> B[Pop until the marker]
+  B --> C[The marker ends a level]
+  C --> D[Push a new marker after the children]
+  D --> E[Stop when the queue empties]

@@ -1,0 +1,5 @@
+flowchart TD
+    A[Sort events by start] --> B[Push every event that has started]
+    B[Push every event that has started] --> C[Drop what has ended]
+    C[Drop what has ended] --> D[Attend the one that ends first]
+    D[Attend the one that ends first] --> E[Move to the next day]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Target 6; values 1, 1, 5"] --> B["Read index 0: value 1<br/>Need 5; no match"]
+ B --> C["Keep first index: 1 maps to 0"]
+ C --> D["Read index 1: value 1<br/>Need 5; preserve index 0"]
+ D --> E["Read index 2: value 5<br/>Need 1; found index 0"]
+ E --> F["Return original indices 0 and 2"]

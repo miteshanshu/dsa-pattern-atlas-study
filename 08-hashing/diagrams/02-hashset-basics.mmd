@@ -1,0 +1,5 @@
+flowchart TD
+ A["Add Aa: absent<br/>Return true, size 1"] --> B["Add BB: same hash<br/>Unequal key, size 2"]
+ B --> C["Add another Aa<br/>Equal key, return false"]
+ C --> D["Remove Aa only<br/>BB must remain present"]
+ D --> E["Contains BB is true<br/>Collision is not equality"]

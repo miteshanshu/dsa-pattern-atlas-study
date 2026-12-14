@@ -1,0 +1,5 @@
+flowchart TD
+  A[Two ends of a range] --> B[Shift both right until equal]
+  B --> C[The shared high bits]
+  C --> D[Shift back by the same count]
+  D --> E[The AND of the range]

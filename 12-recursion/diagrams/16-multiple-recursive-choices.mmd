@@ -1,0 +1,7 @@
+flowchart TD
+ A["A call fills one position"] --> B
+ B["Try each letter in order"] --> C
+ C["Skip a letter the rule forbids"] --> D
+ D["Add the letter, call next position"] --> E
+ E["Take the letter off again"] --> F
+ F["Full word: record a copy"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Helper extension [1, 1, 2, 2]"] --> B["Two 1s then two cancellations"]
+ B --> C["Residual balance zero"]
+ C --> D["Unequal pairs exclude strict majority"]
+ D --> E["General helper returns empty"]
+ E --> F["169 int wrapper rejects missing answer"]

@@ -1,0 +1,15 @@
+flowchart TB
+subgraph P["Independent point flips"]
+direction TB
+A["Cost of a range is its zero count"] --> B["Repaired counter gives a valid longest range"]
+end
+subgraph Q["Exactly one deletion"]
+direction TB
+C["An element must be removed"] --> D["Length and adjacency change"]
+end
+subgraph R["Fixed-width toggles"]
+direction TB
+E["Overlapping operations change parity"] --> F["Forced leftmost repair, or impossible"]
+end
+P ~~~ Q
+Q ~~~ R

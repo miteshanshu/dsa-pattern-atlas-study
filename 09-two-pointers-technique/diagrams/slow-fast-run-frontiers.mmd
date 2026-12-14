@@ -1,0 +1,8 @@
+flowchart TD
+ A["write <= read; unread input intact"] --> B["Save start and item"]
+ B --> C["Close equal run; read reaches next run"]
+ C --> D{"Run length one?"}
+ D -->|yes| E["Write item; write++"]
+ D -->|no| F["Reject run"]
+ E --> G["Continue from read"]
+ F --> G

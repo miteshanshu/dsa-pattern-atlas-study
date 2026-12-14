@@ -1,0 +1,6 @@
+flowchart TB
+ A["Capacity 8<br/>home(7)=home(15)=home(23)=7"] --> B["Insert 7 at 7<br/>insert 15 at 0<br/>insert 23 at 1"]
+ B --> C["Remove 7<br/>slot 7 becomes DELETED"]
+ C --> D["get 23 crosses 7 and 0<br/>finds 23 at 1"]
+ D --> E["put 23 updates slot 1<br/>size stays 2"]
+ E --> F["put 31 reuses 7<br/>size 3, used 3, deleted 0"]

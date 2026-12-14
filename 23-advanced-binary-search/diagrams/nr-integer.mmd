@@ -1,0 +1,7 @@
+graph TD
+    A[One candidate] --> B[Build the power]
+    B --> C{Would it pass the limit?}
+    C -->|yes| D[Answer no]
+    C -->|no| E[Multiply and continue]
+    E --> F[Compare with the number]
+    F --> G[Keep it or move down]

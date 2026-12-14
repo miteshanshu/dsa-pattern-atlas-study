@@ -1,0 +1,6 @@
+flowchart TD
+ A[Read ababa and matched becomes five] --> B[Next b mismatches c]
+ B --> C[Retain suffix aba using border length three]
+ C --> D[Retry same b and matched becomes four]
+ D --> E[Read a then c and matched becomes six]
+ E --> F[End seven minus length six plus one gives start two]

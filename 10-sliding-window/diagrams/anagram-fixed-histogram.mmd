@@ -1,0 +1,6 @@
+flowchart TD
+ A["Pattern ab: need a1 b1"] --> B["Read a: warm-up width one"]
+ B --> C["Read b: window ab, query start zero"]
+ C --> D["Read a: temporary aba, do not query"]
+ D --> E["Remove old a: window ba"]
+ E --> F["Query start one: counts agree"]

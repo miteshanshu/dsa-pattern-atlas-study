@@ -1,0 +1,6 @@
+flowchart TD
+ A[Find maximal consecutive runs] --> B[Need only a longest run: retain a maximum]
+ B --> C[Need encoded output without mutation: allocate]
+ C --> D[Need specified in-place prefix: prove size bound]
+ D --> E[Need reconstruction: retain structured boundaries]
+ E --> F[Do not use a global frequency map for adjacency]

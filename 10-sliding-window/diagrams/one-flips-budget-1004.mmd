@@ -1,0 +1,6 @@
+flowchart TB
+A["Append right; enqueue its index if zero"] --> B["Live zero count exceeds k?"]
+B --> C["Exclude oldest queued zero"]
+C --> D["left = excluded index + 1"]
+D --> E["Queue and current range are immediately valid"]
+E --> F["Record right-left+1"]

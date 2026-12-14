@@ -1,0 +1,6 @@
+flowchart TD
+ A["Need best value in a moving range"] --> B
+ B["Keep indices, values ordered"] --> C
+ C["Expire front by index"] --> D
+ D["Pop weaker tail, append"] --> E
+ E["Front is the answer"]

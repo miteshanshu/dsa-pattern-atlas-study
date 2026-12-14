@@ -1,0 +1,10 @@
+flowchart TD
+    N0["Pair groups: left, right, across split"]
+    N1["Recursively count and sort each child"]
+    N2["For each left, advance qualifying right prefix"]
+    N3["Test long left greater than 2L times right"]
+    N4["Count first; merge with separate frontiers"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4

@@ -1,0 +1,4 @@
+flowchart TD
+ A["Before item i<br/>Map groups boundaries 0 through i"] --> B["Consume item i<br/>Current boundary becomes i plus 1"]
+ B --> C["Query earlier matching states<br/>Count ranges ending exactly here"]
+ C --> D["Record boundary i plus 1<br/>Invariant holds for next item"]

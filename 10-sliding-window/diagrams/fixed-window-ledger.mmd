@@ -1,0 +1,4 @@
+flowchart TD
+ A["start 0: [1,2,1]<br/>sum 4, distinct 2, once 1"] -->|remove 1, add 3| B["start 1: [2,1,3]<br/>sum 6, distinct 3, once 3"]
+ B -->|remove 2, add -2| C["start 2: [1,3,-2]<br/>sum 2, distinct 3, once 3"]
+ C -->|remove 1, add 3| D["start 3: [3,-2,3]<br/>sum 4, distinct 2, once 1"]

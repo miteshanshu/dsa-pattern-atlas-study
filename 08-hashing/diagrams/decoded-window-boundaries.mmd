@@ -1,0 +1,5 @@
+flowchart TB
+ A["Two supplementary faces<br/>UTF-16 boundaries 0, 2, 4"]
+ A --> B["Decoded ordinals 0 and 1<br/>two different points"]
+ B --> C["Result start 0, end 4<br/>length 2 decoded points"]
+ C --> D["Slice uses UTF-16 offsets<br/>best-length comparison uses ordinals"]

@@ -1,0 +1,8 @@
+graph TD
+    A[Task in hand, pool of free workers] --> B{Strongest free worker at or above the task?}
+    B -->|yes| C[Take the strongest, spend nothing]
+    B -->|no| D{Booster left?}
+    D -->|no| E[The probe fails]
+    D -->|yes| F{Any free worker at or above task minus boost?}
+    F -->|no| E
+    F -->|yes| G[Take the weakest such worker, spend one booster]

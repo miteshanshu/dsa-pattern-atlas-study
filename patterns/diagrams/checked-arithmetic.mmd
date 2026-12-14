@@ -1,0 +1,4 @@
+flowchart TD
+ A["checkedProduct with two ints"] --> B{"Exact product fits int?"}
+ B -->|yes| C["Return exact product"]
+ B -->|no| D["Throw; do not return wrapped value"]

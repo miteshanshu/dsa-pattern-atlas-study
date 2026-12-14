@@ -1,0 +1,4 @@
+flowchart TD
+    A[New ready: max of old ready and old sold] -. next state .-> B[New hold: max of old hold and old ready minus price]
+    B -. next state .-> C[New sold: old hold plus price]
+    C -. restriction .-> D[Old sold cannot fund a new buy]

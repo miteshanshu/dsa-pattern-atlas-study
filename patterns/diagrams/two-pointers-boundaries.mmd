@@ -1,0 +1,5 @@
+flowchart TD
+ A["Two boundary indices<br/>What does one move settle?"] --> B["Mirror placement on 4,1,3<br/>Swap positions 0 and 2<br/>3,1,4; center already correct"]
+ B -. "Different question" .-> C["Target pair 4 on unsorted 4,1,3<br/>4 plus 3 is too large<br/>Dropping 3 loses the valid 1 plus 3"]
+ C --> D["Placement needs index symmetry<br/>Pair elimination needs ordering<br/>Two pointers alone proves neither"]
+ style D fill:#e5f2ed,stroke:#347568

@@ -1,0 +1,6 @@
+flowchart TD
+ A[Compute pattern and window polynomial hashes] --> B[Unequal hashes rule out this start]
+ B --> C[Equal hashes require actual unit comparison]
+ C --> D[Reject a collision and continue]
+ D --> E[Accept only a fully verified candidate]
+ E --> F[Otherwise roll to the next fixed width window]

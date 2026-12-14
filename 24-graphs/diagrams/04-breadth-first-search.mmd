@@ -1,0 +1,9 @@
+flowchart TD
+    A[Source enters the queue] --> B[Read the queue size]
+    B --> C[Take that many out]
+    C --> D[Queue unread neighbours]
+    D --> E{More levels?}
+    E -->|yes| B
+    E -->|no| F[Walk finished]
+    C --> G[Mark on the way in]
+    G --> H[Each vertex enters once]

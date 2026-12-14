@@ -1,0 +1,6 @@
+flowchart TD
+ A["Expand to a sufficient sum"] --> B["Record this nonempty interval before removal"]
+ B --> C["This start has its earliest sufficient end"]
+ C --> D["Any later end for the same start is longer"]
+ D --> E["Retire start and remove its cost"]
+ E --> F["Still sufficient? Record and retire the next start"]

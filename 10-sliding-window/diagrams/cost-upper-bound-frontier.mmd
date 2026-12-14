@@ -1,0 +1,5 @@
+flowchart TD
+ A["For one end: early starts invalid, later starts valid"] --> B["New nonnegative cost cannot rescue an invalid start"]
+ B --> C["Resume at old left; remove while sum exceeds budget"]
+ C --> D["Stop at earliest feasible start, possibly empty"]
+ D --> E["Record longest for this end; retain global best separately"]

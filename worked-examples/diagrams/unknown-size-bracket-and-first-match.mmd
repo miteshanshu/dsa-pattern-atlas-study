@@ -1,0 +1,6 @@
+flowchart TD
+A["Target 9; values -1, 0, 3, 5, 9, 12"] --> B["Probe 0=-1, 1=0, 2=3: too small"]
+ B --> C["Probe 4=9 closes bracket 3..4"]
+ C --> D["mid 3 gives 5; low becomes 4"]
+ D --> E["Lower bound is 4"]
+ E --> F["Present value 9 confirms exact match"]

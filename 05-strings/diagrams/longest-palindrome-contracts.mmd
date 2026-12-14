@@ -1,0 +1,7 @@
+flowchart TD
+ A["Substring means one uninterrupted range"] --> B["Subsequence may skip positions; different problem"]
+ B --> C["UTF16 units may split a surrogate pair"]
+ C --> D["Decoded points combine valid surrogate pairs"]
+ D --> E["Return UTF16 offsets in both APIs"]
+ E --> F["Point mode maximizes point count"]
+ F --> G["Neither mode groups graphemes or normalizes"]

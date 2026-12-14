@@ -1,0 +1,5 @@
+flowchart TB
+ A["a a b a b c a b c<br/>scan every length-3 position"]
+ A --> B["Reject aab, aba, bab<br/>each has a repeated token"]
+ B --> C["Accept abc, bca, cab, abc<br/>four occurrences"]
+ C --> D["Both abc positions count<br/>do not deduplicate output text"]

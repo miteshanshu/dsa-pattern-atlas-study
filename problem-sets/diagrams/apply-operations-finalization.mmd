@@ -1,0 +1,6 @@
+flowchart TD
+ A["Before read r<br/>All pairs before r are processed<br/>write <= r"] --> B["Compare current r and r+1 if present<br/>Apply exactly this one pair operation"]
+ B --> C["Current value at r is now final<br/>Future pair operations start to its right"]
+ C --> D["If final current value is nonzero<br/>Copy it to write, then advance write"]
+ D --> E["Destination never exceeds r<br/>It cannot change r+1 or any unread pair<br/>Advance r exactly once"]
+ E --> F["After finalization scan<br/>Fill remaining output slots with zeros<br/>Separate validation still ran first"]

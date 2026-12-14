@@ -1,0 +1,6 @@
+flowchart TD
+  A[Zero to five] --> B[One cell per value]
+  B --> C[Each cell from a smaller one]
+  C --> D[Halve: shift and add the low bit]
+  D --> E[Or clear the lowest bit and add one]
+  E --> F[Every count in one pass]

@@ -1,0 +1,6 @@
+flowchart TB
+A["Smaller starts already exceed budget"] --> B["Appending cannot lower their zero count"]
+B --> C["They remain rejected"]
+C --> D["Remove from old left while invalid"]
+D --> E["First affordable start = earliest feasible start"]
+E --> F["Longest feasible range for this right"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Before scan: negative prefix | nonnegative middle | unread suffix"] --> B["read is negative: swap read with write"]
+ B --> C["Extend negative prefix; increment write"]
+ A --> D["read is zero or positive: keep middle"]
+ C --> E["Always increment read<br/>write never exceeds read"]
+ D --> E
+ E --> F["At end: boundary is write<br/>Other-group encounter order is not promised"]

@@ -1,0 +1,33 @@
+package atlas.knight;
+
+/** LeetCode 2596: read where the knight stood at each move and check every step is a knight move. */
+public final class KnightTourCheck {
+    private KnightTourCheck() { }
+
+    public static boolean checkValidGrid(int[][] grid) {
+        int size = grid.length;
+        int[] rowOf = new int[size * size];
+        int[] colOf = new int[size * size];
+        for (int r = 0; r < size; r++) {
+            for (int c = 0; c < size; c++) {
+                int move = grid[r][c];
+                if (move < 0 || move >= size * size || rowOf[move] != 0 || colOf[move] != 0) {
+                    return false;
+                }
+                rowOf[move] = r + 1;
+                colOf[move] = c + 1;
+            }
+        }
+        if (rowOf[0] != 1 || colOf[0] != 1) {
+            return false;
+        }
+        for (int move = 1; move < size * size; move++) {
+            int dr = Math.abs(rowOf[move] - rowOf[move - 1]);
+            int dc = Math.abs(colOf[move] - colOf[move - 1]);
+            if (!((dr == 2 && dc == 1) || (dr == 1 && dc == 2))) {
+                return false;
+            }
+        }
+        return true;
+    }
+}

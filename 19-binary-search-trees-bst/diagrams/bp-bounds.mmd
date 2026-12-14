@@ -1,0 +1,6 @@
+flowchart TD
+  A[The root allows everything] --> B[The left child lowers the top]
+  B --> C[The right child raises the bottom]
+  C --> D[A value must sit inside both]
+  D --> E[Equal to a bound is refused]
+  E --> F[A node far below keeps its interval]

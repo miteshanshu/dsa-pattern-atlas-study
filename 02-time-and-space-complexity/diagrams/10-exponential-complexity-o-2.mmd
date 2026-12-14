@@ -1,0 +1,5 @@
+flowchart TD
+ A["path empty; decide on 2"] --> B["skip 2: emit empty and 5"]
+ B --> C["restore path; include 2"]
+ C --> D["emit 2 and 2,5"]
+ D --> E["four snapshots, not one shared<br/>list"]

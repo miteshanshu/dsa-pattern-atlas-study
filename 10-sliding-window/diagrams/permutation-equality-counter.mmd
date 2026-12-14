@@ -1,0 +1,7 @@
+flowchart TD
+ N0["One frequency bin will change"] --> N1
+ N1["Subtract one if the old bin was unequal"] --> N2
+ N2["Apply the insertion or expiration"] --> N3
+ N3["Add one if the new bin is unequal"] --> N4
+ N4["All other bins keep their contributions"] --> N5
+ N5["Counter zero means every bin agrees"]

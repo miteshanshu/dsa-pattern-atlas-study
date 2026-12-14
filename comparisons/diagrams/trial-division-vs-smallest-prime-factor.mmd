@@ -1,0 +1,6 @@
+flowchart TD
+ A["prime factors"] --> B{"many<br/>queries?"}
+ B -->|no| C["trial<br/>division"]
+ B -->|yes| D{"setup +<br/>memory fit?"}
+ D -->|no| C
+ D -->|yes| E["SPF once<br/>check bounds"]

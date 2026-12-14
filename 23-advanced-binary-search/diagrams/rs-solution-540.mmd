@@ -1,0 +1,6 @@
+graph TD
+    A[Middle index on an even position] --> B{Midpoint equals its next value?}
+    B -->|yes| C[The pair is whole, go right]
+    B -->|no| D[The single is here or left]
+    C --> E[Interval shrinks by two]
+    D --> E

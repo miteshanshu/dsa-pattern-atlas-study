@@ -1,0 +1,4 @@
+flowchart TD
+  A[Clean the left child] --> B[Clean the right child]
+  B --> C[If this node is now a matching leaf, drop it]
+  C --> D[Otherwise keep it and return it]

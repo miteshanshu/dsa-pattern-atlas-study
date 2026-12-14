@@ -1,0 +1,6 @@
+flowchart TD
+ A["Count subarrays with an exact value S"] --> B
+ B["Window count: rule value at most S"] --> C
+ C["Window count: rule value at most S minus 1"] --> D
+ D["Subtract: exactly S remains"] --> E
+ E["Needs a rule that only grows with elements"]

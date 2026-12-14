@@ -1,0 +1,6 @@
+flowchart TD
+  A[Ask the children] --> B{Any child needs coverage}
+  B -->|yes| C[Place a camera here]
+  B -->|no| D{Any child has a camera}
+  D -->|yes| E[This node is covered]
+  D -->|no| F[Wait for the parent]

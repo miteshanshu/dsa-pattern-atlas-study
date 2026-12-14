@@ -1,0 +1,11 @@
+flowchart TD
+ A["Sort a copy"] --> B["Fix earliest position i"]
+ B --> C["Reset L=i+1 and R=n-1"]
+ C --> D{"Compare widened sum"}
+ D -->|Below| E["Retire L"]
+ D -->|Above| F["Retire R"]
+ D -->|Equal| G["Apply output contract"]
+ E --> H["Continue this suffix"]
+ F --> H
+ G --> H
+ H --> I["Then advance anchor"]

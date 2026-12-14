@@ -1,0 +1,10 @@
+flowchart TD
+    A[Sorted indexed source, no ceiling given] --> B[Probe at one, then double]
+    B --> C{Probe passes or runs past the end?}
+    C -->|no| B
+    C -->|yes| D[Bracket: half the probe to the probe]
+    D --> E[Halve inside the bracket]
+    E --> F[First index at or above the target]
+    F --> G{Value equals the target?}
+    G -->|yes| H[Index found]
+    G -->|no| I[Minus one]

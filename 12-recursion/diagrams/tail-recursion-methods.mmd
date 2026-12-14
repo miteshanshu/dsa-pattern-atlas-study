@@ -1,0 +1,6 @@
+flowchart TD
+ A["Plain recursion: work after the call"] --> B
+ B["Accumulator: work before the call"] --> C
+ C["Loop: arguments become variables"] --> D
+ D["Same answer on every case"] --> E
+ E["Only the loop skips the stack"]

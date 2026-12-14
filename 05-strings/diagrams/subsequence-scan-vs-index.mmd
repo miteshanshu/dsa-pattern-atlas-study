@@ -1,0 +1,6 @@
+flowchart TD
+ A["What is reused?"] --> B["One candidate: scan text directly"]
+ B --> C["Many online candidates: index fixed text positions"]
+ C --> D["One known lowercase batch: waiting buckets"]
+ D --> E["Need adjacency: use substring search instead"]
+ E --> F["Need counts of embeddings: different recurrence"]

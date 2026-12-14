@@ -1,0 +1,7 @@
+flowchart TD
+ A[Validate every input unit and budget] --> B[Scan all endpoints and repair exact validity]
+ B --> C[Keep earliest longest range]
+ C --> D[Count that chosen range again]
+ D --> E[Choose first tied modal letter]
+ E --> F[Collect ascending non-target indices]
+ F --> G[Copy immutable output lists]

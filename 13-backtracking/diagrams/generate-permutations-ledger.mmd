@@ -1,0 +1,8 @@
+flowchart TD
+ A["[1, 2, 3]"] --> B["Place 1"]
+ B --> C["Place 2 then 3"]
+ C --> D["Record 1 2 3"]
+ D --> E["Undo 3, place 3 then 2"]
+ E --> F["Record 1 3 2"]
+ F --> G["Undo to the top"]
+ G --> H["Next first value"]

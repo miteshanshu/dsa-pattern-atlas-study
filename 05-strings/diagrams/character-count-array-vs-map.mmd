@@ -1,0 +1,7 @@
+flowchart TD
+ A["Define the equality unit"] --> B{"Small dense validated alphabet?"}
+ B -->|yes| C["Direct index array; include zero slots"]
+ B -->|no| D["Map of observed values"]
+ D --> E["Specify sorted or first-seen order if needed"]
+ C --> F["Both store multiplicity, not positions"]
+ E --> F

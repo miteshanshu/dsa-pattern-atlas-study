@@ -1,0 +1,14 @@
+%%{init: {"themeVariables":{"fontSize":"24px"},"flowchart":{"padding":24,"wrappingWidth":320}}}%%
+flowchart TD
+ A["704 Binary Search
+Ascending unique array"] --> B["Choose one candidate interval
+Keep all possible matches"]
+ B --> C["Middle equality
+Return its original index"]
+ C --> D["Failed comparison
+Exclude the impossible side"]
+ D --> E["No candidates remain
+Return minus one"]
+ E --> F["Verify examples and boundaries
+Local checks are not
+online acceptance"]

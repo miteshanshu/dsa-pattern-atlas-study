@@ -1,0 +1,6 @@
+flowchart TD
+  A[A value below the range] --> B[Rules out its left subtree]
+  B --> C[A value above it]
+  C --> D[Rules out its right subtree]
+  D --> E[The walk in order finds the two breaks]
+  E --> F[Exchange the pair back]

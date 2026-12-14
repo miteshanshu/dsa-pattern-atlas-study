@@ -1,0 +1,5 @@
+flowchart TD
+ A["Expected 0,1,2,3<br/>Actual 3,0,1"] --> B["Combine contributions<br/>0,1,2,3,3,0,1"]
+ B --> C["Reorder algebraically<br/>0 XOR 0, 1 XOR 1, 3 XOR 3, 2"]
+ C --> D["Matched pairs become zero<br/>Unmatched expected 2 remains"]
+ D --> E["The program need not reorder input<br/>Its accumulator uses the same identity"]

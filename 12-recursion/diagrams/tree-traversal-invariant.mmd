@@ -1,0 +1,6 @@
+flowchart TD
+ A["Claim: a call lists its whole subtree"] --> B
+ B["Base: a missing node lists nothing"] --> C
+ C["Assume it for both children"] --> D
+ D["Left list, node, right list"] --> E
+ E["So it holds for the node"]

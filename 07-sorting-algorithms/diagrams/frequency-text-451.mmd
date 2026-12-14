@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input: tree"] --> B["Counts: e:2, r:1, t:1"]
+ B --> C["Higher count first<br/>e group before r and t"]
+ C --> D["Chosen tie: character ascending<br/>r precedes t, not required"]
+ D --> E["Output: eert<br/>eetr is also valid"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Values: 4, -9, 7, -1, 7; initial prefix 0, minimum 0 at boundary 0"] --> B["end 1: prefix 4 minus min 0 gives 4; minimum stays 0"]
+ B --> C["end 2: prefix -5 minus min 0 gives -5; THEN minimum becomes -5 at 2"]
+ C --> D["end 3: prefix 2 minus min -5 gives 7, range 2..3"]
+ D --> E["end 4: prefix 1 minus min -5 gives 6"]
+ E --> F["end 5: prefix 8 minus min -5 gives 13, range 2..5"]
+ F --> G["The current end never enters the minimum before its candidate"]

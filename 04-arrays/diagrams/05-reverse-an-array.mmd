@@ -1,0 +1,5 @@
+flowchart TD
+ A["Original 9,2,7,4,5<br/>left 0, right 4"] --> B["Save 9; place 5 then 9<br/>5,2,7,4,9<br/>left 1, right 3"]
+ B --> C["Save 2; place 4 then 2<br/>5,4,7,2,9<br/>left 2, right 2"]
+ C --> D["Center 7 maps to itself<br/>Stop before crossing<br/>Two swaps, no sorting"]
+ style D fill:#e5f2ed,stroke:#347568

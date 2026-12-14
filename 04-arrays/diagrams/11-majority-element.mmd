@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input [1, 1, 2, 3, 4]"] --> B["Mode is 1, with two copies"]
+ B --> C["Strict majority needs more than 5 / 2"]
+ C --> D["Two is not more than two: no majority"]
+ D --> E["Voting survivor can be 4"]
+ E --> F["Recount original input before accepting"]

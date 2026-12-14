@@ -1,0 +1,5 @@
+flowchart TD
+ A["Allowed key: 0 through 1000000<br/>Allocate one cell per key"] --> B["Add 2: cell 2 becomes true"]
+ B --> C["Add 2 again<br/>Cell 2 remains true"]
+ C --> D["Remove 2<br/>Cell 2 becomes false"]
+ D --> E["Contains 2 reads false<br/>No other cell changes"]

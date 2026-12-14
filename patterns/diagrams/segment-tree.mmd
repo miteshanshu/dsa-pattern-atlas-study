@@ -1,0 +1,5 @@
+flowchart TD
+    A[One node per stretch of days] --> B[A range add raises the covered nodes]
+    B[A range add raises the covered nodes] --> C[The raise is kept as pending]
+    C[The raise is kept as pending] --> D[A parent is its pending plus its best child]
+    D[A parent is its pending plus its best child] --> E[The root is the answer]

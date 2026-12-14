@@ -1,0 +1,7 @@
+flowchart TD
+ A["A call takes two nodes"] --> B
+ B["One missing: return the other"] --> C
+ C["Both here: new node with the sum"] --> D
+ D["Left child: merge the left children"] --> E
+ E["Right child: merge the right children"] --> F
+ F["Return the new node"]

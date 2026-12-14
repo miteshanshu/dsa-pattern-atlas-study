@@ -1,0 +1,7 @@
+flowchart TD
+ A["All starts ending at right"] --> B["At most K: suffix from leftK"]
+ A --> C["At most K-1: suffix from leftFewer"]
+ B --> D["Remove narrower suffix"]
+ C --> D
+ D --> E["Exactly K: starts in leftK to leftFewer exclusive"]
+ E --> F["Add band width to long total"]

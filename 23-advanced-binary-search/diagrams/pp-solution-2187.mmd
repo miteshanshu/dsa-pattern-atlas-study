@@ -1,0 +1,8 @@
+graph TD
+    A[The time to test] --> B[Divide by each bus]
+    B --> C[Sum the trips]
+    C --> D{Enough trips?}
+    D -->|yes| E[Search below]
+    D -->|no| F[Search above]
+    E --> G[The smallest time]
+    F --> G

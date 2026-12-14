@@ -1,0 +1,5 @@
+flowchart TD
+  A[The loop keeps one candidate] --> B[The recursion keeps it down the calls]
+  B --> C[Both cost one comparison per level]
+  C --> D[A walk answers every target at once]
+  D --> E[An array halves instead of descending]

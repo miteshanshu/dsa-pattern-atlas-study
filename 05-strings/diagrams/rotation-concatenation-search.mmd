@@ -1,0 +1,8 @@
+flowchart TD
+ A["A source split into prefix A and suffix B"] --> B["A left shift at the split produces B then A"]
+ B --> C["Doubled source is A B A B"]
+ C --> D["Window beginning after the first A is B A"]
+ D --> E["Search only equal length goals"]
+ E --> F{"An exact window exists?"}
+ F -->|Yes| G["A cyclic rotation exists"]
+ F -->|No| H["No rotation preserves this order"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["1. Is the input already text?<br/>keep meaningful leading zeroes"] --> B["2. What must the answer retain?<br/>digits, aggregate or symmetry"]
+ B --> C["3. For a numeric aggregate<br/>division can avoid storing digits"]
+ C --> D["4. For a symmetry decision<br/>compare halves or string pairs"]
+ D --> E["5. For a count formula<br/>prove exact threshold handling"]
+ E --> F["6. Check width and overflow rules<br/>before choosing an implementation"]

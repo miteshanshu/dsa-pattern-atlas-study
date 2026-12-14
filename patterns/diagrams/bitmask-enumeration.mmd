@@ -1,0 +1,6 @@
+flowchart TD
+  A[Values] --> B[Count masks up to two to the length]
+  B --> C[Read each mask's set bits]
+  C --> D[Set bit takes that value]
+  D --> E[Every mask is one subset]
+  E --> F[No recursion needed]

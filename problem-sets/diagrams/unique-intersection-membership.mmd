@@ -1,0 +1,7 @@
+flowchart TD
+ A["First input 4 9 5; available membership contains 4 9 5"] --> B["Second input starts 9; remove 9 succeeds; append 9"]
+ B --> C["Read 4; remove 4 succeeds; append 4"]
+ C --> D["Read 9 again; already removed; append nothing"]
+ D --> E["Read 8; absent from first input; append nothing"]
+ E --> F["Read 4 again; already removed; append nothing"]
+ F --> G["Return fresh result 9 4; both inputs unchanged"]

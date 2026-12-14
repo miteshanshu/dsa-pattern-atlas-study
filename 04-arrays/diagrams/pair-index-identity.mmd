@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original positions: 0 has 3; 1 has 2; 2 has 4"] --> B["Target 6: positions 1 and 2, values 2 and 4"]
+ B --> C["Plain sorted values: 2, 3, 4"]
+ C --> D["Sorted positions 0 and 2 are not original positions"]
+ D --> E["Decorated order: value 2 at original 1; value 3 at 0; value 4 at 2"]
+ E --> F["Report originals 1 and 2; input stays unchanged"]

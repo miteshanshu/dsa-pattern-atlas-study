@@ -1,0 +1,6 @@
+flowchart TD
+ A["Question: runs with sum divisible by k"] --> B
+ B["Loop: every start, every end"] --> C
+ C["O(n^2) time, O(1) space"] --> D
+ D["Map: fold prefix, count equal remainders"] --> E
+ E["O(n) time, O(k) space"]

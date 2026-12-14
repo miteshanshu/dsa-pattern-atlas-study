@@ -1,0 +1,7 @@
+graph TD
+    A[The day to test] --> B[Count bouquets in the runs]
+    B --> C{At least the number asked?}
+    C -->|yes| D[Search earlier]
+    C -->|no| E[Search later]
+    D --> F[The first day that works]
+    E --> F

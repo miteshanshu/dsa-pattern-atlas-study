@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input 3, 2, 4; target six<br/>Index zero needs value three"] --> B["No earlier value<br/>Store 3 to index zero"]
+ B --> C["Index one needs value four<br/>Absent, store 2 to index one"]
+ C --> D["Index two needs value two<br/>Earlier index one exists"]
+ D --> E["Return indices 1 and 2<br/>Distinct original positions"]

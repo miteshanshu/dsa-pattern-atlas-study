@@ -1,0 +1,6 @@
+flowchart TB
+ A["Equal keys must share a hash"] --> B["Same hash can mean unequal keys"]
+ B --> C["Always check equality"]
+ C ~~~ D["Chaining alternative<br/>unlink one owned node"]
+ D ~~~ E["Probing alternative<br/>tombstone preserves search route"]
+ E ~~~ F["Other deletion policy<br/>needs a reachability proof"]

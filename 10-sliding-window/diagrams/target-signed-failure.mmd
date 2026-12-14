@@ -1,0 +1,7 @@
+flowchart TD
+ A["Signed values can lower an extended sum"] --> B
+ B["Removing a negative can repair an insufficient range"] --> C
+ C["One left frontier is no longer safe"] --> D
+ D["Prefix deque retires sufficient starts at front"] --> E
+ E["Later smaller prefix dominates older at back"] --> F
+ F["Keep this signed contrast separate from mapped nonnegative window"]

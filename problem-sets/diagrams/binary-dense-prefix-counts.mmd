@@ -1,0 +1,7 @@
+flowchart TD
+ A["Binary values 1, 0, 1, 0, 1; goal 2"] --> B["Prefixes: 0, 1, 1, 2, 2, 3"]
+ B --> C["Seed frequency slot 0 with 1"]
+ C --> D["Boundary 3: prefix 2 needs 0; add 1"]
+ D --> E["Boundary 4: prefix 2 needs 0; add 1"]
+ E --> F["Boundary 5: prefix 3 needs 1; add 2"]
+ F --> G["Total 4; slots 0..n suffice after binary validation"]

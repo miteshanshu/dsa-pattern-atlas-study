@@ -1,0 +1,7 @@
+flowchart TD
+ A["Selected range [from,to)"] --> B["Known less [from,low)"]
+ B --> C["Known equal [low,mid)"]
+ C --> D["Unknown [mid,high]"]
+ D --> E["Known greater [high+1,to)"]
+ E --> F["Prefix before from and suffix from to<br/>are never written"]
+ F --> G["Potential = high-mid+1<br/>one less every classification"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["total = XOR of the whole array"] --> B
+ B["k = total ^ full mask"] --> C
+ C["Remove the last value by XORing it out"] --> D
+ D["Repeat for each query"]

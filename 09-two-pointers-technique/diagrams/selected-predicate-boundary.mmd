@@ -1,0 +1,4 @@
+flowchart TD
+ A["At LOOP TEST<br/>true prefix | unknown | false suffix"] --> B["If left=right: STOP and return left<br/>Otherwise inspect values[left]"]
+ B ~~~ C
+ C["Choose exactly ONE branch<br/>TRUE: advance left<br/>OR FALSE: decrease right, exchange<br/>Leave left for unknown replacement"] --> D["Either branch consumes ONE unknown<br/>Return to LOOP TEST"]

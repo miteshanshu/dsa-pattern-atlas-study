@@ -1,0 +1,8 @@
+graph TD
+    A[Sort once, build the prefix once] --> B[Candidate from the halving]
+    B --> C[Binary search for the count below]
+    C --> D[Two prefix entries give the total]
+    D --> E[Price the candidate]
+    E --> F{Inside the budget?}
+    F -->|yes| G[Raise the low end]
+    F -->|no| G2[Lower the high end]

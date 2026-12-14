@@ -1,0 +1,6 @@
+flowchart TD
+ A["Read from right: 1 3 3 2"] --> B["3 >= 2: extend maximal suffix"]
+ B --> C["3 >= 3: equality also extends suffix"]
+ C --> D["1 < 3: stop at pivot 0"]
+ D --> E["No suffix-only change can increase input"]
+ E --> F["Change this latest possible position"]

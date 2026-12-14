@@ -1,0 +1,6 @@
+flowchart TD
+ A["At right 3, pop height 0<br/>Width 1 times depth 2 = 2"] --> B["Still at right 3, pop height 2<br/>Width 2 times depth 1 = 2"]
+ B --> C["At right 5, pop height 2<br/>Width 1 times depth 1 = 1"]
+ C --> D["Still at right 5, pop height 3<br/>Width 4 times depth 1 = 4"]
+ D --> E["Pop height 4 with no left wall<br/>Add 0, then push final index"]
+ E --> F["New layers: 2 + 2 + 1 + 4 = 9<br/>Columns: 0 + 2 + 4 + 1 + 2 + 0 = 9"]

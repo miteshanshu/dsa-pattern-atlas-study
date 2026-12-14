@@ -1,0 +1,5 @@
+flowchart TD
+  A[Count every value once] --> B[Keep a min heap of k counts]
+  B --> C[The root is the weakest keeper]
+  C --> D[A weaker value is dropped at one comparison]
+  D --> E[A stronger value takes the root and walks down]

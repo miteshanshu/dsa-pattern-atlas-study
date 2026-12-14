@@ -1,0 +1,6 @@
+flowchart TD
+ A["matched prefix starts empty"] --> B["Read the next text unit"]
+ B --> C["On equality: advance matched once"]
+ C --> D["On mismatch: keep matched unchanged"]
+ D --> E["Always consume this text position once"]
+ E --> F["Stop when candidate complete or text exhausted"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Values 3, 3; target 6; map empty"] --> B["At index 0, need 3: absent"]
+ B --> C["Store value 3 at index 0"]
+ C --> D["At index 1, need 3: found earlier index 0"]
+ D --> E["Return positions 0 and 1"]
+ E --> F["If input ended after index 0, no pair existed"]
+ F --> G["Storing before querying would wrongly reuse one position"]

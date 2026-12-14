@@ -1,0 +1,9 @@
+flowchart TD
+ A["read 0,write 0"] --> B{"Unread input?"}
+ B -->|yes| C{"Nonzero?"}
+ C -->|yes| D["Append<br/>write++"]
+ C -->|no| E["Skip"]
+ D --> F["read++"]
+ E --> F
+ F --> B
+ B -->|no| G["Zero suffix<br/>Return kept count"]

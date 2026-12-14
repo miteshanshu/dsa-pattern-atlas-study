@@ -1,0 +1,5 @@
+flowchart TD
+  A[The depth is the number of nodes on the longest path down] --> B[An empty tree is zero deep]
+  B --> C[A node is one deeper than its deeper subtree]
+  C --> D[So the answer is one plus the larger of the two]
+  D --> E[A queue can count the levels instead]

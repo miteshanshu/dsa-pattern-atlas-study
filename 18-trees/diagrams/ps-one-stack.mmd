@@ -1,0 +1,5 @@
+flowchart TD
+  A[Push the root, not yet expanded] --> B[Pop it and push it back expanded]
+  B --> C[Push the right child, then the left]
+  C --> D[An expanded node is recorded]
+  D --> E[So children are recorded before parents]

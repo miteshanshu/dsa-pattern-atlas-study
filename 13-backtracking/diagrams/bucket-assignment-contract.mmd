@@ -1,0 +1,5 @@
+flowchart TD
+ A["plain: first bucket with room"] --> B["pruned: sorted, duplicates skipped"]
+ B --> C["Counters per run"]
+ C --> D["Refused inputs cost no call"]
+ D --> E["Caller array unchanged"]

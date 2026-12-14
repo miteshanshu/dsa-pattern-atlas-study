@@ -1,0 +1,5 @@
+flowchart TD
+    A[Read the digits in order] --> B[Keep them on a stack]
+    B --> C[Pop while the top is larger and removals remain]
+    C --> D[Trim the tail if removals are left]
+    D --> E[Drop leading zeros]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Official input 0,1,0,3,12<br/>read=0, write=0"] --> B["Skip read 0<br/>read 1 sees 1, write 0 is known zero<br/>Swap: 1,0,0,3,12; write=1"]
+ B --> C["Skip read 2<br/>read 3 sees 3, write 1 is known zero<br/>Swap: 1,3,0,0,12; write=2"]
+ C --> D["read 4 sees 12, write 2 is known zero<br/>Swap: 1,3,12,0,0; write=3"]
+ D --> E["Processed gap stays zero at each entry<br/>Nonzeros are appended in encounter order<br/>No final fill is needed"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Start: left = 0, right = n - 1"] --> B
+ B["Stop true when left >= right"] --> C
+ C["Stop false when the ends differ"] --> D
+ D["Call on left + 1 and right - 1"] --> E
+ E["The answer is the inner answer"]

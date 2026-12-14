@@ -1,0 +1,8 @@
+flowchart TD
+ A[Character] --> B{Lowercase vowel?}
+ B -- Yes --> C[Contribution 1]
+ B -- No --> D[Contribution 0]
+ C --> E[Fixed width indicator sum]
+ D --> E
+ E --> F[Expire indicator and add indicator]
+ F --> G[Keep largest complete count]

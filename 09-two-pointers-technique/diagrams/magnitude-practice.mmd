@@ -1,0 +1,12 @@
+flowchart TB
+ subgraph A["977 Easy"]
+ A1["Every square"] --> A2["Endpoint maximum<br/>emit to suffix"]
+ end
+ subgraph B["658 Medium"]
+ B1["k nearest survivors"] --> B2["Farthest endpoint<br/>remove, do not emit"]
+ end
+ subgraph C["719 Hard"]
+ C1["kth pair distance"] --> C2["Count pairs within d<br/>search distance value"]
+ end
+ A ~~~ B
+ B ~~~ C

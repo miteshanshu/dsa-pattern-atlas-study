@@ -1,0 +1,9 @@
+graph TD
+    A[The position] --> B[Search the number]
+    B --> C[Count digits up to it]
+    C --> D{Count reaches the position?}
+    D -->|yes| E[Search lower]
+    D -->|no| F[Search higher]
+    E --> G[Subtract the digits before]
+    F --> G
+    G --> H[The digit inside it]

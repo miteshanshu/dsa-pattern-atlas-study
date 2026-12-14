@@ -1,0 +1,10 @@
+flowchart TD
+ A[Keep both processed maxima] --> B{leftMax at most rightMax?}
+ B -->|Yes| C[Move left inward]
+ C --> D[Update leftMax and settle left depth]
+ B -->|No| E[Move right inward]
+ E --> F[Update rightMax and settle right depth]
+ D --> G{Pointers still apart?}
+ F --> G
+ G -->|Yes| A
+ G -->|No| H[All depths settled once]

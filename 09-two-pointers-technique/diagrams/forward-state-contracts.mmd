@@ -1,0 +1,16 @@
+flowchart TD
+ subgraph A[Alternative: compaction]
+ A1[Final output prefix] --> A2[Safe consumed-cell writes]
+ end
+ subgraph B[Alternative: orbit]
+ B1[One deterministic successor] --> B2[Relative speed modulo cycle]
+ end
+ subgraph C[Alternative: window]
+ C1[Live contiguous candidate] --> C2[Counts justify boundary moves]
+ end
+ subgraph D[Alternative: merge]
+ D1[Two independent sorted inputs] --> D2[Choose next output value]
+ end
+ A2 ~~~ B1
+ B2 ~~~ C1
+ C2 ~~~ D1

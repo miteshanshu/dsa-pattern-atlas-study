@@ -1,0 +1,5 @@
+flowchart TD
+    A["Every open cell on the border"] --> B["Take them all at once"]
+    B --> C["Spread over open cells"]
+    C --> D["Mark what the outside reaches"]
+    D --> E["What is left is enclosed"]

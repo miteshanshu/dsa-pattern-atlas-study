@@ -1,0 +1,5 @@
+flowchart TD
+  A[Read the values from the largest down] --> B[Keep a running total]
+  B --> C[Each value becomes its own plus the larger ones]
+  C --> D[A heap of the k largest]
+  D --> E[Its smallest member is the answer]

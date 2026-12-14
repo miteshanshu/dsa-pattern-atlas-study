@@ -1,0 +1,5 @@
+flowchart TD
+  A[A value leaves the window] --> B[A heap cannot lose its middle]
+  B --> C[The value is marked as delayed]
+  C --> D[The mark waits at the front of its heap]
+  D --> E[Only then is the value thrown away]

@@ -1,0 +1,13 @@
+graph TD
+    A[Candidate count k] --> B[Take the k easiest tasks]
+    B --> C[Take the k strongest workers]
+    C --> D[Hardest task first]
+    D --> E{Strongest free worker covers it?}
+    E -->|yes| F[Use that worker, no booster]
+    E -->|no| G{Booster left and a worker reaches it boosted?}
+    G -->|yes| H[Spend one booster on the weakest such worker]
+    G -->|no| I[The count fails]
+    F --> J{Tasks left?}
+    H --> J
+    J -->|yes| D
+    J -->|no| K[The count passes]

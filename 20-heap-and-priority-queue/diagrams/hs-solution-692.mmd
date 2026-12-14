@@ -1,0 +1,5 @@
+flowchart TD
+  A[Count every word once] --> B[Build a heap of the distinct words]
+  B --> C[Read the word at the top into the answer]
+  C --> D[Move the last word of the heap to the top]
+  D --> E[Repair over the shorter heap and repeat k times]

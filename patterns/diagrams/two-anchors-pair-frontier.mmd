@@ -1,0 +1,7 @@
+flowchart TD
+ A["Four arbitrary positions in one array"] --> B["Sort a private copy"]
+ B --> C["Choose first anchor a"]
+ C --> D["Choose second anchor b after a"]
+ D --> E["Pair search only after b"]
+ E --> F["Advance b; skip equal values within this a"]
+ F --> G["Advance a; skip equal outer values"]

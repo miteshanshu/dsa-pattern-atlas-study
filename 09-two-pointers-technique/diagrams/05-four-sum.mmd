@@ -1,0 +1,11 @@
+flowchart TD
+ A["Sorted occurrences: 0,0,0,0,0"] --> B["first 0; second 1"]
+ B --> C["Suffix positions 2 through 4"]
+ C --> D["Three equal positions choose two: 3"]
+ A --> E["first 0; second 2"]
+ E --> F["Suffix positions 3 through 4: 1"]
+ A --> G["first 1; second 2"]
+ G --> H["Suffix positions 3 through 4: 1"]
+ D --> I["Total five occurrence selections"]
+ F --> I
+ H --> I

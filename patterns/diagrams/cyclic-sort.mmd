@@ -1,0 +1,6 @@
+flowchart TD
+ A["Known value-to-home mapping<br/>Validate range before writes"] --> B["At each cursor<br/>Equal resident: advance<br/>Different resident: swap, then recheck"]
+ B --> C["A successful swap fixes one new home<br/>Correct homes remain correct"]
+ C --> D["Charge swaps to newly fixed homes<br/>Charge advances to cursor positions"]
+ D --> E["At most n of each<br/>Placement work is linear"]
+ E --> F["Final mismatch at home i<br/>Expected i+1 never occurred"]

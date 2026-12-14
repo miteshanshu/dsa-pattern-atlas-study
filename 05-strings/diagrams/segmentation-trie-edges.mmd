@@ -1,0 +1,7 @@
+flowchart TD
+ A["Trie root"] -->|a| B["a: terminal"]
+ B -->|b| C["ab: terminal"]
+ A -->|c| D["c: not terminal"]
+ D -->|d| E["cd: terminal"]
+ B --> F["Record a, then keep walking"]
+ C --> G["ab can reach cd in abcd"]

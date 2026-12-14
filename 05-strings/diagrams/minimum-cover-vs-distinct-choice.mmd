@@ -1,0 +1,9 @@
+flowchart TD
+ A["What makes a range valid?"] --> B["Contains all required copies
+Expansion preserves validity"]
+ A --> C["Contains no duplicates
+Expansion may break validity"]
+ B --> D["Minimum cover
+Record, then shrink while valid"]
+ C --> E["Longest distinct
+Shrink while invalid, then record"]

@@ -1,0 +1,5 @@
+flowchart TD
+    A[A booking is a half-open range] --> B[An ordered map keyed by start]
+    B[An ordered map keyed by start] --> C[Look at the two neighbours]
+    C[Look at the two neighbours] --> D[Free means accept]
+    D[Free means accept] --> E[Overlap counts need a sweep]

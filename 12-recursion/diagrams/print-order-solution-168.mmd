@@ -1,0 +1,6 @@
+flowchart TD
+ A["Column 0 has an empty title"] --> B
+ B["Take index = column - 1"] --> C
+ C["Call on index / 26 for the leading part"] --> D
+ D["Add the letter for index % 26 after it"] --> E
+ E["Return the title"]

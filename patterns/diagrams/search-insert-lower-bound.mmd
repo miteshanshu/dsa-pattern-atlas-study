@@ -1,0 +1,7 @@
+flowchart TD
+ A["Proven smaller prefix"] --> B["Undecided elements in low to high"]
+ B --> C["Proven not-smaller suffix"]
+ C --> D["Middle is a valid element, never high"]
+ D --> E["False predicate advances low"]
+ E --> F["True predicate lowers high"]
+ F --> G["At equality of endpoints, regions meet"]

@@ -1,0 +1,4 @@
+flowchart TD
+  A[Ask each subtree for its height] --> B[If either side is unbalanced, report it upward]
+  B --> C[If the two heights differ by more than one, report it]
+  C --> D[Otherwise return one plus the larger]

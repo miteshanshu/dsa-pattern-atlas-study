@@ -1,0 +1,6 @@
+flowchart TD
+ A["Write output and domain first"] --> B["Broad signed boolean: pairs or seen membership"]
+ B --> C["Dense small domain: direct counters are possible"]
+ C --> D["Read-only n+1 with 1 through n: entry witness"]
+ D --> E["Floyd gives constant own storage"]
+ E --> F["Do not use collision as answer or allow zero silently"]

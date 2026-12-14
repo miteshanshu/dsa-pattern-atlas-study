@@ -1,0 +1,5 @@
+flowchart TD
+ A["Values: 8, 3, 1, 2, 2, 9, 20<br/>Six distinct values"] --> B["Start 8: visit 8, 9<br/>One successful extension"]
+ B --> C["Start 1: visit 1, 2, 3<br/>Two successful extensions"]
+ C --> D["Start 20: singleton<br/>Zero successful extensions"]
+ D --> E["Three runs, three extensions<br/>d minus r = 6 minus 3"]

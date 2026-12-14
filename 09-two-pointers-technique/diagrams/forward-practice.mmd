@@ -1,0 +1,12 @@
+flowchart TD
+ subgraph E[Easy27]
+ E1[Choose retained values] --> E2[Commit stable prefix]
+ end
+ subgraph M[Medium443]
+ M1[Consume whole run] --> M2[Emit nonexpanding encoding]
+ end
+ subgraph H[Hard76, transfer state]
+ H1[Track candidate coverage] --> H2[Record then shrink while valid]
+ end
+ E2 ~~~ M1
+ M2 ~~~ H1

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Declared keys -2 through 3<br/>Six zeroed slots"] --> B["Read key 3<br/>Long offset is 3 minus -2"]
+ B --> C["Offset 5 is valid<br/>Change only slot 5"]
+ C --> D["Slot 5 now counts key 3<br/>Other slots stay unchanged"]
+ D --> E["Scan all six slots for output<br/>Include only positive counts"]

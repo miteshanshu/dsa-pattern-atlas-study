@@ -1,0 +1,5 @@
+flowchart TD
+ A["gcd 1071,462"] --> B["gcd 462,147"]
+ B --> C["gcd 147,21"]
+ C --> D["gcd 21,0<br/>base case returns 21"]
+ D --> E["waiting calls return 21<br/>no partial sums to combine"]

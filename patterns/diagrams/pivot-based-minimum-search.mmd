@@ -1,0 +1,7 @@
+flowchart TD
+ N0["Trust a distinct sorted rotation"] --> N1
+ N1["Compare middle with current right value"] --> N2
+ N2["Greater: minimum is strictly right"] --> N3
+ N3["Smaller: midpoint remains a candidate"] --> N4
+ N4["Choose a shorter closed interval"] --> N5
+ N5["One index remains: unique minimum split"]

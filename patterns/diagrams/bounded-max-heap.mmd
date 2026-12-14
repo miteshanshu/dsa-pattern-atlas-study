@@ -1,0 +1,5 @@
+flowchart TD
+  A[Keep exactly k items in a max heap] --> B[The root is the largest keeper]
+  B --> C[A larger key is dropped in one comparison]
+  C --> D[A smaller key takes the root and walks down]
+  D --> E[The heap holds the k smallest of the key]

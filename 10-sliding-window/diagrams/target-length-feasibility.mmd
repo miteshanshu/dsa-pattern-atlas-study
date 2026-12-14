@@ -1,0 +1,7 @@
+flowchart TD
+ A["Test whether some width w reaches target"] --> B
+ B["A sufficient range can extend left or right"] --> C
+ C["Nonnegative extension keeps it sufficient"] --> D
+ D["Feasible widths form a suffix of lengths"] --> E
+ E["Binary search the first feasible width"] --> F
+ F["Rescan that width for earliest sufficient start"]

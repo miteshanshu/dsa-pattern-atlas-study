@@ -1,0 +1,6 @@
+flowchart TD
+ A["Greatest sum of a nonempty contiguous range"] --> B["First keep original order; signed values may stay inside a winner"]
+ B --> C["One best range in one scan: Kadane stores best ending here"]
+ C --> D["Alternative linear view: current prefix minus smallest eligible earlier prefix"]
+ D --> E["Many specified static range queries instead: store a prefix table"]
+ E --> F["Circular and at most once per position: ordinary maximum versus valid complement"]

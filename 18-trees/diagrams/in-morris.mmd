@@ -1,0 +1,5 @@
+flowchart TD
+  A[A node with no left child is recorded] --> B[Otherwise find the node before it]
+  B --> C[Point that node's empty right at this one]
+  C --> D[Walk left, and later follow the thread back]
+  D --> E[Give the reference back before recording]

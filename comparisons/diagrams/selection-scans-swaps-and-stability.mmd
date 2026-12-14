@@ -1,0 +1,13 @@
+flowchart TD
+ A["Define the movement contract"] --> B["Equal-key order required?
+Use stable movement"]
+ B --> C["Otherwise ask if full
+suffix scans are affordable"]
+ C --> D["If yes: ordinary selection
+Quadratic key comparisons"]
+ D --> E["At most n-1 real swaps
+Two array writes each"]
+ E --> F["If scans are too slow
+Use output and key bounds"]
+ F --> G["Rank, bounded counts, efficient sorting
+are different choices"]

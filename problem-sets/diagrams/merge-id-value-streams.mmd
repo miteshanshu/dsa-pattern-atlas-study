@@ -1,0 +1,7 @@
+flowchart TD
+ A["Heads: id 1 with values 2 and 4"] --> B["Equal ids: output 1, 6; advance both"]
+ B --> C["Heads 2 and 3: output 2, 3"]
+ C --> D["Heads 4 and 3: output 3, 2"]
+ D --> E["Heads id 4: sum 5 and 1"]
+ E --> F["Output 4, 6; both streams end"]
+ F --> G["Each id once, ascending"]

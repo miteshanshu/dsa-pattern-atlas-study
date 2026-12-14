@@ -1,0 +1,10 @@
+flowchart TD
+ A["Flip the current digit bit
+at right boundary j"] --> B["Check same earlier mask
+zero odd counts"]
+ B --> C["Also check ten one-bit neighbors
+one odd count"]
+ C --> D["Take earliest matching boundary
+maximise j minus i"]
+ D --> E["Record current mask
+only when unseen"]

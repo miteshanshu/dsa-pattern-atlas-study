@@ -1,0 +1,5 @@
+flowchart TD
+ A["Checked selected interval<br/>Outside region untouched"] --> B["Settled left | live | settled right<br/>Live values still original"]
+ B --> C["Save left payload<br/>Move both mirror partners"]
+ C --> D["Two new destinations final<br/>Shrink live interval"]
+ D --> E["Zero or one live item<br/>Center maps to itself"]

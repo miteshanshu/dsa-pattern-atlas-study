@@ -1,0 +1,5 @@
+flowchart TD
+  A[Words] --> B[A mask of letters per word]
+  B --> C[Compare every pair of masks]
+  C --> D[Keep the pair with no shared bit]
+  D --> E[Largest product of lengths]

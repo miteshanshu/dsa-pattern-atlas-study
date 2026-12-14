@@ -1,0 +1,6 @@
+flowchart TD
+ A["pre[i] = max(pre[i-1], ending[i])"] --> B
+ B["Each cut gives a valid pair"] --> C
+ C["Every pair is covered by its cut"] --> D
+ D["The two sides are independent"] --> E
+ E["Best total = best cut value"]

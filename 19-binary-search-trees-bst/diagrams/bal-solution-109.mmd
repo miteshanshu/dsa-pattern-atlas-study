@@ -1,0 +1,5 @@
+flowchart TD
+  A[Count the list] --> B[Build the left subtree from half the count]
+  B --> C[Take the next value from the cursor]
+  C --> D[Build the right subtree from the rest]
+  D --> E[The cursor never goes back]

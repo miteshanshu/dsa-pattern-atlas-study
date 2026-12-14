@@ -1,0 +1,10 @@
+flowchart TD
+ subgraph U["Unstable swap trace"]
+ U1["2a,2b,1c"] --> U2["Swap 2a with 1c"]
+ U2 --> U3["1c,2b,2a<br/>valid groups; reversed 2-records"]
+ end
+ subgraph S["Stable fresh output"]
+ S1["Count group intervals"] --> S2["Read original a,b,c in order"]
+ S2 --> S3["1c,2a,2b<br/>same references; stable order"]
+ end
+ U3 ~~~ S1

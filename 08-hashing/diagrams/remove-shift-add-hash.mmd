@@ -1,0 +1,6 @@
+flowchart TD
+ A["Old: x*B^2 + y*B + z"] --> B["Remove x*B^2"]
+ B --> C["y*B + z"]
+ C --> D["Shift: y*B^2 + z*B"]
+ D --> E["Append w"]
+ E --> F["New: y*B^2 + z*B + w"]

@@ -1,0 +1,10 @@
+flowchart TD
+ N0["Trusted input: adjacent values unequal"] --> N1
+ N1["Inclusive interval has rising left boundary"] --> N2
+ N2["Interval has falling right boundary"] --> N3
+ N3["Compare a[mid] and a[mid+1]"] --> N4
+ N4["Rising: keep [mid+1,high]"] --> N5
+ N5["Falling: keep [low,mid], not mid-1"] --> N6
+ N6["Replacement edge supplies new boundary"] --> N7
+ N7["Other boundary remains unchanged"] --> N8
+ N8["One index left: strict peak certified"]

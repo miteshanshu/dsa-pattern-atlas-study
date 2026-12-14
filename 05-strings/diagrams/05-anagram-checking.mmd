@@ -1,0 +1,6 @@
+flowchart TD
+ A["Define equality: units or decoded values"] --> B["Count every first-input value"]
+ B --> C["Consume second-input values one at a time"]
+ C --> D["If a count is missing: return false"]
+ D --> E["Otherwise decrement; remove exhausted keys"]
+ E --> F["After all values: empty map means equal multisets"]

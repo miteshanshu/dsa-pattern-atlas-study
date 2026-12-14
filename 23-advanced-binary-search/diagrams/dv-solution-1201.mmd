@@ -1,0 +1,7 @@
+graph TD
+    A[The value to test] --> B[Count the multiples]
+    B --> C{Rank reached?}
+    C -->|yes| D[Search lower]
+    C -->|no| E[Search higher]
+    D --> F[The value of that rank]
+    E --> F

@@ -1,0 +1,2 @@
+flowchart TD
+ A["Every node before the current one was read"] --> B["None of them was the answer"] --> C["The loop may stop on the match"] --> D["Stopping early on an unsorted chain is wrong"] --> E["Skipping a node breaks it quietly"]

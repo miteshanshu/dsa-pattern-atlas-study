@@ -1,0 +1,7 @@
+graph TD
+    A[Top left corner] --> B[Guess a value]
+    B --> C{Count reaches k?}
+    C -->|yes| D[Keep it, search lower]
+    C -->|no| E[Search higher]
+    D --> F[Two ends meet]
+    E --> F

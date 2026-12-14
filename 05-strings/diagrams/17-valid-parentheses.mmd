@@ -1,0 +1,7 @@
+flowchart TD
+ A[Read an opening round bracket] --> B[Push expected round closer]
+ B --> C[Read an opening square bracket]
+ C --> D[Push expected square closer above round]
+ D --> E[Read square closer and pop top]
+ E --> F[Read round closer and pop top]
+ F --> G[End with no pending closer: valid]

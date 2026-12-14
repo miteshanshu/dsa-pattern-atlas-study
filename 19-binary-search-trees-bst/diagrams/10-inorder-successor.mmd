@@ -1,0 +1,5 @@
+flowchart TD
+  A[Find the value] --> B[Has a right subtree?]
+  B --> C[Yes: the leftmost value below it]
+  C --> D[No: the first ancestor larger than it]
+  D --> E[The answer is on the path or one edge off it]

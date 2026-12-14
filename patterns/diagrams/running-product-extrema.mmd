@@ -1,0 +1,6 @@
+flowchart TD
+ A["Read current value x"] --> B["Positive: order preserved. Negative: order reversed. Zero: all products zero."]
+ B --> C["Save oldHigh times x and oldLow times x"]
+ C --> D["Compare both extensions with singleton x"]
+ D --> E["Keep new high and new low"]
+ E --> F["Update global best"]

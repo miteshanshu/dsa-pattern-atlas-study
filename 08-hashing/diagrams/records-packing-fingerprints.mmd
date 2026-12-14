@@ -1,0 +1,5 @@
+flowchart TD
+ A{Variable length?} -->|yes| B[Copied content key]
+ A -->|no| C{Two int fields?}
+ C -->|yes| D[Pair record or packed long]
+ C -->|no| E[Record with all fields]

@@ -1,0 +1,6 @@
+flowchart TD
+  A[Take the next value] --> B{Above the bound}
+  B -->|yes| C[Return without consuming it]
+  B -->|no| D[Make it a node and move the pointer]
+  D --> E[Left call takes its value]
+  E --> F[Right call keeps the bound]

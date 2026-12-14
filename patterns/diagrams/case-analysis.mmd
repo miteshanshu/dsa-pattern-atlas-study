@@ -1,0 +1,6 @@
+flowchart TD
+ A["value and threshold"] --> B{"smaller?"}
+ B -->|yes| C["negative result"]
+ B -->|no| D{"larger?"}
+ D -->|yes| E["positive result"]
+ D -->|no| F["zero: equality covered"]

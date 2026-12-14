@@ -1,0 +1,6 @@
+flowchart TD
+ A["Copy both sequences in the same equality unit"] --> B["Sort copies into numeric order"]
+ B --> C["aab becomes aab; aba becomes aab"]
+ C --> D["Compare every sorted position"]
+ D --> E["Equal sequences have identical value counts"]
+ E --> F["Count both copies in auxiliary space"]

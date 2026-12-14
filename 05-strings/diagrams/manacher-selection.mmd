@@ -1,0 +1,7 @@
+flowchart TD
+ A["Only checking the whole text?"] --> B["Use the earlier two-end check"]
+ B --> C["Need longest substring with moderate input?"]
+ C --> D["Expand odd and even centres"]
+ D --> E["Need linear worst-case processing?"]
+ E --> F["Use clipped mirror radii"]
+ F --> G["Need changing input or every output? Reassess cost"]

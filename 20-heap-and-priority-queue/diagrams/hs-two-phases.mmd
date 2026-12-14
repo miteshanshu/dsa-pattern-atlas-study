@@ -1,0 +1,6 @@
+flowchart TD
+  A[The top is the largest of the heap] --> B[Swap it with the last value of the heap]
+  B --> C[The largest value is now in its final place]
+  C --> D[Only the root can break the rule]
+  D --> E[Repair the root over the shorter heap]
+  E --> F[The sorted tail is never read again]

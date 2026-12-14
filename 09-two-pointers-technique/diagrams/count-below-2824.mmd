@@ -1,0 +1,6 @@
+flowchart TD
+ A[Copy the list and sort occurrence values] --> B{Endpoint sum below target?}
+ B -->|Yes| C[Add right minus left and retire left]
+ B -->|No including equality| D[Retire right without adding]
+ C --> E[Stop when fewer than two positions remain]
+ D --> E

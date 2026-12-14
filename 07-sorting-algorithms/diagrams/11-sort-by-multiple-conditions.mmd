@@ -1,0 +1,5 @@
+flowchart TD
+ A["Compare group ascending<br/>If different, return this sign"] --> B["Only tied groups continue<br/>Compare score descending"]
+ B --> C["If scores differ, return sign<br/>Only tied scores continue"]
+ C --> D["Label tie policy: compare labels<br/>Null label after non-null"]
+ D --> E["All requested keys tie<br/>Retain source order"]

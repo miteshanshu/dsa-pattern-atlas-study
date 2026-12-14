@@ -1,0 +1,9 @@
+flowchart TD
+ A{"Which spiral contract?"} --> B["Outside corner start; complete sides retire"]
+ A --> C["Inside start; walk may leave and reenter"]
+ B --> D["Four shrinking bounds"]
+ D --> E["Read existing values or write fresh cells"]
+ C --> F["Position, direction, growing leg length"]
+ F --> G["Lengths 1,1,2,2,3,3; record only in-grid positions"]
+ E --> H["Remaining rectangle shrinks to empty"]
+ G --> I["Square rings expand until all grid cells recorded"]

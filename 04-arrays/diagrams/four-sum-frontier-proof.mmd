@@ -1,0 +1,7 @@
+flowchart TD
+ A["Two anchors fixed; left before right"] --> B["Compare long total with target"]
+ B --> C["Too small? Even largest partner fails"]
+ C --> D["If so, discard left and repeat"]
+ D --> E["Too large? Even smallest partner overshoots"]
+ E --> F["If so, discard right and repeat"]
+ F --> G["Otherwise equal: emit and skip used values"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Settle the earliest valid left for end r"] --> B["Every start left through r is valid"]
+ B --> C["Earlier starts are invalid"]
+ C --> D["Add r - left + 1 nonempty intervals"]
+ D --> E["Each interval belongs to one unique end"]
+ E --> F["Accumulate in long; do not deduplicate equal values"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Sort a copy: -4, -1, -1, 0, 1, 2"] --> B["Fix anchor index 1: value -1"]
+ B --> C["left 2 = -1; right 5 = 2; sum 0"]
+ C --> D["Emit -1,-1,2; skip used endpoint values"]
+ D --> E["left 3 = 0; right 4 = 1; sum 0"]
+ E --> F["Emit -1,0,1; pointers meet"]

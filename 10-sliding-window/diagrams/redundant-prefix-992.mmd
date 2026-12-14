@@ -1,0 +1,9 @@
+flowchart TD
+ A["Insert new value"] --> B{"Support above K?"}
+ B -->|yes| C["Drop previously trimmed singleton at left"]
+ C --> D["Reset redundant to zero"]
+ B -->|no| E["Strip leading copies while count above one"]
+ D --> E
+ E --> F["Each strip adds a remembered start"]
+ F --> G{"Exactly K types?"}
+ G -->|yes| H["Add redundant plus one"]

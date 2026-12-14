@@ -1,0 +1,5 @@
+flowchart TD
+    A[Each pile is split but never merged] --> B[Fix a pile size and count the children]
+    B[Fix a pile size and count the children] --> C[A bigger size can only serve fewer]
+    C[A bigger size can only serve fewer] --> D[Search the largest size that serves enough]
+    D[Search the largest size that serves enough] --> E[Zero when the total is short]

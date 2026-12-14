@@ -1,0 +1,5 @@
+flowchart TD
+  A[Count every value once] --> B[Place each count in the bucket of its size]
+  B --> C[Walk the buckets from the smallest count]
+  C --> D[Remove a whole value while the budget covers it]
+  D --> E[Stop at the first value the budget cannot cover]

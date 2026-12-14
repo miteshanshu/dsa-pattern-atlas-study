@@ -1,0 +1,9 @@
+flowchart TD
+ A[Enumerate both half-sum lists including zero] --> B[Sort both lists]
+ B --> C[Probe smallest left and largest right sum]
+ C --> D[Record absolute error]
+ D --> E{Equal to goal?}
+ E -->|Yes| F[Zero is globally optimal]
+ E -->|No| G{Below goal?}
+ G -->|Yes| H[Retire left row]
+ G -->|No| I[Retire right column]

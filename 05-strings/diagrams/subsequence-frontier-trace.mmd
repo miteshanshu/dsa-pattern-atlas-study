@@ -1,0 +1,6 @@
+flowchart TD
+ A["candidate aab; text aaababb"] --> B["Text 0 a: record position 0"]
+ B --> C["Text 1 a: record position 1"]
+ C --> D["Text 2 a: skip; need b"]
+ D --> E["Text 3 b: record position 3"]
+ E --> F["Return fresh witness 0, 1, 3"]

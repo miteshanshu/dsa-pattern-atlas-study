@@ -1,0 +1,6 @@
+flowchart TD
+ A["Define relation: same letter counts"] --> B["Prove equivalent inputs give equal keys"]
+ B --> C["Prove equal keys imply equivalent inputs"]
+ C --> D["Store full immutable keys with consistent hash"]
+ D --> E["Append each input occurrence once"]
+ E --> F["Partition invariant holds for every prefix"]

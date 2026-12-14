@@ -1,0 +1,5 @@
+flowchart TD
+ A["Before the step<br/>Map counts strictly earlier boundaries"] --> B["Read the next value<br/>Extend prefix XOR"]
+ B --> C["Query prefix XOR target<br/>Add its earlier frequency"]
+ C --> D["Record this prefix once<br/>It becomes earlier next time"]
+ D --> E["Invariant restored<br/>No current boundary matched itself"]

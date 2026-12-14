@@ -1,0 +1,7 @@
+graph TD
+    A[The mountain] --> B[Find the peak]
+    B --> C[Search the rising side]
+    C --> D{Found there?}
+    D -->|yes| E[Answer that index]
+    D -->|no| F[Search the falling side]
+    F --> G[Answer or minus one]

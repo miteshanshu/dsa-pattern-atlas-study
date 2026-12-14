@@ -1,0 +1,9 @@
+flowchart TD
+ A["right 3: value 2"] --> B["Wide start 0"]
+ A --> C["Narrow start 3"]
+ B --> D["Exact starts 0, 1, 2"]
+ C --> D
+ D --> E["Add 3, total 6"]
+ E --> F["right 4: value 3"]
+ F --> G["Wide 3, narrow 4"]
+ G --> H["Only start 3; total 7"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A[Define one independent unit edit] --> B[Count occurrences inside a contiguous range]
+ B --> C[Exact cost is width minus modal count]
+ C --> D[Extension cannot lower cost]
+ D --> E[Retire over-budget starts permanently]
+ E --> F[Score exact feasible frontier]
+ F --> G[Select range then target then edit indices]

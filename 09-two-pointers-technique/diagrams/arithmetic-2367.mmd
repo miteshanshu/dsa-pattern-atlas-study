@@ -1,0 +1,8 @@
+flowchart TD
+ A["Fix first value x"] --> B["Seek x+diff after first"]
+ B --> C["Seek x+2diff after second"]
+ C --> D{"Both exact matches?"}
+ D -->|Yes| E["Credit one triple"]
+ D -->|No| F["Credit none"]
+ E --> G["Advance first, targets rise"]
+ F --> G

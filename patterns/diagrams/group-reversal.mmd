@@ -1,0 +1,6 @@
+flowchart TD
+ A["One chain, group size k"]
+ A --> B["Test the next k nodes"]
+ B --> C["Rewire that group"]
+ C --> D["Join it to what follows"]
+ D --> E["Repeat; tail stays"]

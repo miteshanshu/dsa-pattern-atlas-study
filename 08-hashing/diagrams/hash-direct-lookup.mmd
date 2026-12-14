@@ -1,0 +1,4 @@
+flowchart TD
+ A["Requested key<br/>Compute stable mixed hash"] --> B["Mask with capacity minus one<br/>Select one bucket"]
+ B --> C["Visit chain candidates<br/>Check hash AND equality"]
+ C --> D["Equal key: present with value<br/>Exhausted chain: absent<br/>Null value can still be present"]

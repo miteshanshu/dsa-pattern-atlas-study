@@ -1,0 +1,8 @@
+flowchart TD
+ N0["At right r, insert text[r]"] --> N1
+ N1["Expire text[r-m] once r reaches m"] --> N2
+ N2["The settled suffix has at most m positions"] --> N3
+ N3["If shorter than m, advance right"] --> N4
+ N4["At full width, compare exact frequencies"] --> N5
+ N5["If unequal, advance right"] --> N6
+ N6["If equal, return earliest start r-m+1"]

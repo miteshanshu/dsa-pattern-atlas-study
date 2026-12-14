@@ -1,0 +1,9 @@
+graph TD
+    A[Range zero to the number] --> B[Halve the range]
+    B --> C[Test the middle]
+    C --> D{Power within the number?}
+    D -->|yes| E[Keep the low end]
+    D -->|no| F[Lower the high end]
+    E --> G[Repeat for fixed halvings]
+    F --> G
+    G --> H[The low end to that precision]

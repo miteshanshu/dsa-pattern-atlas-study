@@ -1,0 +1,10 @@
+graph TD
+    A[List and a budget] --> B[Floor: divisor one]
+    B --> C[Ceiling: largest element]
+    C --> D[Test a middle divisor]
+    D --> E[Add the ceilings]
+    E --> F{Sum within budget?}
+    F -->|yes| G[Search lower]
+    F -->|no| H[Search higher]
+    G --> I[The smallest divisor]
+    H --> I

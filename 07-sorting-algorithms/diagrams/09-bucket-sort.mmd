@@ -1,0 +1,5 @@
+flowchart TD
+ A["Keys: 42, 7, 38, 7, 91, 15, 30"] --> B["Four ordered value ranges<br/>IDs: 1, 0, 1, 0, 3, 0, 1"]
+ B --> C["Stable distribution<br/>[7,7,15] [42,38,30] [] [91]"]
+ C --> D["Sort each range locally<br/>[7,7,15] [30,38,42] [] [91]"]
+ D --> E["Concatenate ordered ranges<br/>7, 7, 15, 30, 38, 42, 91"]

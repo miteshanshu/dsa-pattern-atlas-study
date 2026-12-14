@@ -1,0 +1,8 @@
+flowchart TD
+ A[read 0 write 0] --> B[Consume aa through boundary 2]
+ B --> C[Write a2: read 2 write 2]
+ C --> D[Consume bbb through boundary 5]
+ D --> E[Write b3: read 5 write 4]
+ E --> F[Consume ten c units through boundary 15]
+ F --> G[Write c10: read 15 write 7]
+ G --> H[Only first 7 slots form the answer]

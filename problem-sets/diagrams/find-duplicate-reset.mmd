@@ -1,0 +1,6 @@
+flowchart TD
+ A["Phase one slow/fast pairs"] --> B["1 and 3; then 3 and 4"]
+ B --> C["2 and 4; then collision 4 and 4"]
+ C --> D["Reset only one pointer to origin 0"]
+ D --> E["Phase two: 1 and 2; 3 and 4; 2 and 2"]
+ E --> F["Return entry 2, not collision 4"]

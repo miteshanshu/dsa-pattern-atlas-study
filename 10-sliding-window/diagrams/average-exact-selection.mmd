@@ -1,0 +1,12 @@
+flowchart TD
+ A[Compare exact long sums
+for one positive fixed width] --> B[Keep original range
+sum and length]
+ B --> C[Double display may round
+selection stays exact]
+ C --> D[For a threshold count
+compare sum to long product]
+ D --> E[For centered integer output
+truncate toward zero]
+ E --> F[Signed negative one can be valid
+check geometry for missing]

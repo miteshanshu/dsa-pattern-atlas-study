@@ -1,0 +1,6 @@
+flowchart TD
+ A["Compare value with threshold 7"] --> B{"value less than 7?"}
+ B -->|yes| C["negative comparison result"]
+ B -->|no| D{"value greater than 7?"}
+ D -->|yes| E["positive comparison result"]
+ D -->|no| F["equal: result 0"]

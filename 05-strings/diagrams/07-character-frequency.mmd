@@ -1,0 +1,7 @@
+flowchart TD
+ A["Choose unit and alphabet"] --> B["Start with zero counts"]
+ B --> E{"Input remains?"}
+ E -->|yes| C["Read next value"]
+ C --> D["Increase exactly its count"]
+ D --> E
+ E -->|no| F["Return fresh table of complete counts"]

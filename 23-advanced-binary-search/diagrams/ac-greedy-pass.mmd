@@ -1,0 +1,8 @@
+graph TD
+    A[One distance] --> B[Take the first stall, one cow]
+    B --> C[Compare each stall with the last cow]
+    C --> D{Far enough?}
+    D -->|yes| E[Place a cow, remember the stall]
+    D -->|no| F[Skip the stall]
+    E --> G[Count of cows placed]
+    F --> G

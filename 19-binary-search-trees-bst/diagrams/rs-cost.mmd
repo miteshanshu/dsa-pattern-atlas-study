@@ -1,0 +1,5 @@
+flowchart TD
+  A[A narrow range on a chain] --> B[Still visits every node]
+  B --> C[It prunes five of the seven]
+  C --> D[A full walk never prunes]
+  D --> E[So pruning saves visits only where the tree branches]

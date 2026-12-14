@@ -1,0 +1,6 @@
+flowchart TD
+ A["Range values 2,0,2,1,1,0<br/>unknown length 6"] --> B["High swap imports 0<br/>unknown 5; mid stays"]
+ B --> C["Classify both 0s<br/>unknown lengths 4 then 3"]
+ C --> D["High swap imports 1<br/>unknown 2; mid stays"]
+ D --> E["Accept both 1s<br/>unknown lengths 1 then 0"]
+ E --> F["0,0,1,1,2,2<br/>six classifications; four swap calls"]

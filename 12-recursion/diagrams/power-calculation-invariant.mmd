@@ -1,0 +1,6 @@
+flowchart TD
+ A["Exponent 0 returns 1 mod m"] --> B
+ B["Ask once for exponent e / 2"] --> C
+ C["Square the half and reduce"] --> D
+ D["Odd exponent: multiply by x"] --> E
+ E["The result is x to the e mod m"]

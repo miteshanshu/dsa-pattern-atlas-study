@@ -1,0 +1,5 @@
+flowchart TD
+ A["Original pairs split into three sets"] --> B["Recurse within each original half<br/>Return count and sorted values"]
+ B --> C["Merge sorted halves<br/>Right value beats left suffix"]
+ C --> D["Add mid minus left<br/>Equal values choose left, add zero"]
+ D --> E["Return child counts plus cross count<br/>Sorted output supports the parent"]

@@ -1,0 +1,8 @@
+flowchart TD
+ A{More input?} -->|No| F[Return write]
+ A -->|Yes| B{Value differs?}
+ B -->|Yes| C[Copy to write]
+ C --> D[Advance write]
+ B -->|No| E[Advance read]
+ D --> E
+ E --> A

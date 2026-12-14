@@ -1,0 +1,7 @@
+flowchart TD
+ A["[0,5]: missing outer neighbours"] --> B["Rise at 2 to 3: keep [3,5]"]
+ B --> C["Left certificate: a[2] less than a[3]"]
+ C --> D["Fall at 4 to 5: keep [3,4]"]
+ D --> E["Right certificate: a[4] greater than a[5]"]
+ E --> F["Rise at 3 to 4: keep [4,4]"]
+ F --> G["Index4 beats both original neighbours"]

@@ -1,0 +1,8 @@
+flowchart TD
+ A["Choose one method<br/>Independent alternatives below"]
+ B["Earlier-index scan<br/>Quadratic time; constant state"]
+ C["Prefix complement map<br/>Expected linear time; index state"]
+ D["Sorted value/index copy<br/>n log n time; linear owned space"]
+ E["Already sorted input<br/>Two pointers; constant state"]
+
+ A ~~~ B ~~~ C ~~~ D ~~~ E

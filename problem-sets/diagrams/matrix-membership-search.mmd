@@ -1,0 +1,7 @@
+flowchart TD
+  A["Read the ordering guarantee first"] --> B["74 has separated row ranges"]
+  B --> C["74: binary-search virtual positions"]
+  C --> D["240 has sorted rows and columns only"]
+  D --> E["240: shrink the rectangle from top right"]
+  E --> F["Both use searchMatrix for membership"]
+  F --> G["Test present and absent; keep input unchanged"]

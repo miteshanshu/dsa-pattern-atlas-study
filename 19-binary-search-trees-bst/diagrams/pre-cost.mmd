@@ -1,0 +1,5 @@
+flowchart TD
+  A[One call per slot of the shape] --> B[One comparison per value]
+  B --> C[Seven values make fifteen calls]
+  C --> D[Insertion compares along a path]
+  D --> E[A chain makes insertion quadratic]

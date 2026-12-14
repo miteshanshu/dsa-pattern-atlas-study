@@ -1,0 +1,7 @@
+flowchart TD
+ A["Unit-width 1D trapped water<br/>Keep original terrain positions"] --> B["First derive inclusive column depth<br/>Smaller of two maxima minus height"]
+ B --> C["Choice for visible summaries or all depths<br/>Prefix and suffix maxima"]
+ C --> D["Alternative for total with constant extra state<br/>Processed-maximum two pointers"]
+ D --> E["Alternative for closing-boundary reasoning<br/>Monotonic stack layers"]
+ E --> F["Linear time, different state and proof<br/>Choose from the required output"]
+ F --> G["Different geometry or escape paths?<br/>Derive a new contract first"]

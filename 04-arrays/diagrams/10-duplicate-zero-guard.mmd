@@ -1,0 +1,5 @@
+flowchart TD
+ A["0, 1: both values are distinct"] --> B["Naive successor walk from 0 stays at 0"]
+ B --> C["A cycle alone does not prove duplicate zero"]
+ C --> D["Required 1 through n domain excludes zero"]
+ D --> E["Validate all values before indirect reads"]

@@ -1,0 +1,5 @@
+flowchart TD
+  A[From an index you may land inside a stretch] --> B[Track the furthest index reachable]
+  B[Track the furthest index reachable] --> C[Walk forward while the walk stays inside it]
+  C[Walk forward while the walk stays inside it] --> D[Stop when it passes the reach]
+  D[Stop when it passes the reach] --> E[The last index decides]

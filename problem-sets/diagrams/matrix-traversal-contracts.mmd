@@ -1,0 +1,6 @@
+flowchart TD
+  A["Transpose: map each source r,c to c,r"] --> B["Allocate fresh C-by-R output"]
+  B --> C["Diagonal sum: choose r=c or r+c=n-1"]
+  C --> D["Count the shared center only once"]
+  D --> E["Spiral order: remove one outside edge"]
+  E --> F["Before opposite edges, check remaining rows and columns"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Read original word"] --> B["Count a through z"]
+ B --> C["Encode every count with a separator"]
+ C --> D["Lookup full immutable String key"]
+ D --> E["Append original word, including repeats"]
+ E --> F["Return every class list"]

@@ -1,0 +1,7 @@
+flowchart TD
+    A[Path holds 0] --> B{At the last vertex?}
+    B -->|yes| C[Copy the path into the answer]
+    B -->|no| D[Add a neighbour]
+    D --> E[Walk from it]
+    E --> F[Remove it again]
+    F --> D

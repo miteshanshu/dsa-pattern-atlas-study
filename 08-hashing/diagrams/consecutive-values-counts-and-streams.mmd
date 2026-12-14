@@ -1,0 +1,8 @@
+flowchart TD
+ A["Choose state from the output"] --> B["Batch distinct run length<br/>Set plus missing predecessor"]
+ C["Neighboring values with duplicates<br/>Frequency map, not a set"]
+ D["Online sorted interval snapshot<br/>Ordered interval map"]
+ E["Position order matters<br/>Do not discard indices or order"]
+ B ~~~ C
+ C ~~~ D
+ D ~~~ E

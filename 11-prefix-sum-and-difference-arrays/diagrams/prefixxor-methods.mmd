@@ -1,0 +1,6 @@
+flowchart TD
+ A["Question: XORs over runs of one array"] --> B
+ B["Walk: XOR each range directly"] --> C
+ C["O(length) per query, O(1) space"] --> D
+ D["Prefix: boundaries cancel"] --> E
+ E["O(1) per query after O(n) build"]

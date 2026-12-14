@@ -1,0 +1,4 @@
+flowchart TD
+  A[Ask each subtree for its run] --> B[Keep a side only if the child has the same value]
+  B --> C[Update the best with both sides added]
+  C --> D[Return the longer matching side]

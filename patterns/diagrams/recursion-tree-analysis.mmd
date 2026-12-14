@@ -1,0 +1,5 @@
+flowchart TD
+ A["1 range of length 8"] --> B["2 ranges of length 4"]
+ B --> C["4 ranges of length 2"]
+ C --> D["8 singleton ranges"]
+ D --> E["constant combine work: total<br/>proportional to 15 calls"]

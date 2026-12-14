@@ -1,0 +1,5 @@
+flowchart TD
+ A["PHASE 1: binary filter<br/>positive prefix [0,m)<br/>ignore nonpositive suffix"] --> B["Original prefix values all >0<br/>No zero or MIN_VALUE"]
+ B --> C["PHASE 2: recover magnitude v<br/>if v<=m, mark cell v-1<br/>negative once, never toggle"]
+ C --> D["PHASE 3: first positive cell i<br/>candidate i+1 is missing"]
+ D --> E["If none remains positive<br/>return m+1<br/>m occurrences cannot fill m+1 candidates"]

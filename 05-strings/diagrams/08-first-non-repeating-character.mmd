@@ -1,0 +1,8 @@
+flowchart TD
+ A[Read the complete string] --> B[Count every value]
+ B --> C[Scan original positions from left]
+ C --> D{Count is one?}
+ D -->|Yes| E[Return original position]
+ D -->|No| F[Advance to next position]
+ F --> C
+ C -->|No position remains| G[Return minus one]

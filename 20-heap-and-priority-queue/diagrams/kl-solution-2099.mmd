@@ -1,0 +1,5 @@
+flowchart TD
+  A[Keep a min heap of k values] --> B[And the place each value came from]
+  B --> C[A larger value replaces the smallest kept]
+  C --> D[Sort the k places at the end]
+  D --> E[Read the answer in the array order]

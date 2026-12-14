@@ -1,0 +1,6 @@
+flowchart TD
+ A["Reject n below 0 or above the limit"] --> B
+ B["Base case: n is 0"] --> C
+ C["Pre-order step before the call"] --> D
+ D["Call on the smaller input"] --> E
+ E["Post-order step after the call"]

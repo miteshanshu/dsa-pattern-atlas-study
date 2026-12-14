@@ -1,0 +1,6 @@
+flowchart TD
+ A["Same right-maximum output<br/>Original: 4, 8, 2"] --> B["Method 1: forward baseline<br/>Rescan each strict suffix"]
+ B --> C["Suffix reads repeat<br/>Quadratic time<br/>Constant auxiliary state"]
+ C -->|"Alternative method"| D["Method 2: reverse reuse<br/>Retain original suffix maximum"]
+ D --> E["Each value extends state once<br/>Linear time<br/>Constant auxiliary state"]
+ E --> F["Both mutate to 8, 2, -1<br/>Same ownership and output"]

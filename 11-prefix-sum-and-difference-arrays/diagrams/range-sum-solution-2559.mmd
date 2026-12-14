@@ -1,0 +1,5 @@
+flowchart TD
+ A["Flag each word: vowel at both ends"] --> B
+ B["Prefix counts of the flags"] --> C
+ C["Query l to r: count[r + 1] minus count[l]"] --> D
+ D["One subtraction per query"]

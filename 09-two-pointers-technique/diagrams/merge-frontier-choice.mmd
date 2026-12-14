@@ -1,0 +1,12 @@
+flowchart TD
+ subgraph O["Alternative: emit all occurrences"]
+ O1["Two sorted heads"] --> O2["Choose smaller<br/>Stable prefix is final"]
+ end
+ subgraph I["Alternative: interval overlap"]
+ I1["Intersect current intervals"] --> I2["Expire earlier end"]
+ end
+ subgraph P["Alternative: path score"]
+ P1["Accumulate separate histories"] --> P2["Join only at common key"]
+ end
+ O2 ~~~ I1
+ I2 ~~~ P1

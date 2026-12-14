@@ -1,0 +1,7 @@
+flowchart TD
+ A["Consumed prefix: 2, 3, 4<br/>Next key: 2b"] --> B["Save key 2b<br/>Logical hole at index 3"]
+ B --> C["Shift 4 right<br/>Hole moves to 2"]
+ C --> D["Shift 3 right<br/>Hole moves to 1"]
+ D --> E["Predecessor 2a is equal<br/>Stop, do not cross it"]
+ E --> F["Place 2b at 1<br/>Prefix: 2a, 2b, 3, 4"]
+ F --> G["Consume next key<br/>Prefix ordered, not globally final"]

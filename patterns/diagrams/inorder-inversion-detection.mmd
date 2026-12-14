@@ -1,0 +1,7 @@
+flowchart TD
+  A[Read the tree in order] --> B[Compare each value with the one before]
+  B --> C[Descents mark the misplaced values]
+  C --> D[First descent gives the larger]
+  C --> E[Last descent gives the smaller]
+  D --> F[Exchange them and the order increases]
+  E --> F

@@ -1,0 +1,6 @@
+flowchart TD
+ A["A read hits its node"]
+ A --> B["Unlink it in two writes"]
+ B --> C["Attach at the front in four"]
+ C --> D["Six writes per read"]
+ D --> E["No scan at all"]

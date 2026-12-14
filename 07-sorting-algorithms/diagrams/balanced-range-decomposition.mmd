@@ -1,0 +1,10 @@
+flowchart TD
+    N0["Range [lo,hi), length below 2 stops"]
+    N1["Split at lo plus half the length"]
+    N2["Solve both strictly smaller children"]
+    N3["Each returns sorted original occurrences"]
+    N4["Linear combine proves parent contract"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4

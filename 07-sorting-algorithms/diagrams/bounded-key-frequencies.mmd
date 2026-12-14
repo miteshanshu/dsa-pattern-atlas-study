@@ -1,0 +1,7 @@
+flowchart TD
+ A["Known signed interval: -1 through 2"] --> B["Compute width 4 in long; check caller budget"]
+ B --> C["Validate every key before counter allocation"]
+ C --> D["Allocate one counter per possible key"]
+ D --> E["For 2, -1, 2, 0, -1 increment offsets"]
+ E --> F["Final counts: 2, 1, 0, 2"]
+ F --> G["Counts preserve multiplicity, not record order"]

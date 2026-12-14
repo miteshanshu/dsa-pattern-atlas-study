@@ -1,0 +1,7 @@
+flowchart TD
+ A["nums1: 1, 2, 3, spare, spare, spare"] --> B["nums2: 2, 5, 6"]
+ B --> C["Largest 6 goes at index 5"]
+ C --> D["Next 5 at 4, then 3 at 3"]
+ D --> E["Equal 2: source 2 at index 2"]
+ E --> F["No source remains; leave first 1, 2"]
+ F --> G["Final: 1, 2, 2, 3, 5, 6"]

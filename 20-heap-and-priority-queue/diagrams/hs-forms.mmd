@@ -1,0 +1,5 @@
+flowchart TD
+  A[Heap sort needs no second array] --> B[And it stays inside the logarithm bound]
+  B --> C[But equal values may come out in either order]
+  C --> D[And its reads jump between parent and child]
+  D --> E[So a merge sort is often faster in practice]

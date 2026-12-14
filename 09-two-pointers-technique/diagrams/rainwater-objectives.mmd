@@ -1,0 +1,18 @@
+flowchart TD
+ subgraph R[Rainwater column methods]
+ direction TB
+ A["Rescan inclusive bounds<br/>Quadratic time, constant state"]
+ B["Prefix and suffix arrays<br/>Linear time, linear arrays"]
+ C["Running certified bounds<br/>Linear time, constant state"]
+ D["Split at global peak<br/>Linear time, constant state"]
+ A ~~~ B
+ B ~~~ C
+ C ~~~ D
+ end
+ subgraph O[Different objectives]
+ direction TB
+ E["Container: maximum pair rectangle<br/>Retire dominated endpoint families"]
+ F["Stack: newly closed water layers<br/>Charge each index push and pop"]
+ E ~~~ F
+ end
+ R ~~~ O

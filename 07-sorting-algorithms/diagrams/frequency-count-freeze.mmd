@@ -1,0 +1,5 @@
+flowchart TD
+ A["n occurrences<br/>May contain repeated keys"] --> B["Count into u groups<br/>Retain required tie metadata"]
+ B --> C["Immutable rank fields<br/>Frequency plus explicit tie"]
+ C --> D["Compare u groups<br/>Not n copies"]
+ D --> E["Expand n output items<br/>Or return groups if requested"]

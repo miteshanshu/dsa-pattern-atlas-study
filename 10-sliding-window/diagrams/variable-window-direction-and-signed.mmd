@@ -1,0 +1,7 @@
+flowchart TD
+ A["Choose the reason for deleting a start"] --> B["Upper-budget scan: excess persists under extension"]
+ B --> C["Its settled live interval is feasible"]
+ C --> D["Different lower-target scan: earliest sufficient end recorded"]
+ D --> E["Its settled live interval is insufficient"]
+ E --> F["Signed-prefix alternative: fulfilled fronts, dominated backs"]
+ F --> G["Its deque is a prefix frontier, not one live interval"]

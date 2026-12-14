@@ -1,0 +1,7 @@
+flowchart TD
+ A["Course extension: 2, 2, 2, 10, 6<br/>Duplicates are allowed here"] --> B["Remove one occurrence of each extreme<br/>One 2 and one 10 leave<br/>Survivors: 2, 2, 6"]
+ B --> C["Retained total 10; survivor count 3<br/>Correct average: 10 / 3"]
+ C -. "Different rule, restart the input" .-> D["A different question removes<br/>every extreme occurrence<br/>Only the 6 remains"]
+ D --> E["Its average would be 6.0<br/>The two exclusion rules<br/>give different answers"]
+ style C fill:#e5f2ed,stroke:#347568
+ style D fill:#fce9e7,stroke:#ca382f

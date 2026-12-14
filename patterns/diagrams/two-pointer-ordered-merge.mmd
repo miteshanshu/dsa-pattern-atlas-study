@@ -1,0 +1,7 @@
+flowchart TD
+ A["Left: 1, 4A, 4B; right: 2, 4C"] --> B["Heads 1 and 2: emit 1"]
+ B --> C["Heads 4A and 2: emit 2"]
+ C --> D["Equal keys: emit left 4A"]
+ D --> E["Equal keys: emit left 4B"]
+ E --> F["Left empty: append right 4C"]
+ F --> G["Stable result: 1, 2, 4A, 4B, 4C"]

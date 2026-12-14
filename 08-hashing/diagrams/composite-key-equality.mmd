@@ -1,0 +1,7 @@
+flowchart TD
+ A[Mutable input state] --> B[Copy needed fields]
+ B --> C[Immutable exact key]
+ C --> D[Insert using stable hash]
+ A --> E[Input changes later]
+ E --> F[Build a new snapshot]
+ F --> G[Separate key for new state]

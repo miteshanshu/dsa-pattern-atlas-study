@@ -1,0 +1,7 @@
+flowchart TD
+ N0["No rotation guarantee: scan or certify"] --> N1
+ N1["Trusted distinct rotation: logarithmic search"] --> N2
+ N2["Fixed last predicate: distinct inputs only"] --> N3
+ N3["Duplicate tie: discard one equal endpoint"] --> N4
+ N4["Checked certification adds linear work"] --> N5
+ N5["Trace records add storage; raw core does not"]

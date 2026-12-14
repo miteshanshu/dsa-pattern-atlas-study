@@ -1,0 +1,8 @@
+flowchart TD
+ A["Two sorted input runs"] --> B["Fresh output contract: forward merge"]
+ B --> C["Read heads forward; emit smaller"]
+ C --> D["Equal keys: take left first"]
+ D --- E["Reserved-tail contract: backward merge"]
+ E --> F["Read tails backward; emit larger"]
+ F --> G["Equal keys: take right first"]
+ G --- H["No spare tail: reverse proof does not apply"]

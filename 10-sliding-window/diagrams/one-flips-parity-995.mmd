@@ -1,0 +1,6 @@
+flowchart TB
+A["At i, remove an expiring flip"] --> B["Effective bit = original xor active parity"]
+B --> C["One: advance without a new flip<br/>Zero: a start at i is forced"]
+C --> D["For a forced start, check k against n-i"]
+D --> E["Too short: return impossible<br/>Fits: toggle parity; expire at i+k"]
+E --> F["Continue through the remaining indices"]

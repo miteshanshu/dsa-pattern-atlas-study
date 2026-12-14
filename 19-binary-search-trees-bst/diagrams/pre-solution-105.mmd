@@ -1,0 +1,5 @@
+flowchart TD
+  A[Remember each position in the inorder] --> B[The first preorder value is the root]
+  B --> C[Its inorder position counts the left subtree]
+  C --> D[Cut both orders at that count]
+  D --> E[Recurse on the two sides]

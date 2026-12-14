@@ -1,0 +1,7 @@
+flowchart TD
+ A["Match cross-source outer shell"] --> B{"Next cross pair differs?"}
+ B -->|no unresolved pair| C["A center cut works"]
+ B -->|yes| D["Cut cannot lie inside that pair"]
+ D --> E["Try whole prefix-source middle"]
+ E --> F["Or whole suffix-source middle"]
+ F --> G["Repeat with source roles exchanged"]

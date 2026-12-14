@@ -1,0 +1,7 @@
+flowchart TD
+ A["Plain call waits for the smaller call"] --> B
+ B["Add an argument: the answer so far"] --> C
+ C["Do the work before the call"] --> D
+ D["The call is the last action"] --> E
+ E["Base case returns the answer so far"] --> F
+ F["Same function as a loop"]

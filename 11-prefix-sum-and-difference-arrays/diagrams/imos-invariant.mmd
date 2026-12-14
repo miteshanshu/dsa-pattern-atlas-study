@@ -1,0 +1,6 @@
+flowchart TD
+ A["Start mark adds delta"] --> B
+ B["Stop mark one past the end subtracts it"] --> C
+ C["Running sum at i counts covering ranges"] --> D
+ D["Wrapped range is two ordinary ranges"] --> E
+ E["value(i) is exact"]

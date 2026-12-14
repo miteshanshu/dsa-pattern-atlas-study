@@ -1,0 +1,11 @@
+flowchart TD
+ subgraph RW[Read and write state]
+ A[Final prefix before write] --> B[Inspected gap before read]
+ B --> C[Unread suffix starts at read]
+ C --> D[Copy only into consumed positions]
+ end
+ subgraph OR[Orbit state, separate alternative]
+ E[Follow one successor] --> F[One step versus two steps]
+ F --> G[Relative progress detects a cycle]
+ end
+ D ~~~ E

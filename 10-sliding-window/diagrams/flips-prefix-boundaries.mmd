@@ -1,0 +1,7 @@
+flowchart TB
+A["Fix start s"] --> B["Cost = prefix[end] - prefix[s]"]
+B --> C["Affordable ends come before forbidden ends"]
+C --> D["Search inclusive [s,n] with upper midpoint"]
+D --> E["Affordable: lo = mid<br/>Otherwise: hi = mid - 1"]
+E --> F["Repeat until lo = hi"]
+F --> G["lo is the farthest affordable end"]

@@ -1,0 +1,5 @@
+flowchart TB
+ A["Incoming index 3, value 1<br/>distance bound 2"]
+ A --> B["Previous allowed positions<br/>indices 1 and 2 only"]
+ B --> C["Old value 1 at index 0<br/>already expired"]
+ C --> D["No match in 2 3<br/>do not report a duplicate"]

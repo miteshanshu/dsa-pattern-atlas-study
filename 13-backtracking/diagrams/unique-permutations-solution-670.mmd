@@ -1,0 +1,6 @@
+flowchart TD
+ A["Digits of the number"] --> B["Record the last position of each digit"]
+ B --> C["Read from the left"]
+ C --> D["Find a larger digit to the right"]
+ D --> E["Take its rightmost copy"] --> F
+ F["Swap once and stop"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Unresolved interval; all outside pairs equal"] --> B["Compare first and last unresolved values"]
+ B --> C["Equal: retire both endpoints"]
+ B --> D["Different: exact palindrome is false"]
+ C --> E["Fewer than two values remain: true"]

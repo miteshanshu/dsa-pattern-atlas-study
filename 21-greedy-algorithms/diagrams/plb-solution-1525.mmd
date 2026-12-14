@@ -1,0 +1,5 @@
+flowchart TD
+    A[Count distinct on the right] --> B[Move the cut one step]
+    B --> C[Add the character to the left]
+    C --> D[Drop it from the right when it was its last]
+    D --> E[Count equal counts]

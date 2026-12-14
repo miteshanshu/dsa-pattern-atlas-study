@@ -1,0 +1,5 @@
+flowchart TD
+  A[The task just run cannot run again soon] --> B[A max heap gives the most frequent allowed]
+  B --> C[A queue holds the tasks cooling down]
+  C --> D[Release each when its cooldown ends]
+  D --> E[Idle only when the queue blocks all]

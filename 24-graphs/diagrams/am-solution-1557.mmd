@@ -1,0 +1,6 @@
+flowchart TD
+    A[Edges] --> B[Mark the head of each edge]
+    B --> C[Column of who is entered]
+    C --> D{Entered?}
+    D -->|yes| E[Reachable, leave it out]
+    D -->|no| F[Add to the answer]

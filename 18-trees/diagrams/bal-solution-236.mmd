@@ -1,0 +1,4 @@
+flowchart TD
+  A[Ask the left subtree for a match] --> B[Ask the right subtree for a match]
+  B --> C[Both sides found, so this node is the answer]
+  C --> D[One side found, so pass it up]

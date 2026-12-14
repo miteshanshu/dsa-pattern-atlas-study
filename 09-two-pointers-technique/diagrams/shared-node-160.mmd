@@ -1,0 +1,8 @@
+flowchart TD
+ A[Judge supplies two acyclic heads] --> B[a equals b by reference?]
+ B -->|yes| C[Return a, including null]
+ B -->|no| D[Update a from old a
+Update b from old b]
+ D --> E[Use next when non-null
+Otherwise other original head]
+ E --> B

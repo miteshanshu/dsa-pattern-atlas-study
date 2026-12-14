@@ -1,0 +1,5 @@
+flowchart TD
+ A["One legal move clears two ones<br/>in the same column"] --> B["Every column keeps its parity<br/>Odd cannot finish at zero"]
+ B --> C["Even counts are sufficient<br/>Pair and clear each column"]
+ C --> D["Beautiful means range XOR zero<br/>Two boundary prefixes are equal"]
+ D --> E["Count earlier equal prefixes<br/>Then record the new one"]

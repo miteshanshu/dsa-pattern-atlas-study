@@ -1,0 +1,8 @@
+flowchart TD
+    A[Edge list] --> B[Undirected: count both ends]
+    A --> C[Directed: count tail and head]
+    B --> D[Degrees: 1, 3, 1, 1]
+    D --> E[Sum six for three edges]
+    C --> F[Leaves: 2, 1, 0]
+    C --> G[Enters: 0, 1, 2]
+    F --> H[Both columns add to three]

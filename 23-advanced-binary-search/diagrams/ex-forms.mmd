@@ -1,0 +1,11 @@
+flowchart TD
+    A[A boundary to find] --> B{Range given?}
+    B -->|no, and the source is indexed| C[Double a probe, then halve the bracket]
+    B -->|yes| D{Asked once or many times?}
+    D -->|once| E[Halve inside the given range]
+    D -->|many times| F[Build a table, then halve per query]
+    B -->|no, and the source is read once| G[Scan and keep the first that fits]
+    C --> H[Twice a logarithm]
+    E --> I[One logarithm]
+    F --> J[A pass and a logarithm per query]
+    G --> K[The length of the array]

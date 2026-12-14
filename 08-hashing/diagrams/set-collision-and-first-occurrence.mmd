@@ -1,0 +1,5 @@
+flowchart TD
+ A["Four buckets, both hashes 2112<br/>Add Aa: bucket 0 is Aa"] --> B["Add BB: bucket 0 is BB, Aa<br/>Size is 2"]
+ B --> C["Equal Aa arrives again<br/>Size remains 2"]
+ C --> D["Remove Aa<br/>Bucket 0 is BB"]
+ D --> E["Query BB: true<br/>Original key survives"]

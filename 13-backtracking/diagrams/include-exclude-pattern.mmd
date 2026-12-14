@@ -1,0 +1,7 @@
+flowchart TD
+ A["Keep the current list"] --> B
+ B["Try every later index"] --> C
+ C["Add the item and recurse"] --> D
+ D["Remove the item"] --> E
+ E["One subset per call"] --> F
+ F["Two to the n calls"]

@@ -1,0 +1,8 @@
+flowchart TD
+ A["Retained positions 2 and 8: A / a"] --> B["Equal folded pair settles"]
+ B --> C["Skip commas at physical 3 and 7"]
+ C --> D["Physical 4 and 6: b / C"]
+ D --> E["Return mismatch 4,6; no edit claimed"]
+ E ~~~ F["Separate splice: ulacfd / jizalu"]
+ F --> G["Cross shell u/u, l/l, a/a"]
+ G --> H["Cut 3 gives ula + alu"]

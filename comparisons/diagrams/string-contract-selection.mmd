@@ -1,0 +1,7 @@
+flowchart TD
+ A["Need count of one UTF-16 unit?"] -->|Yes| B["countCodeUnit<br/>One index increment per visit"]
+ A -->|No| C["Need a decoded numeric value?"]
+ C -->|Yes| D["countCodePoint<br/>Width-aware offset advance"]
+ C -->|No| E["Need ASCII letter conversion<br/>or English last-word length?"]
+ E -->|Yes| F["Use the stated alphabet contract<br/>Do not widen it silently"]
+ E -->|No| G["Choose a separate segmentation<br/>normalization or locale contract"]

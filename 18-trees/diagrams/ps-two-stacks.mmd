@@ -1,0 +1,5 @@
+flowchart TD
+  A[Push the root on the first stack] --> B[Pop it and push it on the second]
+  B --> C[Push its left, then its right]
+  C --> D[The second stack fills node right left]
+  D --> E[Empty it to get the reverse]

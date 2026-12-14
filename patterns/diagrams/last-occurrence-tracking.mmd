@@ -1,0 +1,5 @@
+flowchart TD
+    A[Record the last index of every character] --> B[Walk the string]
+    B --> C[Carry the furthest last index]
+    C --> D[Cut where the scan reaches it]
+    D --> E[Or drop a character from a suffix]

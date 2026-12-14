@@ -1,0 +1,8 @@
+flowchart TD
+ A["Values in an array"] --> B
+ B["Pick a free value"] --> C
+ C["Place it in the next slot"] --> D
+ D["Free part gets smaller"] --> E
+ E["No slot left"] --> F
+ F["Record the order"] --> G
+ G["Undo and try the next value"]

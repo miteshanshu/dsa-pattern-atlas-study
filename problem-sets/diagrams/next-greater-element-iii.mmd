@@ -1,0 +1,7 @@
+flowchart TD
+ A["Decimal digits in fresh storage"] --> B["Run next permutation"]
+ B --> C["False status means no successor: return -1"]
+ C --> D["For true status, continue with changed digits"]
+ D --> E["Accumulate at most 10 digits in long"]
+ E --> F["Above 2147483647: return -1"]
+ F --> G["Otherwise cast to int and return"]

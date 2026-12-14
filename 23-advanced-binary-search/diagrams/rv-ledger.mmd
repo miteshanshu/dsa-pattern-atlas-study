@@ -1,0 +1,9 @@
+graph TD
+    A[Two ends of a real range] --> B[Test the midpoint]
+    B --> C{Passes?}
+    C -->|no| D[Failing end rises]
+    C -->|yes| E[Passing end falls]
+    D --> F[Halvings left?]
+    E --> F
+    F -->|yes| B
+    F -->|no| G[Report the passing end]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Read A,C,G,T as two bits"] --> B["Shift key left by 2"]
+ B --> C["Append digit; keep low 20 bits"]
+ C --> D{"At least ten letters read?"}
+ D -->|Yes| E["State 0: remember once"]
+ E --> F["Next occurrence: emit and mark 2"]
+ F --> G["Further occurrences: no duplicate output"]

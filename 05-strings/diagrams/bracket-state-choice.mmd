@@ -1,0 +1,6 @@
+flowchart TD
+ A[Need to validate nested brackets] --> B[More than one bracket type]
+ B --> C[Retain pending type order with a stack]
+ C --> D[One type only: identical pending needs]
+ D --> E[Depth can represent the stack]
+ E --> F[Need output too: count builder storage separately]

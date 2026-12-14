@@ -1,0 +1,4 @@
+flowchart TD
+ A["Input 2,1,2,2<br/>Only 2 to 1 is a strict drop"] --> B["Equal 2 to 2 edges are not drops<br/>Cut before 1 gives 1,2,2,2"]
+ B --> C["All equal 7,7,7 has zero drops<br/>It is already nondecreasing<br/>Zero rotations are allowed"]
+ C --> D["Increasing 1,2,3 has one wrap drop<br/>That is also valid<br/>The test is at most one, not exactly zero"]

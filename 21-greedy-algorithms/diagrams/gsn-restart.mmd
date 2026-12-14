@@ -1,0 +1,5 @@
+flowchart TD
+  A[A start fails at the station where the balance goes negative] --> B[Every later start in that stretch arrives with less]
+  B[Every later start in that stretch arrives with less] --> C[So it fails there too]
+  C[So it fails there too] --> D[The next station is the only candidate left]
+  D[The next station is the only candidate left] --> E[One pass tests every start]

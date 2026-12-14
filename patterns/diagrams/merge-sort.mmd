@@ -1,0 +1,6 @@
+flowchart TD
+ A["Split the chain at the middle"]
+ A --> B["Sort both halves"]
+ B --> C["Merge two sorted runs"]
+ C --> D["Repeat until one run"]
+ D --> E["n log n time, log n depth"]

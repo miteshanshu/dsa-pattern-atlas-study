@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input 1,0,2,3<br/>One zero,virtual length 5"] --> B["Read 3,virtual write 4<br/>Discard outside output"]
+ B --> C["Read 2,write 3<br/>Keep value 2"]
+ C --> D["Read zero<br/>Write zero at 2 and 1"]
+ D --> E["Read 1,write 0<br/>Result 1,0,0,2"]

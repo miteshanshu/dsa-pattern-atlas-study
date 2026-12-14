@@ -1,0 +1,6 @@
+flowchart TD
+  A[Ask the children] --> B{Both are search trees}
+  B -->|no| C[Report not a search tree]
+  B -->|yes| D{The value sits between the range}
+  D -->|no| C
+  D -->|yes| E[Record the sum and report the range]

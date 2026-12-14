@@ -1,0 +1,7 @@
+flowchart TD
+ A["A different order"] --> B["Its first value has a free copy"]
+ B --> C["The search takes that copy"]
+ C --> D["Equal copies are interchangeable"]
+ D --> E["Only one copy is ever taken first"]
+ E --> F["The path is unique"] --> G
+ G["The order is written once"]

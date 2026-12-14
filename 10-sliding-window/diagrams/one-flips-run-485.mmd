@@ -1,0 +1,5 @@
+flowchart TB
+A["Read the next binary value"] --> B["One: extend the current run<br/>Zero: reset the current run to 0"]
+B --> C["After either case, update historical best"]
+C --> D["Example current runs<br/>1, 2, 0, 1, 2, 3"]
+D --> E["Return historical best 3"]

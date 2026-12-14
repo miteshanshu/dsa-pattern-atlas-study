@@ -1,0 +1,6 @@
+flowchart TD
+ A["right 4, width 3, left 2"] --> B["Old negative positions: 1, 2"]
+ B --> C["Expire 1 because 1 is less than left"]
+ C --> D["Keep position 2, value -9"]
+ D --> E["Incoming value 5 is not appended"]
+ E --> F["Front 2 is earliest active negative"]

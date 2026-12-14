@@ -1,0 +1,16 @@
+flowchart TD
+ subgraph F[Filter trace]
+ F1[Read 3: skip, write 0] --> F2[Read 0: commit, write 1]
+ F2 --> F3[Read 3: skip, write 1]
+ F3 --> F4[Later prefix: 0, 2, 2, -1]
+ end
+ subgraph R[Separate run trace]
+ R1[Consume twelve b cells] --> R2[Emit b then digits 1 and 2]
+ R2 --> R3[Write 4, read 13]
+ end
+ subgraph O[Separate orbit trace]
+ O1[Meet at ID 3] --> O2[Reset then move together]
+ O2 --> O3[Entry ID 2]
+ end
+ F4 ~~~ R1
+ R3 ~~~ O1

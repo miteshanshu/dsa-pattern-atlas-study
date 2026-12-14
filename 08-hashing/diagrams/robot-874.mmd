@@ -1,0 +1,8 @@
+flowchart TD
+ A[Forward command] --> B[Compute next unit cell]
+ B --> C{Blocked packed cell?}
+ C -->|yes| D[End this move only]
+ C -->|no| E[Enter cell and update best]
+ E --> F{More steps?}
+ F -->|yes| B
+ F -->|no| G[Read next command]

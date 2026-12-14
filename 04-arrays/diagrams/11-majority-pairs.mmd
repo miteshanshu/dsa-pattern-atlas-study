@@ -1,0 +1,8 @@
+flowchart TD
+ A["[2, 2, 1, 1, 1, 2, 2]"] --> B["Read 2, 2: candidate 2, balance 2"]
+ B --> C["Read 1, 1: remove two unequal pairs"]
+ C --> D["Balance zero: old candidate is inactive"]
+ D --> E["Read 1: candidate 1, balance 1"]
+ E --> F["Read 2: remove unequal pair, balance 0"]
+ F --> G["Read final 2: candidate 2, balance 1"]
+ G --> H["Recount: four original 2s, 4 > 7 / 2"]

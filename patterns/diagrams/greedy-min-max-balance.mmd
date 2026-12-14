@@ -1,0 +1,5 @@
+flowchart TD
+    A[Keep a range of possible states] --> B[Each character updates both ends]
+    B --> C[A wildcard widens the range]
+    C --> D[An impossible end fails the input]
+    D --> E[The range at the end decides]

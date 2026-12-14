@@ -1,0 +1,5 @@
+flowchart TB
+ A["Home 7: DELETED<br/>continue, do not report absent"] --> B["Next 0: LIVE 15<br/>not equal to 23, continue"]
+ B --> C["Next 1: LIVE 23<br/>equal, return existing value"]
+ C --> D["Insertion searches first<br/>update 1, never duplicate at 7"]
+ D --> E["Absent 31 reaches EMPTY 2<br/>reuse first tombstone 7"]

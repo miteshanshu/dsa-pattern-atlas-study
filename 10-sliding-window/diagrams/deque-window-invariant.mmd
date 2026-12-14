@@ -1,0 +1,6 @@
+flowchart TD
+ A["Before i: indices in window, values non-increasing"] --> B
+ B["Expire front only if it equals i minus k"] --> C
+ C["Pop strictly smaller tail values"] --> D
+ D["Append i as last index"] --> E
+ E["Same invariant holds; front is a window maximum"]

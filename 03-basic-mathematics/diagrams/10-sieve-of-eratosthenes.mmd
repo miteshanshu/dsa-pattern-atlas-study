@@ -1,0 +1,6 @@
+flowchart TD
+ A["through 30<br/>0,1 not prime"] --> B["p=2<br/>mark 4,6,...30"]
+ B --> C["p=3<br/>mark 9,12,...30"]
+ C --> D["p=4 already false<br/>skip"]
+ D --> E["p=5<br/>mark 25,30"]
+ E --> F["p=6 fails guard<br/>ten primes remain"]

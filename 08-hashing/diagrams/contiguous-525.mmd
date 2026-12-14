@@ -1,0 +1,12 @@
+flowchart TD
+ A["[0,1,0,1]
+initial balance 0 at boundary 0"] --> B["boundary 1 balance -1
+store first position 1"]
+ B --> C["boundary 2 balance 0
+length 2 minus 0 =2"]
+ C --> D["boundary 3 balance -1
+length 3 minus 1 =2"]
+ D --> E["boundary 4 balance 0
+length 4 minus 0 =4"]
+ E --> F["Do not replace earliest 0
+with the later boundary 2"]

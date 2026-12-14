@@ -1,0 +1,6 @@
+flowchart TD
+ A["[3, 2, 3]"] --> B["Slots hold 3 and 2"]
+ B --> C["Last 3 matches live slot: balances 2 and 1"]
+ C --> D["Fresh original counts are 2 and 1"]
+ D --> E["Original 3 / 3 threshold is one"]
+ E --> F["Only 3 has count greater than one: [3]"]

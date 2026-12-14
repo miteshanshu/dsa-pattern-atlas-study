@@ -1,0 +1,6 @@
+graph TD
+    A[Middle column] --> B[Scan for its maximum]
+    B --> C{Bigger neighbour?}
+    C -->|left| D[Search the left columns]
+    C -->|right| E[Search the right columns]
+    C -->|neither| F[Return this cell]

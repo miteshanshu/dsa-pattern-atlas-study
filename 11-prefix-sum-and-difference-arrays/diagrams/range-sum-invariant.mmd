@@ -1,0 +1,5 @@
+flowchart TD
+ A["Invariant: pre[i] is the sum of the first i values"] --> B
+ B["pre[r + 1] holds a[0] up to a[r]"] --> C
+ C["pre[l] holds a[0] up to a[l - 1]"] --> D
+ D["The difference leaves a[l] up to a[r]"]

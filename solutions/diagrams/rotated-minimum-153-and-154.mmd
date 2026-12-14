@@ -1,0 +1,7 @@
+flowchart TD
+ N0["153: compare middle with right"] --> N1
+ N1["Greater moves low beyond midpoint"] --> N2
+ N2["Otherwise keep midpoint with high"] --> N3
+ N3["154 adds an equal-copy branch"] --> N4
+ N4["Equality removes high only"] --> N5
+ N5["Return minimum value; do not promise duplicate split"]

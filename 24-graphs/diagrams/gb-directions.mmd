@@ -1,0 +1,8 @@
+flowchart TD
+    A[Pair of vertices] --> B{Kind of graph}
+    B -->|undirected| C[Walked both ways]
+    B -->|directed| D[Walked one way only]
+    C --> E[One degree]
+    D --> F[Out degree]
+    D --> G[In degree]
+    F --> H[Refuse a single degree]

@@ -1,0 +1,7 @@
+flowchart TD
+  A["Contiguous rectangle in a fixed matrix"] --> B["Many specified sums: padded prefix table"]
+  B --> C["Example right block: 6 minus 2 minus 0 plus 0 = 4"]
+  C --> D["Count target rectangles: fix a boundary pair"]
+  D --> E["Compress that band into one array"]
+  E --> F["Count earlier prefix occurrences, then record current"]
+  F --> G["The two techniques remove different repeated work"]

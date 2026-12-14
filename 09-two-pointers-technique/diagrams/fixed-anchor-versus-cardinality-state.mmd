@@ -1,0 +1,8 @@
+flowchart TD
+ A["What makes a candidate legal?"] --> B["Three positions"]
+ A --> C["Exactly n selections"]
+ B --> D["Fix earliest position"]
+ D --> E["Pair inside its suffix"]
+ C --> F["Generate subset sums by count"]
+ F --> G["Pair count k with n-k"]
+ G --> H["Closest cross-list pair"]

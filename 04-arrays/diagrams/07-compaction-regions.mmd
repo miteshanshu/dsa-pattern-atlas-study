@@ -1,0 +1,6 @@
+flowchart TD
+ A["At scan-loop entry<br/>from <= write <= read <= to"] --> B["from through write, exclusive<br/>Exact original nonzeros already seen<br/>Same relative order"]
+ B --> C["write through read, exclusive<br/>Overwrite method leaves stale data<br/>Swap method keeps only zeros"]
+ C --> D["read through to, exclusive<br/>Original values not examined yet<br/>No earlier output write passed read"]
+ D --> E["If current value is nonzero<br/>Place it at write, then advance write<br/>Always advance read"]
+ E --> F["to minus read drops by one<br/>At termination every original value was read<br/>Fill suffix for the overwrite method"]

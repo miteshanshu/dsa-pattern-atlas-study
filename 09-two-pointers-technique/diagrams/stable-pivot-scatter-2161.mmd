@@ -1,0 +1,5 @@
+flowchart TD
+ A["Original 9,12,5,10,14,3,10"] --> B["Count less 3 and equal 2"]
+ B --> C["Reserve ranges<br/>less 0..3; equal 3..5; greater 5..7"]
+ C --> D["Read original forward<br/>advance only the matching output cursor"]
+ D --> E["9,5,3 | 10,10 | 12,14<br/>encounter order survives"]

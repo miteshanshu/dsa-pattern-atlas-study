@@ -1,0 +1,7 @@
+flowchart TD
+ A["Array: 2a, 3, 4, 2b"] --> B["Save 2b outside array<br/>Hole at 3"]
+ B --> C["Copy index 2 to 3<br/>2a, 3, HOLE, 4"]
+ C --> D["Copy index 1 to 2<br/>2a, HOLE, 3, 4"]
+ D --> E["2a is not greater than 2b<br/>Stop shifting"]
+ E --> F["Place saved 2b at 1<br/>2a, 2b, 3, 4"]
+ B -.-> G["Key plus non-hole slots<br/>preserves all occurrences"]

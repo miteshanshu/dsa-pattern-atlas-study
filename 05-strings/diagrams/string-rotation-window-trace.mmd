@@ -1,0 +1,7 @@
+flowchart TD
+ A["Virtual source a a b a a"] --> B["Read a: matched becomes one"]
+ B --> C["Read a: mismatch expected b"]
+ C --> D["Fallback to zero then reuse current a"]
+ D --> E["Read b: matched becomes two"]
+ E --> F["Read a: matched becomes three"]
+ F --> G["Goal aba ends at three, begins at one"]

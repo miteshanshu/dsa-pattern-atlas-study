@@ -1,0 +1,5 @@
+flowchart TD
+  A[A loop moves one reference] --> B[A recursion returns the subtree]
+  B --> C[Both compare once per level]
+  C --> D[Both cost the depth]
+  D --> E[The recursion rewires on the way back]

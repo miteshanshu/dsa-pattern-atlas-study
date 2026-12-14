@@ -1,0 +1,9 @@
+flowchart TD
+ A[Checked call] --> B[Validate first chain]
+ B --> C{First cyclic?}
+ C -->|yes| X[Reject without writes]
+ C -->|no| D[Validate second chain]
+ D --> E{Second cyclic?}
+ E -->|yes| X
+ E -->|no| F[Run chosen finite query]
+ F --> G[Return borrowed node]

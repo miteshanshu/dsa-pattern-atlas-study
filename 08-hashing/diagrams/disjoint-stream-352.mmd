@@ -1,0 +1,5 @@
+flowchart TD
+ A["Current intervals: [1, 1], [3, 3], [7, 7]"] --> B["Add 2: touches left and right<br/>Bridge into [1, 3]"]
+ B --> C["Current: [1, 3], [7, 7]"]
+ C --> D["Add 6: touches right only<br/>Replace key 7 with key 6"]
+ D --> E["Snapshot: [1, 3], [6, 7]<br/>Rows are detached copies"]

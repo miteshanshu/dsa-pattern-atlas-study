@@ -1,0 +1,6 @@
+flowchart TD
+ A["New index i arrives"] --> B
+ B["Front equals i minus k? Remove front"] --> C
+ C["Back value larger than nums i? Remove back"] --> D
+ D["Append i"] --> E
+ E["i at least k minus 1? Answer is nums at front"]

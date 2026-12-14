@@ -1,0 +1,5 @@
+flowchart TD
+ A[Text abababac and pattern ababac] --> B[Start zero matches ababa then fails]
+ B --> C[Start one fails at its first unit]
+ C --> D[Start two matches all six units]
+ D --> E[Return two as earliest start]

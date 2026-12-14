@@ -1,0 +1,6 @@
+flowchart TD
+  A[The first value is the root] --> B[Walk the sequence with a pointer]
+  B --> C[One upper bound decides the subtree]
+  C --> D[A value above the bound ends it]
+  D --> E[The left call takes the node's value]
+  E --> F[The right call keeps the bound]

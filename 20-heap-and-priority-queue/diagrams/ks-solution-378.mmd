@@ -1,0 +1,5 @@
+flowchart TD
+  A[Read the matrix row by row] --> B[Keep a max heap of the k smallest]
+  B --> C[A larger value is dropped at one comparison]
+  C --> D[A smaller value takes the root]
+  D --> E[The root is the kth smallest at the end]

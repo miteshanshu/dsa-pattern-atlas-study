@@ -1,0 +1,7 @@
+flowchart TD
+ A["Require nonnegative long target"] --> B
+ B["Copy then validate every input value"] --> C
+ C["Never accept an empty result range"] --> D
+ D["Compare actual long sums, not prefix plus target"] --> E
+ E["Detach diagnostic list and preserve full scan"] --> F
+ F["Shape checks are not source-truth verification"]

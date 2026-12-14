@@ -1,0 +1,5 @@
+flowchart TD
+ A["Each active source contributes<br/>its first unconsumed value"] --> B["Every hidden value is at least<br/>its own source head"]
+ B --> C["Minimum head is globally safe<br/>Emit exactly that occurrence"]
+ C --> D["Advance only the winning source<br/>Restore one head per active source"]
+ D --> E["Every removal consumes one value<br/>N removals finish the merge"]

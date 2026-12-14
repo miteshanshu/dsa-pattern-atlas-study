@@ -1,0 +1,6 @@
+flowchart TD
+ A["Sorted left 1, 3<br/>Sorted right 1, 2"] --> B["Equal front values 1 and 1<br/>Take left; add zero"]
+ B --> C["Right 1 is smaller than left 3<br/>One left value remains: add 1"]
+ C --> D["Right 2 is smaller than left 3<br/>Again add 1"]
+ D --> E["Append left 3<br/>Cross count 2; internal counts 1 and 1"]
+ E --> F["Total 4<br/>Every pair belongs to exactly one group"]

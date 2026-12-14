@@ -1,0 +1,5 @@
+flowchart TD
+  A[Each child has a lower bound from the left] --> B[And a lower bound from the right]
+  B[And a lower bound from the right] --> C[The larger bound meets both]
+  C[The larger bound meets both] --> D[No assignment can go below either]
+  D[No assignment can go below either] --> E[So the larger bound is the fewest]

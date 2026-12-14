@@ -1,0 +1,6 @@
+flowchart TD
+ A["Check base, exponent and mod"] --> B
+ B["Return 1 % mod at exponent 0"] --> C
+ C["Reuse or square"] --> D
+ D["Reduce after each product"] --> E
+ E["Return a long"]

@@ -1,0 +1,2 @@
+flowchart TD
+ A["Which node leaves"] --> B["First node: one write, no walk"] --> C["First match: walk then one write"] --> D["Every match: save, write, continue"] --> E["Position: count to the node before"] --> F["Duplicates: compare with the predecessor"]

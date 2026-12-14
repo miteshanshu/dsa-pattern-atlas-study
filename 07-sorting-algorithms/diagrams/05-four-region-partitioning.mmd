@@ -1,0 +1,10 @@
+flowchart TD
+ N0["Each iteration: choose exactly one case"]
+ N1["Smaller: swap with lt; move lt and scan"]
+ N2["Equal: move only scan"]
+ N3["Greater: decrease gt and swap; scan stays"]
+ N4["Every branch reduces unknown length by one"]
+ N0 --- N1
+ N1 --- N2
+ N2 --- N3
+ N3 --- N4

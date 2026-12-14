@@ -1,0 +1,5 @@
+flowchart TD
+  A[Walk in order] --> B[Remember the previous value]
+  B --> C{The new value is larger}
+  C -->|yes| D[Keep walking]
+  C -->|no| E[Not a search tree]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Values 1,3,3,3,8,12; target 3"] --> B["Bounds 0 to 6: index 3 is equal"]
+ B --> C["Skip equality: low becomes 4"]
+ C --> D["Bounds 4 to 6: index 5 is greater"]
+ D --> E["Keep candidate: high becomes 5"]
+ E --> F["Bounds 4 to 5: index 4 is greater"]
+ F --> G["high becomes 4; return index 4"]

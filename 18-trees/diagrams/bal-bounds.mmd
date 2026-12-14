@@ -1,0 +1,5 @@
+flowchart TD
+  A[Ask each subtree for its lowest and highest value] --> B[The left side must sit below the node]
+  B --> C[The right side must sit above it]
+  C --> D[Return this subtree's own range]
+  D --> E[Fail once, and the failure travels up]

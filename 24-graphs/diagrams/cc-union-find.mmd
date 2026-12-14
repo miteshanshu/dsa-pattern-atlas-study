@@ -1,0 +1,7 @@
+flowchart TD
+    A["Each vertex is its own root"] --> B["An edge arrives"]
+    B --> C["Find both roots"]
+    C --> D{"Same root?"}
+    D -->|yes| E["Nothing to join"]
+    D -->|no| F["Smaller root points at larger"]
+    F --> G["Group count falls by one"]

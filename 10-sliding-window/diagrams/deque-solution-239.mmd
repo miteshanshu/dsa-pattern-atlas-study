@@ -1,0 +1,6 @@
+flowchart TD
+ A["Ring of k indices"] --> B
+ B["i equals front plus k: advance head"] --> C
+ C["Smaller tail: shrink size"] --> D
+ D["Write tail slot i"] --> E
+ E["Full window: out start gets nums front"]

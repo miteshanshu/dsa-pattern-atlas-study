@@ -1,0 +1,9 @@
+graph TD
+    A[Answer is a real number in a known range] --> B[Candidate in the middle of the range]
+    B --> C{Test passes at the candidate?}
+    C -->|yes| D[Keep the passing side]
+    C -->|no| E[Keep the failing side]
+    D --> F{Interval narrow enough?}
+    E --> F
+    F -->|no| B
+    F -->|yes| G[Report the passing side]

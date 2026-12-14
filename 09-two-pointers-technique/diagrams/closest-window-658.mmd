@@ -1,0 +1,5 @@
+flowchart TB
+ A["1 2 3 4 5<br/>target 3 keep 4"] --> B["Endpoint distances<br/>2 equals 2"]
+ B --> C["Tie prefers smaller value<br/>discard right 5"]
+ C --> D["Four survivors<br/>1 2 3 4"]
+ D --> E["Copy surviving interval<br/>already sorted"]

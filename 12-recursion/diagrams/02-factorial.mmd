@@ -1,0 +1,6 @@
+flowchart TD
+ A["Base case: factorial(0) is 1"] --> B
+ B["Call factorial(n - 1)"] --> C
+ C["Wait: one chain, one call per level"] --> D
+ D["Multiply n by the returned value"] --> E
+ E["Answers come back up to n"]

@@ -1,0 +1,12 @@
+flowchart TD
+    N0["Official valid sorted distinct input"]
+    N1["Public search calls closed helper"]
+    N2["Empty base precedes midpoint access"]
+    N3["Equality returns midpoint index"]
+    N4["Unequal case excludes midpoint"]
+    N5["Caller returns child result"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5

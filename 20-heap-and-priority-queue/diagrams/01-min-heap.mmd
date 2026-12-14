@@ -1,0 +1,5 @@
+flowchart TD
+  A[A complete tree fits an array with no gaps] --> B[Index i has children 2i+1 and 2i+2]
+  B --> C[Every parent is no larger than its children]
+  C --> D[Siblings are in no order]
+  D --> E[So one path down is enough to repair a node]

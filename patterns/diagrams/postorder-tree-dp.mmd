@@ -1,0 +1,5 @@
+flowchart TD
+  A[Ask the left child for its report] --> B[Ask the right child for its report]
+  B --> C[The node decides from the two reports]
+  C --> D[The node sends its own report up]
+  D --> E[Every node is visited once]

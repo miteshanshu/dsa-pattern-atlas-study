@@ -1,0 +1,8 @@
+flowchart TD
+  A["Bounds 0 2 0 3; output empty"] --> B["Top 1 2 3 4; top 1"]
+  B --> C["Right 8 12; right 2"]
+  C --> D["Bottom 11 10 9; bottom 1"]
+  D --> E["Left 5; left 1"]
+  E --> F["Remaining row 1, columns 1..2: 6 7"]
+  F --> G["Top 6 7; top 2 exceeds bottom 1"]
+  G --> H["Stop; twelve values emitted exactly once"]

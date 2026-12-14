@@ -1,0 +1,6 @@
+flowchart TD
+ A["Head is null?"] -->|yes| B["Return null<br/>no head.next read"]
+ A -->|no| C["Choose initial offset"]
+ C --> D["LOWER: fast = head.next"]
+ C --> E["OR UPPER: fast = head"]
+ D ~~~ E

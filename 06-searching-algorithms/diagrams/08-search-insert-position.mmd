@@ -1,0 +1,7 @@
+flowchart TD
+ A["Ordered values and insertion policy"] --> B["There are n plus 1 possible gaps"]
+ B --> C["Seek first value at least target"]
+ C --> D["Smaller middle: discard through middle"]
+ D --> E["Otherwise keep middle as high"]
+ E --> F["Meeting endpoints give the gap"]
+ F --> G["Copying an insertion still costs linear time"]

@@ -1,0 +1,8 @@
+flowchart TD
+ A["Choose the objective first"] --> B["Full coverage: Boolean reachability"]
+ A --> C["Uncovered count: minimum suffix cost"]
+ B --> D["Then choose how to find word edges"]
+ C --> D
+ D --> E["Small dictionary: scan words"]
+ D --> F["Shared prefixes: Trie walks"]
+ F --> G["A Trie changes matches, not state meaning"]

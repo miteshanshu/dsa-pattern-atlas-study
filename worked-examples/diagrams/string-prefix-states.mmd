@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input A, space, space, b, b, space<br/>Start current 0 and last 0"] --> B["A gives current 1 and last 1"]
+ B --> C["Both spaces reset current only<br/>current 0 and last 1"]
+ C --> D["First b gives 1 and 1<br/>Second b gives 2 and 2"]
+ D --> E["Trailing space gives 0 and 2<br/>Return last, not current"]

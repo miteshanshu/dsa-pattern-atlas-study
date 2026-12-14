@@ -1,0 +1,8 @@
+flowchart TD
+ A["Prefix: 4, 2<br/>max 4; second max 2<br/>Next value is 9"] --> B["Wrong write order<br/>max becomes 9 first<br/>second max copies 9"]
+ B --> C["Wrong retained ranks: 9, 9<br/>The old maximum 4 is lost<br/>Distinctness is broken"]
+ C -. "Use the old state instead" .-> D["second max copies old max 4<br/>Then max becomes 9<br/>Correct ranks: 9, 4"]
+ D --> E["Minimum side is independent<br/>min 2; second min 4<br/>All fields describe one prefix"]
+ style B fill:#fce9e7,stroke:#ca382f
+ style C fill:#fce9e7,stroke:#ca382f
+ style D fill:#e5f2ed,stroke:#347568

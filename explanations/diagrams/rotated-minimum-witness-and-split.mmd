@@ -1,0 +1,7 @@
+flowchart TD
+ N0["Duplicate input: 1 1 1 2 1"] --> N1
+ N1["Mid 2 and right 4 both hold 1"] --> N2
+ N2["Drop index 4; an equal minimum survives"] --> N3
+ N3["Continue to minimum witness index 0"] --> N4
+ N4["Strict drop was at index 4"] --> N5
+ N5["Correct value does not promise sorted split"]

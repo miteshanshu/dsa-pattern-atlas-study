@@ -1,0 +1,6 @@
+flowchart TD
+ A["The puzzle"] --> B["Every digit placed is legal"]
+ B --> C["So any full grid returned is a solution"]
+ C --> D["A solution's digits are legal where it puts them"]
+ D --> E["So its path is never refused"]
+ E --> F["The search finds it"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["2,0,1<br/>low=0 scan=0 high=2"] --> B["Inspect 2, swap with high<br/>1,0,2; high=1<br/>scan stays 0"]
+ B --> C["Inspect imported 1<br/>scan=1"]
+ C --> D["Inspect 0, swap with low<br/>0,1,2<br/>low=1 scan=2"]
+ D --> E["scan exceeds high<br/>unknown region empty"]

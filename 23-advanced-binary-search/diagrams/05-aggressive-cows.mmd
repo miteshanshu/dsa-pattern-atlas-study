@@ -1,0 +1,11 @@
+graph TD
+    A[Stalls, cows to place] --> B[Sort the stalls]
+    B --> C[Floor: distance zero]
+    C --> D[Ceiling: the spread]
+    D --> E[Test the middle distance]
+    E --> F[Greedy pass counts cows]
+    F --> G{All cows placed?}
+    G -->|yes| H[Keep it, search above]
+    G -->|no| I[Search below]
+    H --> J[Largest distance that works]
+    I --> J

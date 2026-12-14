@@ -1,0 +1,6 @@
+flowchart TD
+    A[Read trade count, fee and waiting rules] --> B[One transaction: earlier minimum]
+    B -. another contract .-> C[Unlimited, no fee or wait: positive daily rises]
+    C -. another contract .-> D[Unlimited with fee: cash and hold]
+    D -. another contract .-> E[One-day cooldown: ready, hold and sold]
+    E --> F[Return only completed profit]

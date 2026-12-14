@@ -1,0 +1,5 @@
+flowchart TD
+ A["Sorted lists: 1 4 5; 1 3 4; 2 6<br/>Initial heads: 1, 1, 2"] --> B["Remove one minimum head<br/>Save its following node"]
+ B --> C["Link the original node to output<br/>Admit only its following node"]
+ C --> D["Repeat with current run heads<br/>Every original node emitted once"]
+ D --> E["Result: 1, 1, 2, 3, 4, 4, 5, 6<br/>Existing next links are changed"]

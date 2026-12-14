@@ -1,0 +1,7 @@
+flowchart TD
+ A["A graph and M colours"] --> B["Decide one vertex"]
+ B --> C["Refuse a colour a neighbour wears"]
+ C --> D["Place the rest"]
+ D --> E["All coloured: yes"]
+ D --> F["No colour left: undo"]
+ F --> G["Nothing left to try: no"]

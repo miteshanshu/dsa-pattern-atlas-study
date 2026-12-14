@@ -1,0 +1,6 @@
+flowchart TD
+  A[A node must lie inside its interval] --> B[The left child keeps the floor]
+  B --> C[The right child keeps the ceiling]
+  C --> D[So the interval narrows on the way down]
+  D --> E[The walk in order must increase]
+  E --> F[Both readings refuse the same shapes]

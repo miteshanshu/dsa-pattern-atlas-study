@@ -1,0 +1,6 @@
+flowchart TB
+ A["Borrowed view\nO(m) shape preflight\nO(1) wrapper storage\nCaller keeps rows and values stable"]
+ B["Checked owned snapshot\nO(m + mn) copy and order validation\nO(m + mn) owned storage\nLater caller mutations cannot affect it"]
+ C["Plain queries keep constant state\nTeaching traces store every probe\nDo not hide preparation or trace cost"]
+ A ~~~ B
+ B ~~~ C

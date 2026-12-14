@@ -1,0 +1,7 @@
+flowchart TD
+  A["What order is guaranteed?"] --> B["No order: scan all cells"]
+  B --> C["Only sorted rows: search each row"]
+  C --> D["Sorted reading order: virtual binary search"]
+  D --> E["Sorted rows and columns: staircase"]
+  E --> F["Each choice needs its own proof"]
+  F --> G["Shape-check cost stays explicit"]

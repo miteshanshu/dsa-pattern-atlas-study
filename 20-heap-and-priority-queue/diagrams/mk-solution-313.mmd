@@ -1,0 +1,5 @@
+flowchart TD
+  A[Every number is a smaller one times a prime] --> B[One stream per prime]
+  B --> C[A min heap holds the stream fronts]
+  C --> D[Take the root and push its multiples]
+  D --> E[A set drops numbers reached twice]

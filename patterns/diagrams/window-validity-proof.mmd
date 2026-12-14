@@ -1,0 +1,7 @@
+flowchart TD
+ A["Nonnegative exact-sum window exceeds target"] --> B["Adding future values cannot lower its sum"]
+ B --> C["Discard this left boundary by removing its value"]
+ C --> D["Repeat until sum is at most target"]
+ D --> E["On equality, earliest remaining left maximizes length"]
+ E --> F["Signed counterexample: 3 then -2 can repair sum 3 to 1"]
+ F --> G["Therefore the discard proof requires nonnegative values"]

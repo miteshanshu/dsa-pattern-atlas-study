@@ -1,0 +1,6 @@
+flowchart TB
+ A["Buckets by first letter<br/>c:offee d:onuts<br/>t:ime,offee"] --> B["Compare c and t<br/>shared suffix offee"]
+ B --> C["Eligible counts<br/>c:1-1=0 t:2-1=1<br/>contribution 0"]
+ C --> D["Compare c and d<br/>intersection 0<br/>2*1*1=2"]
+ D --> E["Compare d and t<br/>intersection 0<br/>2*1*2=4"]
+ E --> F["Total 6 ordered choices"]

@@ -1,0 +1,5 @@
+flowchart TD
+  A[The window slides one place at a time] --> B[Two heaps hold its two halves]
+  B --> C[A value leaves the window]
+  C --> D[It is recorded as delayed, not pulled out]
+  D --> E[The delay is acted on when it reaches a front]

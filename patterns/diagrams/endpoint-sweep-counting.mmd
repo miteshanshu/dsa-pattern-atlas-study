@@ -1,0 +1,5 @@
+flowchart TD
+  A[Sort the start times and the end times] --> B[Sweep with one pointer each]
+  B[Sweep with one pointer each] --> C[An open interval raises the count]
+  C[An open interval raises the count] --> D[A closed one lowers it]
+  D[A closed one lowers it] --> E[The largest count is the answer]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Equal length cyclic order"] --> B{"Need linear work?"}
+ B -->|No| C["Offset scan"]
+ B -->|Yes| D{"Avoid text copy?"}
+ D -->|No| E["Doubled text and KMP"]
+ D -->|Yes| F["Virtual text and KMP"]

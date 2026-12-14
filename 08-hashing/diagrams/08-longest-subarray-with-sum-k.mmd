@@ -1,0 +1,5 @@
+flowchart TD
+ A["Values 1, -1, 5, -2, 3<br/>Target sum 3"] --> B["Prefix zero at boundaries 0 and 2<br/>Retain first boundary 0"]
+ B --> C["End boundary 4 has prefix 3<br/>Needed earlier prefix is zero"]
+ C --> D["Boundary 0 gives length 4<br/>Boundary 2 gives only length 2"]
+ D --> E["Keep range 0 through 4 exclusive<br/>Later singleton cannot improve it"]

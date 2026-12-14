@@ -1,0 +1,5 @@
+flowchart TD
+ A["Capacity four, size three<br/>Integer keys 0, 1, 2"] --> B["Replace key 1<br/>Same size, no growth"]
+ B --> C["Insert distinct key 4<br/>Threshold reached, double first"]
+ C --> D["Capacity eight, mask seven<br/>Move all cached hashes"]
+ D --> E["Key 4 belongs in bucket four<br/>Size becomes four"]

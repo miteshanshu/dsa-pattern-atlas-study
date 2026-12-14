@@ -1,0 +1,6 @@
+flowchart TD
+ A["A write when full"]
+ A --> B["The tail is least recent"]
+ B --> C["Unlink the tail"]
+ C --> D["Drop its map entry"]
+ D --> E["Attach the new node"]

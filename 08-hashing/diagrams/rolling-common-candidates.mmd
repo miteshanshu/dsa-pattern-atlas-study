@@ -1,0 +1,5 @@
+flowchart TB
+ A["First array 2,2,4,9<br/>candidates 2,4,9"] --> B["Next array 4,4,9,7<br/>membership set 4,9,7"]
+ B --> C["Keep candidates present<br/>candidates 4,9"]
+ C --> D["Last array 9,9,2<br/>membership set 9,2"]
+ D --> E["Final candidates 9<br/>duplicates never add votes"]

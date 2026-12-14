@@ -1,0 +1,7 @@
+flowchart TD
+  A["First read the ordering promise"] --> B["Arbitrary input: scan"]
+  B --> C["Rows sorted: per-row binary"]
+  C --> D["Reading order sorted: virtual binary"]
+  D --> E["Both axes sorted: staircase is valid"]
+  E --> F["Compare dimensions and query bounds"]
+  F --> G["Count shape validation separately"]

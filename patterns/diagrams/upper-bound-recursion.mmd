@@ -1,0 +1,6 @@
+flowchart TD
+  A[Take the next value as a node] --> B[Its left call takes its own value as the bound]
+  B --> C[Its right call keeps the bound it was given]
+  C --> D[A value above the bound ends the subtree]
+  D --> E[The pointer never moves back]
+  E --> F[One read per value builds the tree]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["start zero: aaba, counts a3 b1"] --> B["start one: abaa, counts unchanged"]
+ B --> C["start two: baab, a2 b2, reject"]
+ C --> D["Remove b and add a"]
+ D --> E["start three: aaba, accept"]
+ E --> F["start four: abaa, accept"]
+ F --> G["Four occurrences, not two distinct strings"]

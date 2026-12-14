@@ -1,0 +1,8 @@
+flowchart TD
+ A["Need shortest contiguous range reaching a lower target"] --> B
+ B["Verify every value is nonnegative"] --> C
+ C["Add right value to the running sum"] --> D
+ D["While sufficient and nonempty, record the range"] --> E
+ E["Remove left only after recording its earliest useful end"] --> F
+ F["First insufficient remainder blocks further removals here"] --> G
+ G["Compare shortest length, then earliest start"]

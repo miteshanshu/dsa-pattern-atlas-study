@@ -1,0 +1,7 @@
+flowchart TD
+ A["Read the output contract"] --> B["905: category certificate<br/>one binary partition"]
+ A --> C["215: rank certificate<br/>repeat split, keep ONE side"]
+ A --> D["41: presence certificate<br/>positive filter THEN marking"]
+ B ~~~ C
+ C ~~~ D
+ D --> E["Only 41 has successive phases here<br/>Filtering alone cannot find the gap"]

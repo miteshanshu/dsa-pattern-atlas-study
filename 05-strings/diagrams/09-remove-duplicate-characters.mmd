@@ -1,0 +1,9 @@
+flowchart TD
+ A[Start empty seen and output] --> B{Unread input remains?}
+ B -->|No| C[Return output]
+ B -->|Yes| D[Read next value]
+ D --> E{Seen before?}
+ E -->|Yes| F[Skip this occurrence]
+ E -->|No| G[Mark seen and append now]
+ F --> B
+ G --> B

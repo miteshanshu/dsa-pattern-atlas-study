@@ -1,0 +1,6 @@
+flowchart TD
+ A["Positive width k<br/>full blocks only"] --> B["Build first k<br/>contributions"]
+ B --> C["Observe first block"]
+ C --> D["For each incoming right<br/>expire position right-k"]
+ D --> E["Add incoming value<br/>then observe full block"]
+ E --> F["Repeat to last input<br/>every legal start once"]

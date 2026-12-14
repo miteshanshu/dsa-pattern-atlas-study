@@ -1,0 +1,5 @@
+flowchart TD
+  A[Keep the last node the descent went left from] --> B[It is the smallest larger ancestor]
+  B --> C[Going right keeps the record]
+  C --> D[Finding the value ends the descent]
+  D --> E[The record answers the ancestor case]

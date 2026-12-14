@@ -1,0 +1,8 @@
+flowchart TD
+    A[Read the next vertex] --> B{Already labelled?}
+    B -->|yes| A
+    B -->|no| C[Start a new component]
+    C --> D[Walk it and label its members]
+    D --> A
+    A --> E[All vertices read]
+    E --> F[Count is the number of walks]

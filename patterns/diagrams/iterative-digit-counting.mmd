@@ -1,0 +1,12 @@
+stateDiagram-v2
+ [*] --> S0
+ S0: remaining 1000, count 0
+ S1: remaining 100, count 1
+ S2: remaining 10, count 2
+ S3: remaining 1, count 3
+ S4: remaining 0, count 4
+ S0 --> S1: consume a position
+ S1 --> S2: count a zero too
+ S2 --> S3: count a zero too
+ S3 --> S4: consume the final position
+ S4 --> [*]

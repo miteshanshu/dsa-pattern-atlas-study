@@ -1,0 +1,9 @@
+flowchart TD
+    A[Row of one vertex] --> B[One entry per neighbour]
+    B --> C[Kept in the order added]
+    A --> D[Walk: read every entry]
+    A --> E[Lookup: scan the row]
+    E --> F{Found?}
+    F -->|yes| G[The edge exists]
+    F -->|no| H[No edge, full scan paid]
+    A --> I[Self-loop is one entry]

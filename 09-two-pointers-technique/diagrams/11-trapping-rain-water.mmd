@@ -1,0 +1,7 @@
+flowchart TD
+ A["Unresolved left through right<br/>Outside contributions are final"] --> B["Update BOTH inclusive maxima<br/>L from left, R from right"]
+ B --> C["Compare L and R<br/>Choose left if L is at most R<br/>Otherwise choose right"]
+ C --> D["Chosen side has the smaller bound<br/>Opposite wall is sufficient"]
+ D --> E["Add bound minus current bar<br/>Settle exactly that column"]
+ E --> F["Move chosen pointer inward<br/>Repeat while left is at most right"]
+ F --> G["No unresolved columns<br/>Return long sum"]

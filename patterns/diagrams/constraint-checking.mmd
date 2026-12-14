@@ -1,0 +1,6 @@
+flowchart TD
+ A["Candidate column"] --> B["Compare each placed queen"]
+ B --> C["Same column"]
+ C --> D["Same diagonal"]
+ D --> E["Refuse the candidate"]
+ E --> F["Else place and go deeper"]

@@ -1,0 +1,5 @@
+flowchart TD
+  A[The left pass sees only the left neighbour] --> B[A rising run pushes the bounds up]
+  B[A rising run pushes the bounds up] --> C[The right pass sees only the right neighbour]
+  C[The right pass sees only the right neighbour] --> D[A falling run pushes other bounds up]
+  D[A falling run pushes other bounds up] --> E[Neither pass alone is right]

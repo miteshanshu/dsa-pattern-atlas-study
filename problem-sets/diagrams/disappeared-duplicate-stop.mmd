@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input 1,1<br/>Universe is 1,2"] --> B["i 0 holds 1 at home 0<br/>Advance"]
+ B --> C["i 1 also holds 1<br/>Home 0 already contains 1"]
+ C --> D["Equal-resident guard advances<br/>No endless equal-value swap"]
+ D --> E["At index 1, resident is not 2<br/>Return fresh list containing 2"]

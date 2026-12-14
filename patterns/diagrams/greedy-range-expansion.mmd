@@ -1,0 +1,5 @@
+flowchart TD
+  A[Every index reachable in one jump is a range] --> B[The next level is the union of those ranges]
+  B[The next level is the union of those ranges] --> C[Keep the end of the current level]
+  C[Keep the end of the current level] --> D[Close it and count]
+  D[Close it and count] --> E[The count is the fewest jumps]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Left live: 2A, 2B; spare: one cell"] --> B["Right live: 2C"]
+ B --> C["Last output slot is index 2"]
+ C --> D["Equal keys: take right 2C first"]
+ D --> E["Source exhausted: left prefix stays"]
+ E --> F["Stable output: 2A, 2B, 2C"]
+ F --> G["Left-first backward tie would be wrong"]

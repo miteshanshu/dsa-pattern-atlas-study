@@ -1,0 +1,8 @@
+flowchart TD
+ A["Name the required coordinate system"] --> B["Original positions: scan original order"]
+ B --> C["Choose first, last, count or all"]
+ C --> D["Sorted ranks: count smaller and equal"]
+ D --> E["Emit sorted interval; not original positions"]
+ E --> F["Repeated queries on fixed data?"]
+ F --> G["Consider preprocessing and its memory cost"]
+ G --> H["Retain positions or counts when required"]

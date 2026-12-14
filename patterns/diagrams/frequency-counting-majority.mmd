@@ -1,0 +1,6 @@
+flowchart TD
+ A["Before position i: counts store exact prefix multiplicities"] --> B["Read current value v once"]
+ B --> C["counts at v increases by exactly one"]
+ C --> D["Compare with original full length / 2"]
+ D --> E["Above threshold: witnessed copies certify majority"]
+ E --> F["Otherwise advance; retain exact prefix counts"]

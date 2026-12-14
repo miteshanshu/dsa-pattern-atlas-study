@@ -1,0 +1,6 @@
+flowchart TD
+ A["Both chains sorted"]
+ A --> B["Nodes are relinked, not copied"]
+ B --> C["The caller's heads are rewritten"]
+ C --> D["Equal values keep the left one first"]
+ D --> E["The dummy is never returned"]

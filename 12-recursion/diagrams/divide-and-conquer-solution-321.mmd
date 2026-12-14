@@ -1,0 +1,7 @@
+flowchart TD
+ A["Split k as i and k minus i"] --> B
+ B["Largest i digits of the first array"] --> C
+ C["Largest k minus i of the second"] --> D
+ D["Merge: compare the whole rest on ties"] --> E
+ E["Keep the best over all i"] --> F
+ F["Return it"]

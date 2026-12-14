@@ -1,0 +1,10 @@
+flowchart TD
+ N0["Partition into less, equal and greater keys"]
+ N1["Equal band is finished"]
+ N2["Sort the smaller side in a new frame"]
+ N3["Loop on the larger side in this frame"]
+ N4["Both sides ordered; no final merge"]
+ N0 --> N1
+ N1 --> N2
+ N2 --> N3
+ N3 --> N4

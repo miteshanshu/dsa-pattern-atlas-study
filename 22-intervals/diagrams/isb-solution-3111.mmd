@@ -1,0 +1,6 @@
+flowchart TD
+    A[Each point sets an interval of width w] --> B[Sort the points by x]
+    B[Sort the points by x] --> C[Take the first point not yet covered]
+    C[Take the first point not yet covered] --> D[Start a rectangle at its x]
+    D[Start a rectangle at its x] --> E[Skip every point within w]
+    E[Skip every point within w] --> F[One rectangle per skip]

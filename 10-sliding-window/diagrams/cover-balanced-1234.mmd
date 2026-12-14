@@ -1,0 +1,7 @@
+flowchart TD
+ A[Count global QWER] --> B[Clamp total minus quota at zero]
+ B --> C[If no excess return zero]
+ C --> D[Otherwise cover every excess copy]
+ D --> E[Find shortest covering range]
+ E --> F[All outside counts at most quota]
+ F --> G[Fill inside with quota deficits]

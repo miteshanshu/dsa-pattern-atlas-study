@@ -1,0 +1,8 @@
+graph TD
+    A[Sort packages, build the prefix] --> B[Sort one supplier's boxes]
+    B --> C{Largest box reaches the largest package?}
+    C -->|no| D[Skip the supplier]
+    C -->|yes| E[Upper bound per box size]
+    E --> F[Price the run from the prefix]
+    F --> G{Every package placed?}
+    G -->|yes| H[Keep the cheapest total]

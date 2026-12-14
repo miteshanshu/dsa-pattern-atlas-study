@@ -1,0 +1,7 @@
+flowchart TD
+ A["Make a dummy node"]
+ A --> B["tail starts at the dummy"]
+ B --> C["Attach the smaller head"]
+ C --> D["Advance only that chain"]
+ D --> E["Link the survivor"]
+ E --> F["Return dummy.next"]

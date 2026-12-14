@@ -1,0 +1,6 @@
+flowchart TD
+ A["Ask what fixes<br/>the boundaries"] --> B["Exact length k?<br/>move both edges together"]
+ B --> C["Arbitrary static sum ranges?<br/>consider stored prefixes"]
+ C --> D["Validity chooses length?<br/>prove safe left movement"]
+ D --> E["Next choose live state<br/>sum, counts or candidates"]
+ E --> F["Fixed geometry alone<br/>does not solve deletion"]

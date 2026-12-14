@@ -1,0 +1,6 @@
+flowchart TD
+  A[Read right, then node, then left] --> B[The values arrive decreasing]
+  B --> C[So position k is the kth largest]
+  C --> D[Push the right edge onto a stack]
+  D --> E[Pop one value and count it]
+  E --> F[Stop when the count reaches k]

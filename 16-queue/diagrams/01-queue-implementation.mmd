@@ -1,0 +1,5 @@
+flowchart TD
+ A["Values leave in the order they arrived"]
+ A --> B["An offer writes at the tail"]
+ B --> C["A poll reads at the head"]
+ C --> D["Nothing else moves"]

@@ -1,0 +1,8 @@
+graph TD
+    A[The cap to test] --> B[Walk the prefixes]
+    B --> C[Sum and length]
+    C --> D{Average above cap?}
+    D -->|yes| E[Cap too small]
+    D -->|no| F[Cap holds]
+    E --> G[Search above]
+    F --> H[Search below]

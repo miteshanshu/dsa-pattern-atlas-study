@@ -1,0 +1,7 @@
+flowchart TD
+    A[Read the start cell colour] --> B{Same as the new colour?}
+    B -->|yes| C[Nothing to do]
+    B -->|no| D[Take the cell and recolour it]
+    D --> E[Take the four sides of that colour]
+    E --> F[Stop at another colour or the edge]
+    F --> G[Border walk answers what is enclosed]

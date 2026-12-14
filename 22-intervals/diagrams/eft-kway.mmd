@@ -1,0 +1,5 @@
+flowchart TD
+    A[One cursor per schedule] --> B[The heap picks the smallest front]
+    B[The heap picks the smallest front] --> C[Emit that interval]
+    C[Emit that interval] --> D[Advance only its cursor]
+    D[Advance only its cursor] --> E[Costs the intervals times log k]

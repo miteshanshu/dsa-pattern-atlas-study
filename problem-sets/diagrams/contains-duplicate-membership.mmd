@@ -1,0 +1,6 @@
+flowchart TD
+ A["1, 2, 3, 1; seen initially empty"] --> B["add 1 succeeds: seen contains 1"]
+ B --> C["add 2 succeeds: seen contains 1 and 2"]
+ C --> D["add 3 succeeds: seen contains 1, 2 and 3"]
+ D --> E["add final 1 fails: an earlier 1 exists"]
+ E --> F["true; witness positions 0 and 3"]

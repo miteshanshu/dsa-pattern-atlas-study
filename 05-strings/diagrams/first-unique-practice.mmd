@@ -1,0 +1,9 @@
+flowchart TD
+ A[387 lowercase English] --> B[Count all positions]
+ B --> C[Scan original positions]
+ C --> D{Position remains?}
+ D -->|No| G[Return minus one]
+ D -->|Yes| E{Its count is one?}
+ E -->|Yes| F[Return its index]
+ E -->|No| H[Advance one position]
+ H --> D

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Sums are asked over parts of one array"] --> B
+ B["Build cumulative cells with a leading 0"] --> C
+ C["Range: pre[to] minus pre[from]"] --> D
+ D["Cut: pre[i] against total minus pre[i]"] --> E
+ E["Running total: start plus pre[i]"]

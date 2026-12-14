@@ -1,0 +1,6 @@
+flowchart TD
+ A["prefix[i] counts s[0..i-1]"] --> B
+ B["Range count is prefix[r+1]-prefix[l]"] --> C
+ C["Candles shrink the range inward"] --> D
+ D["Odd letters / 2 is the repair cost"] --> E
+ E["The answer is exact"]

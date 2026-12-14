@@ -1,0 +1,6 @@
+flowchart TD
+    A["Component question"] --> B{"Edges arrive at once?"}
+    B -->|"yes"| C["Walk and label"]
+    B -->|"no"| D["Join as they come"]
+    C --> E["Members come free"]
+    D --> F["Count, no split"]

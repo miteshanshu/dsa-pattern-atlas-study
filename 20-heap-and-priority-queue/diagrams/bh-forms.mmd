@@ -1,0 +1,5 @@
+flowchart TD
+  A[Push every value into an empty heap] --> B[Each push walks up to the root]
+  B --> C[Repair every node from the bottom up]
+  C --> D[Both produce the same heap]
+  D --> E[The second does less work on large arrays]

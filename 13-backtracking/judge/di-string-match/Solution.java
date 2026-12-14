@@ -1,0 +1,1 @@
+class Solution { public int[] diStringMatch(String s) { int n = s.length(); int[] out = new int[n + 1]; int lo = 0, hi = n; for (int i = 0; i < n; i++) { out[i] = s.charAt(i) == 'I' ? lo++ : hi--; } out[n] = lo; return out; } }

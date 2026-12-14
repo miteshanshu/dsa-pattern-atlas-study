@@ -1,0 +1,6 @@
+flowchart TD
+ A[Old sum covers left through right minus 1] --> B[Subtract outgoing value at left]
+ B --> C[Shared k minus 1 positions remain]
+ C --> D[Add incoming value at right]
+ D --> E[New sum covers left plus 1 through right]
+ E --> F[Observe only now: full width restored]

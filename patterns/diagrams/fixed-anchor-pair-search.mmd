@@ -1,0 +1,6 @@
+flowchart TD
+ A["Three distinct positions are required"] --> B["Choose earliest sorted position as anchor"]
+ B --> C["Search only suffix: anchor < left < right"]
+ C --> D["Ordering lets one pointer discard a block"]
+ D --> E["After suffix scan, advance anchor"]
+ E --> F["Different output contracts need different duplicate rules"]

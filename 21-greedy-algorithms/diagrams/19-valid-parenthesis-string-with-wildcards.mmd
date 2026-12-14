@@ -1,0 +1,7 @@
+flowchart TD
+    A[Read a bracket or a star] --> B[Track the smallest and largest open counts]
+    B --> C[An open raises both ends]
+    C --> D[A close lowers both ends]
+    D --> E[A star widens the range]
+    E --> F[The largest below zero fails]
+    F --> G[The smallest at the end decides]

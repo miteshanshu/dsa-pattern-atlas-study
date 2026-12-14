@@ -1,0 +1,5 @@
+flowchart TD
+ A["Independent sorting choices<br/>Choose by domain and guarantee"] ~~~ B["Counting<br/>One exact key per slot<br/>Time n plus range"]
+ B ~~~ C["Bucket<br/>Ordered ranges plus local sorting<br/>Cost depends on occupancy"]
+ C ~~~ D["Radix<br/>Stable passes over digits<br/>Cost includes pass count and radix"]
+ D ~~~ E["Comparison sort<br/>No numeric projection required<br/>Choose stability and worst case"]

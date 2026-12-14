@@ -1,0 +1,5 @@
+flowchart TD
+ A["atLeast m: all 5 vowels, m or more consonants"] --> B
+ B["Valid window? Move left, count the starts"] --> C
+ C["Each right adds left valid starts"] --> D
+ D["Exactly k is atLeast k minus atLeast k plus 1"]

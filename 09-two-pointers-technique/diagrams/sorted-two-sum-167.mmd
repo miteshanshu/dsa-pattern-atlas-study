@@ -1,0 +1,6 @@
+flowchart TD
+ A[Compare two distinct sorted endpoint positions] --> B{Equal to target?}
+ B -->|Yes| C[Return both positions plus one]
+ B -->|No| D{Below target?}
+ D -->|Yes| E[Retire smallest remaining occurrence]
+ D -->|No| F[Retire largest remaining occurrence]

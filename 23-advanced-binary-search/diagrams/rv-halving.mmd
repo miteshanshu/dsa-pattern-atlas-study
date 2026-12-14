@@ -1,0 +1,10 @@
+graph TD
+    A[Failing end at zero, passing end at the span] --> B[Midpoint tested]
+    B --> C{Budget covers it?}
+    C -->|no, too tight| D[Failing end moves to the midpoint]
+    C -->|yes| E[Passing end moves to the midpoint]
+    D --> F[Interval halves]
+    E --> F
+    F --> G{Enough halvings?}
+    G -->|no| B
+    G -->|yes| H[Report the passing end]

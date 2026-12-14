@@ -1,0 +1,6 @@
+flowchart TD
+ A["Walk second index b from right to left"] --> B["Add pairs c=b+1,d>c"]
+ B --> C["Store frequency of nums[d]-nums[c]"]
+ C --> D["For a before b, query nums[a]+nums[b]"]
+ D --> E["All stored c exceed b; no index overlap"]
+ E --> F["Decrease b; retain older legal suffix pairs"]

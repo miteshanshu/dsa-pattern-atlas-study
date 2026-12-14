@@ -1,0 +1,12 @@
+flowchart TD
+ A["4 2 3 1
+Unfixed range starts at 0"] --> B["Scan indices 1, 2, 3
+Remember minimum index 3"]
+ B --> C["Swap indices 0 and 3
+1 | 2 3 4"]
+ C --> D["Scan suffix starting at 1
+Minimum already at 1: no swap"]
+ D --> E["Scan suffix starting at 2
+Minimum already at 2: no swap"]
+ E --> F["1 2 3 4
+6 key comparisons, 1 swap"]

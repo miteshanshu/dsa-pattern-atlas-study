@@ -1,0 +1,6 @@
+flowchart TD
+ A["Values: 1, 3, 3, 3, 8, 12. Target: 3"] --> B["Bounds 0 to 6. Probe index 3: true"]
+ B --> C["Bounds 0 to 3. Probe index 1: true"]
+ C --> D["Bounds 0 to 1. Probe index 0: false"]
+ D --> E["Bounds 1 to 1: return index 1"]
+ E --> F["Index 0 fails. Every later selected index passes"]

@@ -1,0 +1,9 @@
+flowchart TD
+ A[Initialize dp i,0 = i and dp 0,j = j] --> B[Process rows top to bottom]
+ B --> C[Process columns left to right]
+ C --> D[Above and diagonal are from prior row]
+ D --> E[Left is already in this row]
+ E --> F[Write minimum legal final-operation cost]
+ F --> G{Last cell?}
+ G -->|no| C
+ G -->|yes| H[Answer dp m,n]

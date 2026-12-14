@@ -1,0 +1,10 @@
+flowchart TD
+    A[Probe one: passes?] -->|yes| B[Answer zero]
+    A -->|no| C[Double until it passes or passes the end]
+    C --> D[Last failing index stays at half the probe]
+    C --> E[First passing index at the probe or the end]
+    D --> F[Halve the bracket]
+    E --> F
+    F --> G{Any index passes?}
+    G -->|no| H[Minus one]
+    G -->|yes| I[First index at or above the target]

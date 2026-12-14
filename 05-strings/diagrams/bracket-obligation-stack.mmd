@@ -1,0 +1,7 @@
+flowchart TD
+ A[Open curly: expected curly closer] --> B[Open square: square closer now on top]
+ B --> C[Open round: round closer now on top]
+ C --> D[Close round: remove most recent need]
+ D --> E[Close square: remove next need]
+ E --> F[Close curly: remove final need]
+ F --> G[All nested obligations fulfilled]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Fix the unique required final array<br/>Compare each original slot with its final value"] --> B["Every differing slot needs at least one write<br/>Equal slots need no write"]
+ B --> C["Output prefix destinations increase once<br/>Final suffix is disjoint from the prefix"]
+ C --> D["Before its destination check<br/>A slot still holds its original value<br/>Skip equality, assign only a difference"]
+ D --> E["Exactly one write per differing slot<br/>A lower bound for slot writes is met"]
+ E --> F["Comparisons and scan work still count<br/>This is not minimum total operations<br/>Swaps have a different write cost"]

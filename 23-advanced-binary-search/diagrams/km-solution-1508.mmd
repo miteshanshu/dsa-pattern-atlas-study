@@ -1,0 +1,7 @@
+graph TD
+    A[Positive array] --> B[Guess a sum]
+    B --> C[Slide a window]
+    C --> D[Count and add]
+    D --> E{Enough windows?}
+    E -->|yes| F[Search lower]
+    E -->|no| G[Search higher]

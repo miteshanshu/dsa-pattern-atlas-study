@@ -1,0 +1,7 @@
+flowchart TD
+ N0["Distinct rotation has at most one seam"] --> N1
+ N1["Low value no greater than mid value"] --> N2
+ N2["Left half is ordered, not always chosen"] --> N3
+ N3["Otherwise the right half is ordered"] --> N4
+ N4["Use its endpoint range to choose"] --> N5
+ N5["Equal low mid high needs separate tie handling"]

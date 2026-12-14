@@ -1,0 +1,4 @@
+flowchart TB
+ A["Read aligned pair a,b"] --> B["Check forward a<br/>different target means reject"]
+ B -->|"absent or same"| C["Check reverse b<br/>different source means reject"]
+ C -->|"absent or same"| D["Record a:b and b:a<br/>continue to next position"]

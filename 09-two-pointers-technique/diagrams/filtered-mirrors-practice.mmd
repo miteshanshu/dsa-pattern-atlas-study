@@ -1,0 +1,8 @@
+flowchart TD
+ A["125: excluded punctuation is free"] --> B["Filtered endpoint comparison"]
+ B ~~~ C["2108: exact words in array order"]
+ C --> D["Return first passing original word"]
+ D ~~~ E["1616: one source boundary"]
+ E --> F["Cross shell and whole-source middle"]
+ F ~~~ G["214: shortest prefix construction"]
+ G --> H["Existing different-output contrast"]

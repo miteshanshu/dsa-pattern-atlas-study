@@ -1,0 +1,5 @@
+flowchart TD
+  A[A tree DP returns a small table from every subtree] --> B[The parent combines the tables instead of asking again]
+  B --> C[The table holds the states the parent needs]
+  C --> D[So each node is solved once]
+  D --> E[The answer is read from the root's table]

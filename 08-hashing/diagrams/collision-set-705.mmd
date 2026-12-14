@@ -1,0 +1,4 @@
+flowchart TB
+ A["Key 7,1031,2055<br/>same bucket 7 of 1024"] --> B["Scan chain by exact int equality"]
+ B --> C["add existing: no change<br/>add absent: new head"]
+ C --> D["remove: reconnect predecessor<br/>contains: true only on equality"]

@@ -1,0 +1,6 @@
+flowchart TD
+  A["Band [0,0] starts with prefix 0 occurring once"] --> B["First 0: wanted 0 has 1 earlier boundary"]
+  B --> C["Record prefix 0: frequency becomes 2"]
+  C --> D["Second 0: wanted 0 has 2 earlier boundaries"]
+  D --> E["Record prefix 0: frequency becomes 3"]
+  E --> F["Matches 1+2=3, not 2 and not 5"]

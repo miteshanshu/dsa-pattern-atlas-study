@@ -1,0 +1,14 @@
+%%{init: {"themeVariables":{"fontSize":"24px"},"flowchart":{"padding":24,"wrappingWidth":320}}}%%
+flowchart TD
+ A["Decide what high means"] --> B["Closed: high included
+Half-open: high excluded"]
+ B --> C["Both: middle too small
+Move low to middle + 1"]
+ C --> D["Closed: middle too large
+Move high to middle - 1"]
+ D --> E["Half-open: middle too large
+Move high to middle"]
+ E --> F["Same discarded positions
+Different boundary coordinates"]
+ F --> G["Equality returns a match
+Empty candidates return minus one"]

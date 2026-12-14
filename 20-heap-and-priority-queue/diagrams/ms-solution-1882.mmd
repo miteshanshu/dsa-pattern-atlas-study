@@ -1,0 +1,5 @@
+flowchart TD
+  A[Free servers in a min heap by weight then index] --> B[Busy servers in a min heap by free time]
+  B --> C[Finished servers move back to the free heap]
+  C --> D[The best free server takes the task]
+  D --> E[It becomes busy until the task ends]

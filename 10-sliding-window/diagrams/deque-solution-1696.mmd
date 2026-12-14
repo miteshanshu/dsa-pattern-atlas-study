@@ -1,0 +1,6 @@
+flowchart TD
+ A["score 0 equals nums 0"] --> B
+ B["Expire index before i minus k"] --> C
+ C["score i equals nums i plus front score"] --> D
+ D["Pop scores at most score i"] --> E
+ E["Append i, answer is last score"]

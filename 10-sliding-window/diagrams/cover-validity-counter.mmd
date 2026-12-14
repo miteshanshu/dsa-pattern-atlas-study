@@ -1,0 +1,7 @@
+flowchart TD
+ A[Target AABC has three required types] --> B[First A does not satisfy A]
+ B --> C[Second A crosses threshold]
+ C --> D[Third A is surplus]
+ D --> E[B and C complete coverage]
+ E --> F[Remove surplus A and stay valid]
+ F --> G[Remove necessary A and lose one type]

@@ -1,0 +1,6 @@
+flowchart TD
+A["Hidden sorted reader, not an infinite Java array"] --> B["Probe 0, 1, 2, 4, 8 with safe saturation"]
+ B --> C["Stop at END or value at least target"]
+ C --> D["All positions below low are too small"]
+ D --> E["Binary search first qualifying position"]
+ E --> F["Read result: present and equal means match"]

@@ -1,0 +1,7 @@
+flowchart TD
+ N0["Scan: arbitrary array, linear work"] --> N1
+ N1["Direct distinct search: sorted-half proof"] --> N2
+ N2["Pivot alternative: select sorted physical run"] --> N3
+ N3["Checked methods add linear certification"] --> N4
+ N4["Duplicates allow only small tie trims"] --> N5
+ N5["Search returns physical positions, not sorted ranks"]

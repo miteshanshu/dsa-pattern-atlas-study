@@ -1,0 +1,12 @@
+flowchart TD
+ A["Same five inversions
+Same five swaps"] --> B["2 3 4 5 6 1
+Smallest starts last"]
+ B --> C["One left move per pass
+15 comparisons"]
+ C --> D["6 1 2 3 4 5
+Largest starts first"]
+ D --> E["Rightward travel in one pass
+9 comparisons"]
+ E --> F["Inversions predict swaps
+Not every comparison"]

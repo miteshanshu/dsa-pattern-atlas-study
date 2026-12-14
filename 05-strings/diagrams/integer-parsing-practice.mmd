@@ -1,0 +1,8 @@
+flowchart TD
+    A["Read the requested result"] --> B{"Text prefix or numeric reversal?"}
+    B -->|Text prefix| C["Problem 8: explicit ASCII grammar"]
+    C --> D["Clamp on overflow"]
+    B -->|Numeric reversal| E["Problem 7: signed decimal digits"]
+    E --> F["Return zero on overflow and use no long"]
+    D --> G["Check before each unsafe update"]
+    F --> G

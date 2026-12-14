@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+ <modelVersion>4.0.0</modelVersion>
+ <groupId>io.github.miteshanshu</groupId><artifactId>dsa-pattern-atlas</artifactId><version>1.0-SNAPSHOT</version><packaging>pom</packaging>
+ <properties><maven.compiler.release>17</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding><junit.version>5.11.4</junit.version></properties>
+ <dependencyManagement><dependencies><dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>${junit.version}</version><scope>test</scope></dependency></dependencies></dependencyManagement>
+ <build><pluginManagement><plugins><plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version><configuration><release>17</release></configuration></plugin><plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-surefire-plugin</artifactId><version>3.5.2</version></plugin></plugins></pluginManagement></build>
+ <modules>
+  <module>01-programming-fundamentals</module>
+  <module>02-time-and-space-complexity</module>
+  <module>03-basic-mathematics</module>
+  <module>04-arrays</module>
+  <module>05-strings</module>
+  <module>06-searching-algorithms</module>
+  <module>07-sorting-algorithms</module>
+  <module>08-hashing</module>
+  <module>09-two-pointers-technique</module>
+  <module>10-sliding-window</module>
+  <module>11-prefix-sum-and-difference-arrays</module>
+  <module>12-recursion</module>
+  <module>13-backtracking</module>
+  <module>14-linked-list</module>
+  <module>15-stack</module>
+  <module>16-queue</module>
+  <module>17-bit-manipulation</module>
+  <module>18-trees</module>
+  <module>19-binary-search-trees-bst</module>
+  <module>20-heap-and-priority-queue</module>
+  <module>21-greedy-algorithms</module>
+  <module>22-intervals</module>
+  <module>23-advanced-binary-search</module>
+  <module>24-graphs</module>
+  <module>25-disjoint-set-union-dsu</module>
+  <module>26-dynamic-programming-dp</module>
+  <module>27-trie-data-structure</module>
+  <module>28-advanced-string-algorithms</module>
+  <module>29-segment-tree</module>
+  <module>30-fenwick-tree-binary-indexed-tree</module>
+  <module>31-advanced-graph-algorithms</module>
+  <module>32-advanced-tree-data-structures</module>
+  <module>33-advanced-algorithmic-techniques</module>
+  <module>34-computational-geometry</module>
+  <module>35-advanced-number-theory</module>
+ </modules>
+</project>

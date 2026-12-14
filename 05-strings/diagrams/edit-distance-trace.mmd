@@ -1,0 +1,9 @@
+flowchart TD
+ A[cat to cut] --> B[Empty boundaries: 0 1 2 3]
+ B --> C[c row: 1 0 1 2]
+ C --> D[a row: 2 1 1 2]
+ D --> E[t row: 3 2 2 1]
+ E --> F[Backtrack keep t]
+ F --> G[Replace a with u]
+ G --> H[Keep c; reverse steps]
+ H --> I[c stays, a becomes u, t stays: cost 1]

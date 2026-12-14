@@ -1,0 +1,6 @@
+flowchart TD
+ A["Outside maxima start at 0 and 0<br/>Unresolved: 4, 2, 0, 3, 2, 5"] --> B["Equal summaries: process left 4<br/>leftMax becomes 4, add 0"]
+ B --> C["rightMax 0 is smaller<br/>Process right 5, add 0; rightMax becomes 5"]
+ C --> D["leftMax 4 stays no greater than rightMax 5<br/>Settle left heights 2, 0, 3, 2"]
+ D --> E["Add depths 2, 4, 1, 2<br/>Total 9, no unresolved columns"]
+ E --> F["A moved boundary means exact output was settled<br/>No discarded uncounted basin"]

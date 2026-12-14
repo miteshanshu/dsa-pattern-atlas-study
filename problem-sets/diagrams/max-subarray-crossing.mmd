@@ -1,0 +1,6 @@
+flowchart TD
+ A["Values -2, 3, -1 | 4, -5, 2"] --> B["Left-only best is 3; right-only best is 4"]
+ B --> C["Crossing must use a nonempty suffix ending at the left side of the split"]
+ C --> D["Best left suffix is 3 plus -1, sum 2"]
+ D --> E["Best right prefix is 4; crossing sum is 2 plus 4, or 6"]
+ E --> F["Maximum of 3, 4 and 6 is 6, from range 1..4"]

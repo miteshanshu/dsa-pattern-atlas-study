@@ -1,0 +1,4 @@
+flowchart TD
+ A["Array 2, 3, 1, 4; k = 2<br/>Read candidates 1, 2, 3"] --> B["Write 1 at output index 0<br/>Admit unread value 4"]
+ B --> C["Remove 2, then 3, then 4<br/>No unseen smaller value is allowed"]
+ C --> D["Caller array becomes 1, 2, 3, 4<br/>Void method, O(k + 1) heap space"]

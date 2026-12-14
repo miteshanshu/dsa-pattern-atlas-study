@@ -1,0 +1,9 @@
+flowchart TD
+ A["What gets repeated?"] --> B["Separate complete scans<br/>for min, max and sum"]
+ B --> C["Fuse independent summaries<br/>Linear stays linear<br/>Fewer passes, same Big O"]
+ C -. "Different baseline" .-> D["For each candidate, search again<br/>for smaller and greater witnesses"]
+ D --> E["Carry global bounds and counts<br/>Quadratic worst case becomes linear<br/>The stronger invariant matters"]
+ E -. "Different output requirement" .-> F["Need an immediate label<br/>for each earlier position?"]
+ F --> G["Future values can change that label<br/>A final scalar count does not prove<br/>immediate per-position output is possible"]
+ style C fill:#e5f2ed,stroke:#347568
+ style E fill:#e5f2ed,stroke:#347568

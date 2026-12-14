@@ -1,0 +1,5 @@
+flowchart TD
+  A[The queue always reads a level forward] --> B[The level number says which way to write it]
+  B --> C[Even levels stay as they came]
+  C --> D[Odd levels are reversed before they are added]
+  D --> E[One reversal per odd level]

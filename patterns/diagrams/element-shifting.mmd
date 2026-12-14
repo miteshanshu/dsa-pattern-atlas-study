@@ -1,0 +1,5 @@
+flowchart TD
+ A["Open 2 positions at gap 1<br/>Original suffix: index 1 is 8<br/>index 2 is 10"] --> B["Read highest original first<br/>Copy 10 from 2 to 4<br/>Unread old 8 stays intact"]
+ B --> C["Copy 8 from 1 to 3<br/>Whole old suffix now settled<br/>No old suffix reads remain"]
+ C --> D["Copy external block 4,6<br/>into indices 1,2<br/>Used: 2,4,6,8,10"]
+ D --> E["Invariant follows sources<br/>Every future read still has<br/>its original value available"]

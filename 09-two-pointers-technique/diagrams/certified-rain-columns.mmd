@@ -1,0 +1,6 @@
+flowchart TD
+ A["Per-column formula<br/>min of full inclusive maxima minus bar"] --> B["Exact left prefix bound L<br/>Known right suffix wall R"]
+ B --> C["When L is at most R<br/>Full right maximum cannot be below L"]
+ C --> D["Minimum of full bounds is L<br/>Hidden middle cannot lower a known wall"]
+ D --> E["One left contribution is final<br/>Right case is symmetric"]
+ E --> F["Move only after charging that index<br/>Unresolved count drops by one"]

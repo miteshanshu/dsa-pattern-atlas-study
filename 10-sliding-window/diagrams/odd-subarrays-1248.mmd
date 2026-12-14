@@ -1,0 +1,7 @@
+flowchart TD
+ A["Value parity: odd one, even zero"] --> B["Maintain odd occurrence total"]
+ B --> C["Count at most K odd"]
+ B --> D["Count at most K-1 odd"]
+ C --> E["Subtract cumulative counts"]
+ D --> E
+ E --> F["Same odd value twice still contributes twice"]

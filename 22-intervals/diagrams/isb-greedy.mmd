@@ -1,0 +1,6 @@
+flowchart TD
+    A[Any answer must hit the first ending interval] --> B[Move its point to that end]
+    B[Move its point to that end] --> C[The end is no further right]
+    C[The end is no further right] --> D[Everything the point hit is still hit]
+    D[Everything the point hit is still hit] --> E[Repeat on the rest]
+    E[Repeat on the rest] --> F[No answer is shorter]

@@ -1,0 +1,8 @@
+flowchart TD
+ A["Exact integer-valued count"] --> B["Same candidate universe"]
+ B --> C["At most K"]
+ B --> D["At most K-1"]
+ C --> E["Subtract nested set sizes"]
+ D --> E
+ E --> F["Choose a correct cumulative counter"]
+ F --> G["Window only with safe discard proof"]

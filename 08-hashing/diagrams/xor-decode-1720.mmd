@@ -1,0 +1,5 @@
+flowchart TD
+ A["First value is 1<br/>Encoded values are 1, 2, 3"] --> B["1 XOR 1 gives next value 0"]
+ B --> C["0 XOR 2 gives next value 2"]
+ C --> D["2 XOR 3 gives next value 1"]
+ D --> E["Recovered values: 1, 0, 2, 1<br/>Adjacent XORs match the input"]

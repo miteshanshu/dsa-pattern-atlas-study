@@ -1,0 +1,7 @@
+flowchart TD
+ A["Split 2n values into two halves"] --> B["Enumerate sums by selected count"]
+ B --> C["Fix k from first half"]
+ C --> D["Pair with n-k from second"]
+ D --> E["Sort both sum buckets"]
+ E --> F["Record abs 2s-total"]
+ F --> G["Retire dominated boundary"]

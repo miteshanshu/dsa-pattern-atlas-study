@@ -1,0 +1,7 @@
+flowchart TD
+ A[Signed int first: 32 bits] --> C[Upper 32-bit lane]
+ B[Signed int second: 32 bits] --> D[Masked lower 32-bit lane]
+ C --> E[Disjoint 64-bit key]
+ D --> E
+ E --> F[Decode each lane]
+ F --> G[Recover both signed ints]

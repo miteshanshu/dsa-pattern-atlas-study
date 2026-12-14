@@ -1,0 +1,6 @@
+flowchart TD
+ A[Validate uppercase text and budget] --> B[Add the next occurrence]
+ B --> C[Recompute exact live maximum]
+ C --> D[Shrink until cost fits]
+ D --> E[Score this valid range]
+ E --> F[Keep earliest equal-length witness]

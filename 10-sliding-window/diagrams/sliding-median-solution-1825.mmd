@@ -1,0 +1,6 @@
+flowchart TD
+ A["Queue holds the last m values"] --> B
+ B["Low holds k smallest, high holds k largest"] --> C
+ C["Mid holds the rest, with its sum"] --> D
+ D["Each add: place, drop the oldest, rebalance"] --> E
+ E["Average is mid sum over mid size"]

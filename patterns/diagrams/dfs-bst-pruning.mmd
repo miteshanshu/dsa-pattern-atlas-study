@@ -1,0 +1,5 @@
+flowchart TD
+  A[A search tree says where each subtree stands] --> B[A range rules some subtrees out]
+  B --> C[Skip the side the rule rules out]
+  C --> D[Visit the side that can hold the range]
+  D --> E[Pruning never changes the answer]

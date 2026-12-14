@@ -1,0 +1,9 @@
+flowchart TD
+ A["Want a best pair over fixed ordered positions"] --> B["Write exact pair objective"]
+ B --> C{"Can one endpoint cap all its remaining partners?"}
+ C -->|"No"| D["This deletion rule is not justified"]
+ C -->|"Yes, nonnegative container heights"| E["Measure widest surviving pair first"]
+ E --> F["Save improvement, remove shorter endpoint"]
+ F --> G{"Any distinct active pair left?"}
+ G -->|"Yes"| E
+ G -->|"No"| H["Saved area is optimal; tied witnesses may differ"]

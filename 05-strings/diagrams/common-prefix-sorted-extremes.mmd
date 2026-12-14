@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original: flower, flow, flight"] --> B["Clone, then lexically sort"]
+ B --> C["flight <= flow <= flower"]
+ C --> D["Compare flight with flower"]
+ D --> E["Both begin fl; column 2 differs"]
+ E --> F["Every middle word must also begin fl"]

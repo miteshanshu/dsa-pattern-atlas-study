@@ -1,0 +1,6 @@
+flowchart TD
+ A[At position i retain a half open equality box] --> B[Outside the box begin at zero]
+ B --> C[Inside the box reuse mirrored Z]
+ C --> D[Cap reuse at right minus i]
+ D --> E[Compare units after the known agreement]
+ E --> F[Move right only when the match extends farther]

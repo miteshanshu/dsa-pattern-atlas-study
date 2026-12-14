@@ -1,0 +1,7 @@
+flowchart TD
+ A["Sorted selected range and target"] --> B["First search: save equality, continue left"]
+ B --> C["No saved match means absent"]
+ C --> D["Otherwise start last search from first"]
+ D --> E["Last search: save equality, continue right"]
+ E --> F["Return inclusive first and last indices"]
+ F --> G["Count only after handling absence"]

@@ -1,0 +1,8 @@
+flowchart TD
+ A["Two sorted chains"]
+ A --> B["Compare the two heads"]
+ B --> C["Attach the smaller to tail"]
+ C --> D["Advance that chain only"]
+ D --> E["One chain ends"]
+ E --> F["Link the survivor"]
+ F --> G["Return dummy.next"]

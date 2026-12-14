@@ -1,0 +1,5 @@
+flowchart TD
+ A["wanted=length-k<br/>Active interval [from,to)"] --> B["At LOOP TEST<br/>If one cell: RETURN its value<br/>Otherwise partition as below"]
+ B --> C["Sample actual active occurrence<br/>Move it to FIRST slot<br/>Hoare split gives strict cut"]
+ C --> D["Choose exactly ONE update<br/>wanted < cut: set to=cut<br/>OR wanted >= cut: set from=cut"]
+ D --> E["Target rank stays absolute<br/>Active length strictly decreases<br/>Return to LOOP TEST"]

@@ -1,0 +1,8 @@
+flowchart TB
+ subgraph A["UTF-16 interpretation"]
+ a["Two emoji<br/>four char units"] --> b["Against ASCII ab<br/>different unit counts, false"]
+ end
+ subgraph B["Decoded interpretation"]
+ c["Same two emoji<br/>two decoded code points"] --> d["Against ASCII ab<br/>two distinct symbols, true"]
+ end
+ A ~~~ B

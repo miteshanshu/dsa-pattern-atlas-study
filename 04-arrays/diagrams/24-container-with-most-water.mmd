@@ -1,0 +1,7 @@
+flowchart TD
+ A["Active endpoints left and right; left is shorter"] --> B["Measure current width times left height"]
+ B --> C["Any closer partner keeps height capped by left"]
+ C --> D["Every remaining pair using left is no better"]
+ D --> E["Save best, discard left, shrink active interval"]
+ E --> F["Equal endpoints: either family or both can be discarded"]
+ F --> G["No active pair remains: best measured area is optimal"]

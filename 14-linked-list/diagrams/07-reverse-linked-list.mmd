@@ -1,0 +1,6 @@
+flowchart TD
+ A["prev, curr and next"]
+ A --> B["Save next first"]
+ B --> C["Point curr back"]
+ C --> D["Advance both"]
+ D --> E["curr empty: prev is the head"]

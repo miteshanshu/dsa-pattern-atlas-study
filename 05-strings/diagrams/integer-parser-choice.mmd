@@ -1,0 +1,7 @@
+flowchart TD
+    A["What does the caller require?"] --> B{"Whole token or prefix?"}
+    B -->|Whole token| C["Strict parser with explicit failure"]
+    B -->|Prefix| D["Define spaces sign and digit alphabet"]
+    D --> E["Choose clamp or another overflow policy"]
+    C --> F["Check API contract and task restrictions"]
+    E --> F

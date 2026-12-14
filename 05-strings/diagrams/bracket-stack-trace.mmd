@@ -1,0 +1,6 @@
+flowchart TD
+ A[Input crossed pairs: round open then square open] --> B[Top requires square closer]
+ B --> C[Current unit is round closer]
+ C --> D[Current does not equal top]
+ D --> E[Reject at index 2]
+ E --> F[Later square closer cannot repair crossing]

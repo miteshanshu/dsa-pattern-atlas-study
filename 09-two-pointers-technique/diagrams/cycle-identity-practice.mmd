@@ -1,0 +1,6 @@
+flowchart TD
+ A["Read the requested scope and output"] -->|141| B["One head<br/>boolean cycle<br/>moved reference collision"]
+ A -->|142| C["One head<br/>original entry reference<br/>collision then head reset"]
+ A -->|2360| D["Every component<br/>maximum cycle length<br/>global current-walk stamps"]
+ B ~~~ C
+ C ~~~ D

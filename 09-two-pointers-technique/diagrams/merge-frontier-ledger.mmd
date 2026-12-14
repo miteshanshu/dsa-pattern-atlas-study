@@ -1,0 +1,6 @@
+flowchart TD
+ A["Initial tails<br/>left 10, right 9, write 6"] --> B["Place 10 at 6<br/>Left cursor retreats"]
+ B --> C["Place 9 at 5<br/>Right cursor retreats"]
+ C --> D["Equal 4 tails<br/>Place right 4 at 4"]
+ D --> E["Place left 4, left 4, right 2"]
+ E --> F["Right exhausted<br/>Left 1 stays in place<br/>Suffix 123 untouched"]

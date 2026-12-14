@@ -1,0 +1,6 @@
+flowchart TD
+ A["Any valid embedding uses p0, p1, ..."] --> B["First greedy match g0 is no later than p0"]
+ B --> C["Assume gj is no later than pj"]
+ C --> D["Next solution position is still available after gj"]
+ D --> E["Greedy next match is no later than that position"]
+ E --> F["Every existing embedding implies greedy success"]

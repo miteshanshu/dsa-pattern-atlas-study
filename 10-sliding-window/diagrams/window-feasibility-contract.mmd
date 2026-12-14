@@ -1,0 +1,5 @@
+flowchart TD
+ A["Check cost is not null"] --> B
+ B["Check budget and costs are not negative"] --> C
+ C["Build prefix sums with exact adds"] --> D
+ D["Search the length, return it"]

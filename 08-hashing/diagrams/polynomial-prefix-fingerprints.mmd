@@ -1,0 +1,6 @@
+flowchart TD
+ A["P[r]: prefix ending at r"] --> C["Subtract earlier contribution"]
+ B["P[l] times B^(r-l)"] --> C
+ C --> D["Normalize modulo M"]
+ D --> E["Fingerprint of slice [l,r)"]
+ E --> F["Position-independent slice value"]

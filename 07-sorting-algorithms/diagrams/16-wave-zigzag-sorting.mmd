@@ -1,0 +1,4 @@
+flowchart TD
+ A["Valley-first target<br/>3, 5, 2, 1, 6, 4"] --> B["Right index 3: need 2 at most 1<br/>Swap: 3, 5, 1, 2, 6, 4"]
+ B --> C["Right index 4: need 2 at least 6<br/>Swap: 3, 5, 1, 6, 2, 4"]
+ C --> D["Every neighboring edge alternates<br/>Same values, no global sorting"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Same non-X sequence"] --> B["Every L target is at or left of source"]
+ B --> C["Every R target is at or right of source"]
+ C --> D["Settle L from left to right"]
+ D --> E["Settle R from right to left"]
+ E --> F["Only XL and RX swaps
+Target reached"]

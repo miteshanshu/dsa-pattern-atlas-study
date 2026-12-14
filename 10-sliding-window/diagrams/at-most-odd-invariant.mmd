@@ -1,0 +1,6 @@
+flowchart TD
+ A["Before r: left is the smallest valid start"] --> B
+ B["Add r: odds can rise by one"] --> C
+ C["Shrink until odds is at most k"] --> D
+ D["Valid starts are left up to r"] --> E
+ E["Added amount is r minus left plus one"]

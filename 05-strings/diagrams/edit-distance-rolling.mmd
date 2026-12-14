@@ -1,0 +1,7 @@
+flowchart TD
+ A[Before cell j: row j is old above] --> B[Save above = row j]
+ B --> C[diagonal holds old row j-1]
+ C --> D[row j-1 holds new left]
+ D --> E[Compute new row j]
+ E --> F[Set diagonal = saved above]
+ F --> G[Advance j]

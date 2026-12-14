@@ -1,0 +1,9 @@
+flowchart TD
+ A[State i,j: convert source prefix i to target prefix j] --> B{Either prefix empty?}
+ B -->|yes| C[Insert j or delete i characters]
+ B -->|no| E{Last characters equal?}
+ E -->|yes| F[Keep: diagonal cost]
+ E -->|no| G[One plus minimum]
+ G --> H[Replace: diagonal]
+ G --> I[Delete: above]
+ G --> J[Insert: left]

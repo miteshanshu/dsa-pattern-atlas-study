@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input: 1, 2, 3, 4"] --> B["Exclusive prefixes:<br/>1, 1, 2, 6"]
+ B --> C["Exclusive suffixes:<br/>24, 12, 4, 1"]
+ C --> D["Multiply matching positions:<br/>24, 12, 8, 6"]
+ D --> E["At index 2:<br/>left 1 times 2<br/>right 4<br/>answer 8, excludes 3"]

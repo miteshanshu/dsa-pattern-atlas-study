@@ -1,0 +1,12 @@
+flowchart TD
+ A[Require one fixed
+positive width] --> B[Compare exact sums
+not rounded means]
+ B --> C[Build first real window
+including negative totals]
+ C --> D[Remove outgoing item
+add incoming item]
+ D --> E[Strict improvement
+keeps earliest witness]
+ E --> F[Keep exact sum and length
+divide only for display]

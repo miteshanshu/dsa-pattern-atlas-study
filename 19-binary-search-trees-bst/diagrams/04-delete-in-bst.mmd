@@ -1,0 +1,6 @@
+flowchart TD
+  A[Find the node to remove] --> B[A leaf is one link set to null]
+  B --> C[One child is lifted into place]
+  C --> D[Two children need a replacement]
+  D --> E[The successor keeps the order]
+  E --> F[Remove the successor in turn]

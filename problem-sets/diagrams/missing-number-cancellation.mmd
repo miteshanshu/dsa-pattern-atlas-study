@@ -1,0 +1,6 @@
+flowchart TD
+ A["Expected domain 0 through n<br/>Exactly one value absent, no repeats"] --> B["Start residue = n<br/>Indices will supply 0 through n-1"]
+ B --> C["For each i<br/>residue = residue XOR i XOR nums i"]
+ C --> D["Every present value contributes twice<br/>x XOR x = 0"]
+ D --> E["Absent value contributes once<br/>Return that surviving value"]
+ E --> F["Do not omit expected-domain terms<br/>Actual-array XOR alone is different"]

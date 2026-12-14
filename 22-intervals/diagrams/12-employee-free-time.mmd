@@ -1,0 +1,6 @@
+flowchart TD
+    A[K sorted schedules] --> B[A heap of the k fronts]
+    B[A heap of the k fronts] --> C[Take the smallest front]
+    C[Take the smallest front] --> D[Advance that schedule once]
+    D[Advance that schedule once] --> E[Scan the merged list for gaps]
+    E[Scan the merged list for gaps] --> F[Every schedule is free there]

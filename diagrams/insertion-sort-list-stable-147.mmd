@@ -1,0 +1,7 @@
+flowchart TD
+ A["Consumed: 1c, 2b, 4a<br/>tail=4a<br/>Unread starts 3d"] --> B["Save unread successor<br/>Remove current 3d"]
+ B --> C["Tail 4a is greater<br/>Find predecessor 2b"]
+ C --> D["3d.next = 4a"]
+ D --> E["2b.next = 3d"]
+ E --> F["Consumed: 1c, 2b, 3d, 4a<br/>tail remains 4a"]
+ F --> G["Unread chain separate<br/>Every original node retained"]

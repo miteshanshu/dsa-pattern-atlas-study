@@ -1,0 +1,5 @@
+flowchart TD
+    A["Read a joined pair"] --> B["Union the two cities"]
+    B --> C{"More cells?"}
+    C -->|yes| A
+    C -->|no| D["Answer the group count"]

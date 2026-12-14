@@ -1,0 +1,6 @@
+flowchart TD
+    A[The covered stretch starts at zero] --> B[Consider ranges that start inside it]
+    B[Consider ranges that start inside it] --> C[Keep the one that ends furthest]
+    C[Keep the one that ends furthest] --> D[The stretch grows to that end]
+    D[The stretch grows to that end] --> E[Count one more range]
+    E[Count one more range] --> F[Nothing extends it means a gap]

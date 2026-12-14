@@ -1,0 +1,4 @@
+flowchart TD
+ A["Before j: earlier counts positions below j<br/>Total counts pairs ending below j"] --> B["Match every earlier complement<br/>Add pairs ending exactly at j"]
+ B --> C["Increase frequency of current value<br/>Establish invariant before j plus 1"]
+ C --> D["At end every pair has one later index<br/>Every valid pair counted once"]

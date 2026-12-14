@@ -1,0 +1,8 @@
+graph TD
+    A[The capacity to test] --> B[Fill the days in order]
+    B --> C[Count the days]
+    C --> D{Within the days?}
+    D -->|yes| E[Search below]
+    D -->|no| F[Search above]
+    E --> G[The smallest capacity]
+    F --> G

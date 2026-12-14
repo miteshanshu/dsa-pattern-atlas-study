@@ -1,0 +1,5 @@
+flowchart TD
+ A["Count 0<br/>Not seen"] --> B["Read 5: count 1<br/>Do not report"]
+ B --> C["Read 5: count 2<br/>Append 5 once"]
+ C --> D["Read 5: count 3<br/>Update count; no append"]
+ D --> E["Final report<br/>Value 5 has 3 copies"]

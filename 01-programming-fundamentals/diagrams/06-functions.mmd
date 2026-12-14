@@ -1,0 +1,6 @@
+flowchart TD
+ A["clamped value 9, lower 3, upper 8"] --> B{"lower at most upper?"}
+ B -->|no| C["Reject invalid interval"]
+ B -->|yes| D["min of 9 and 8 gives 8"]
+ D --> E["max of 3 and 8 gives 8"]
+ E --> F["Return 8; caller inputs unchanged"]

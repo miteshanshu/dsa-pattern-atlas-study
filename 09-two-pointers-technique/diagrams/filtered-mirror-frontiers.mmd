@@ -1,0 +1,12 @@
+flowchart TD
+ A["Each pass: use the first matching rule"]
+ B["Fewer than two positions: no mismatch"]
+ C["Else left excluded: advance left, restart"]
+ D["Else right excluded: retreat right, restart"]
+ E["Else folded values differ: return mismatch"]
+ F["Else equal: retire both, restart"]
+ A ~~~ B
+ B ~~~ C
+ C ~~~ D
+ D ~~~ E
+ E ~~~ F

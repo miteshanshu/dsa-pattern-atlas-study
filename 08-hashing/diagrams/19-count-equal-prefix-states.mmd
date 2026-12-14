@@ -1,0 +1,14 @@
+flowchart TD
+ A["Boundary 0: state 0
+frequency 1, answer 0"] --> B["Read 2: state 2
+0 earlier matches, answer 0"]
+ B --> C["Read -2: state 0
+1 earlier match, answer 1"]
+ C --> D["Read 0: state 0
+2 earlier matches, answer 3"]
+ D --> E["Read 2: state 2
+1 earlier match, answer 4"]
+ E --> F["Read -2: state 0
+3 earlier matches, answer 7"]
+ F --> G["At each step: query first
+then record this boundary"]

@@ -1,0 +1,5 @@
+flowchart TD
+    A[An update over a range] --> B[Add its delta at the start]
+    B[Add its delta at the start] --> C[Subtract it past the end]
+    C[Subtract it past the end] --> D[One prefix walk]
+    D[One prefix walk] --> E[Every value recovered]

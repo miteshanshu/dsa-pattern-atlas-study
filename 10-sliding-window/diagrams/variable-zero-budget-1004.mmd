@@ -1,0 +1,5 @@
+flowchart TD
+ A["New zero adds one flip cost; one adds none"] --> B["While zeros exceed k, remove left items"]
+ B --> C["Discarded excess cannot recover by extension"]
+ C --> D["Record longest feasible width for this end"]
+ D --> E["Keep the global maximum without changing the array"]

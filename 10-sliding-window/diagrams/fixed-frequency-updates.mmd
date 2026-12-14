@@ -1,0 +1,5 @@
+flowchart TD
+ A["Old [5,2,5]<br/>5:2 and 2:1"] --> B["Expire one 5<br/>5:1 and 2:1"]
+ B --> C["Insert 7<br/>5:1, 2:1, 7:1"]
+ C --> D["New [2,5,7]<br/>distinct 3, singletons 3"]
+ B --> E["One occurrence left<br/>do not delete key 5"]

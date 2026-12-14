@@ -1,0 +1,5 @@
+flowchart TD
+    A[An earlier digit is worth more] --> B[Drop a digit when the next is smaller]
+    B --> C[The stack keeps a non-decreasing run]
+    C --> D[Unused removals come off the end]
+    D --> E[Zeros drop and an empty answer is zero]

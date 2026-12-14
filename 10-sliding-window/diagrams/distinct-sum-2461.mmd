@@ -1,0 +1,5 @@
+flowchart TD
+ A["[4,2,9]<br/>sum 15, keys 3, eligible"] --> B["Remove 4<br/>sum 11, keys 2"]
+ B --> C["Add second 9<br/>sum 20, keys still 2"]
+ C --> D["[2,9,9] has width 3<br/>but only 2 distinct values"]
+ D --> E["Reject larger sum 20<br/>keep eligible best 15"]

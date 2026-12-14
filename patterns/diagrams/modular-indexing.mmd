@@ -1,0 +1,5 @@
+flowchart TD
+ A["Five positions, right shift 2<br/>Original indices 0,1,2,3,4"] --> B["Destination indices 2,3,4,0,1<br/>Each occurs exactly once"]
+ B --> C["Fresh result reads unchanged input<br/>Old values 1,2,3,4,5 become 4,5,1,2,3"]
+ C --> D["Signed distance -3 normalizes to 2<br/>Normalize before indexing<br/>Handle empty before any division"]
+ D --> E["A view offset is a different API<br/>It does not mutate the original object"]

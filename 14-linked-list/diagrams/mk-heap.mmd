@@ -1,0 +1,6 @@
+flowchart TD
+ A["Heap holds one head per chain"]
+ A --> B["Poll the smallest"]
+ B --> C["Attach it to the tail"]
+ C --> D["Push its successor"]
+ D --> E["Every value passes once"]

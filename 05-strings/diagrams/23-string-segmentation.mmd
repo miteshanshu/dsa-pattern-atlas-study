@@ -1,0 +1,5 @@
+flowchart TD
+ A["abcd: start at boundary 0"] -->|abc| B["Boundary 3: remaining d fails"]
+ A -->|ab| C["Boundary 2: remaining cd"]
+ C -->|cd| D["Boundary 4: complete"]
+ B --> E["Greedy first choice is not a proof"]

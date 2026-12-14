@@ -1,0 +1,5 @@
+flowchart TD
+  A[The smallest value leaves from index zero] --> B[The last value fills the hole]
+  B --> C[The shape stays complete with one fewer node]
+  C --> D[The only break left is on the path down]
+  D --> E[So the repair walks down, never up]

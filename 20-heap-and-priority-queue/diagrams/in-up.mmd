@@ -1,0 +1,5 @@
+flowchart TD
+  A[A new value is always a leaf] --> B[Only its path to the root can be wrong]
+  B --> C[So the repair walks up and never down]
+  C --> D[The other subtrees are untouched]
+  D --> E[One comparison per level]

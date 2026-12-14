@@ -1,0 +1,7 @@
+flowchart TD
+ A["abca; a matches a"] --> B["b differs from c; one deletion remains"]
+ B --> C["Delete b: unresolved c is a palindrome"]
+ B --> D["Delete c: unresolved b is a palindrome"]
+ C --> E["Either branch works; return true"]
+ D --> E
+ E --> F["Do not keep branching after another mismatch; budget is spent"]

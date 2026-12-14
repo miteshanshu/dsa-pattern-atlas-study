@@ -1,0 +1,5 @@
+flowchart TB
+ A["Start empty<br/>forward {}, reverse {}"] --> B["Read 7,-2<br/>7 owns -2, -2 belongs to 7"]
+ B --> C["Read 4,9<br/>4 owns 9, 9 belongs to 4"]
+ C --> D["Read 4,9 then 7,-2<br/>existing bindings reused"]
+ D --> E["Witness has two pairs<br/>canonical pattern 0 1 1 0"]

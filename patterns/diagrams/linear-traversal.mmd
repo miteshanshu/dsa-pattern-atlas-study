@@ -1,0 +1,5 @@
+flowchart TD
+ A["total 0, unprocessed [3, -1, 4]"] --> B["consume 3; total 3"]
+ B --> C["consume -1; total 2"]
+ C --> D["consume 4; total 6"]
+ D --> E["processed prefix is whole array"]

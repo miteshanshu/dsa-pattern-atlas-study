@@ -1,0 +1,6 @@
+flowchart TD
+ A["Prefix zero at boundaries 0, 2 and 4"] --> B["Current boundary 6 needs earlier prefix zero"]
+ B --> C["Boundary 0 gives length 6"]
+ C --> D["Boundary 2 gives length 4"]
+ D --> E["Boundary 4 gives length 2"]
+ E --> F["Keep first boundary: it dominates later equal values"]

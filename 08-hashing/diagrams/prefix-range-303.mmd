@@ -1,0 +1,4 @@
+flowchart TD
+ A["Input -2, 0, 3, -5, 2, -1<br/>Store leading zero prefix"] --> B["Prefixes 0, -2, -2, 1, -4, -2, -3<br/>Query inclusive bounds 2 through 5"]
+ B --> C["Read prefix at 6 and at 2<br/>Subtract -3 minus -2"]
+ C --> D["Result -1<br/>No map or search needed"]

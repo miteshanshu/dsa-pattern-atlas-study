@@ -1,0 +1,6 @@
+flowchart TD
+ A["buffer position reaches limit"] --> B["read next byte block"]
+ B --> C{"stream returned EOF?"}
+ C -->|yes| D["report EOF"]
+ C -->|no| E["position reset; consume bytes"]
+ E --> A

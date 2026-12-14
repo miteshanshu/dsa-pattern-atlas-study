@@ -1,0 +1,5 @@
+flowchart TD
+ A["nums1 = 1, 7, 11; nums2 = 2, 4, 6<br/>Requested pair count = 3"] --> B["Seed implicit row minima<br/>Sums 3 at 0,0; 9 at 1,0; 13 at 2,0"]
+ B --> C["Emit pair 1,2 with sum 3<br/>Expose pair 1,4 with sum 5"]
+ C --> D["Emit pair 1,4, then pair 1,6<br/>Only row zero advances"]
+ D --> E["Three outputs reached, stop<br/>Unchosen heads remain outside answer"]

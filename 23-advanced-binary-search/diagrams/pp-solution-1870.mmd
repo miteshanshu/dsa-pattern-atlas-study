@@ -1,0 +1,8 @@
+graph TD
+    A[The speed to test] --> B[Ceiling each ride]
+    B --> C[Add the last ride exactly]
+    C --> D{Within the hours?}
+    D -->|yes| E[Search below]
+    D -->|no| F[Search above]
+    E --> G[The smallest speed]
+    F --> G

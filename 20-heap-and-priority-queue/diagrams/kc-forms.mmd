@@ -1,0 +1,6 @@
+flowchart TD
+  A[Sort every distance] --> B[Read the first k and stop]
+  B --> C[Keep a max heap of k points]
+  C --> D[Its root is the furthest keeper]
+  D --> E[Partition and keep the near side]
+  E --> F[A small k favours the heap]

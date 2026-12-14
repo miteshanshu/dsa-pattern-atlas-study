@@ -1,0 +1,7 @@
+flowchart TB
+A["right 4: left 0, zero cost 2, best length 5"] --> B["right 5: third zero arrives"]
+B --> C["Remove index 0 one; still invalid"]
+C --> D["Remove index 1 zero; left becomes 2"]
+D --> E["right 8: [2,9) reaches length 7"]
+E --> F["right 9: repair left to 5; keep best [2,9)"]
+F --> G["Flip original indices 4 and 5"]

@@ -1,0 +1,6 @@
+flowchart TD
+  A[Many sorted lists, one merged run] --> B[One cursor per list]
+  B --> C[A min heap holds the fronts]
+  C --> D[Take the root, advance that cursor]
+  D --> E[One heap step per value]
+  E --> F[The work is the values times the log of the lists]

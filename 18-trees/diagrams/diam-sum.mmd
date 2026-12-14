@@ -1,0 +1,5 @@
+flowchart TD
+  A[Ask each subtree for its best gain] --> B[Ignore a gain below zero]
+  B --> C[The path through this node is its value plus both gains]
+  C --> D[Keep it if it beats the best sum]
+  D --> E[Return the value plus the larger gain]

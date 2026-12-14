@@ -1,0 +1,9 @@
+flowchart TD
+ A["Owner = earliest sorted position"] --> B["One suffix family"]
+ B --> C["L fixed, R largest"]
+ C --> D{"Sum below target?"}
+ D -->|Yes| E["Credit R-L partners"]
+ E --> F["Retire this L row"]
+ D -->|No| G["Retire impossible R column"]
+ F --> H["No block counted twice"]
+ G --> H

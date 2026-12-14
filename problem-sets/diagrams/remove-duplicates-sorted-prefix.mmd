@@ -1,0 +1,6 @@
+flowchart TD
+ A["Sorted: 0,0,1,1,1,2<br/>Validate all adjacent pairs first<br/>Keep first 0, write 1"] --> B["read 1 is another 0<br/>Skip it<br/>Unique prefix: 0"]
+ B --> C["read 2 contains 1<br/>Different from last kept 0<br/>Write 1 at index 1"]
+ C --> D["read 3 and 4 contain 1<br/>Both equal last kept value<br/>Unique prefix stays 0,1"]
+ D --> E["read 5 contains 2<br/>Write at index 2, return 3<br/>Unique prefix: 0,1,2"]
+ E --> F["Length remains 6<br/>Only first 3 slots are results<br/>Trailing slots are unspecified"]

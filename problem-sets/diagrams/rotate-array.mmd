@@ -1,0 +1,6 @@
+flowchart TD
+ A["Official input 1,2,3,4,5,6,7<br/>Right distance 3"] --> B["Whole reversal: 7,6,5,4,3,2,1"]
+ B --> C["Reverse first 3: 5,6,7,4,3,2,1"]
+ C --> D["Reverse remaining 4: 5,6,7,1,2,3,4"]
+ D --> E["Same result from destination cycles<br/>Original caller object owns the writes"]
+ style E fill:#e5f2ed,stroke:#347568

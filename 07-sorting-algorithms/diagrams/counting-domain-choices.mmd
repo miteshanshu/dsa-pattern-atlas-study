@@ -1,0 +1,6 @@
+flowchart TD
+ A["Choose one output contract"] --- B["Stable full records, small range: prefix destinations"]
+ B --- C["Only height mismatches: emit expected frequencies"]
+ C --- D["Only h-index: capped suffix counts"]
+ D --- E["Missing positive, constant workspace: in-place occupancy"]
+ E --- F["Huge sparse ordered domain: compare or compress"]

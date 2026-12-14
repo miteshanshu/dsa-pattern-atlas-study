@@ -1,0 +1,9 @@
+flowchart TD
+ A["left less than right; compare upper-lower"] --> B{"Gap versus k"}
+ B -->|too small| C["Retire upper column; right moves"]
+ B -->|too large| D["Retire lower run; left moves"]
+ B -->|equal| E["Record unique value pair; retire lower run"]
+ C --> F["Enforce right greater than left"]
+ D --> F
+ E --> F
+ F --> A

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input: 0,0,0,0 at four distinct positions"] --> B["Four index triples satisfy sum 0"]
+ B --> C["All four have the same value triple 0,0,0"]
+ C --> D["Unique-value contract emits it once"]
+ D --> E["Skip repeated anchor values; skip used endpoints after match"]
+ E --> F["Do not delete equal values from input first: three zeros are needed"]

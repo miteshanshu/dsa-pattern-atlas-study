@@ -1,0 +1,7 @@
+flowchart TD
+ A["Original 1 1 1 2 2 2; read reaches 4; write 3"] --> B["Earlier compaction wrote 2 at physical slot 2"]
+ B --> C["Wrong in-place test compares values at read 4 and read minus 2"]
+ C --> D["Both physical slots now contain 2; wrongly skip second 2"]
+ D --> E["Correct test compares output at write minus 2; slot 1 is 1"]
+ E --> F["Keep second 2; retained prefix 1 1 2 2"]
+ F --> G["Output history tracks kept copies; physical input history changed"]

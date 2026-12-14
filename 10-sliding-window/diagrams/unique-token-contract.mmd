@@ -1,0 +1,6 @@
+flowchart TD
+ A[Original Java String] --> B[Validate surrogate pairs]
+ B --> C[Project scalar int values]
+ C --> D[Find unique token range]
+ D --> E[Map token boundaries to UTF-16 offsets]
+ E --> F[Copy selected text only if requested]

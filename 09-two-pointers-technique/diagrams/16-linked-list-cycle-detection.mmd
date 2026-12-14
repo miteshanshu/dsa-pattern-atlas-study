@@ -1,0 +1,6 @@
+flowchart TD
+ A["A: value 7<br/>head"] --> B["B: value 7<br/>tail"]
+ B --> C["C: value 7<br/>ENTRY"]
+ C --> D["D: value 7<br/>first collision"]
+ D --> E["E: value 7"]
+ E -->|same C object| C

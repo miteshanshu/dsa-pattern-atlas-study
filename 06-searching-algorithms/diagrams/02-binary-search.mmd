@@ -1,0 +1,5 @@
+flowchart TD
+ A["Sorted -7,-2,0,4,4,9,15<br/>target 9; candidates 0..6"] --> B["Middle index 3 has value 4"]
+ B --> C["All indices 0..3 have value at most 4<br/>Discard them, not just index 3"]
+ C --> D["Candidates 4..6<br/>middle index 5 has value 9"]
+ D --> E["Return index 5<br/>Only one surviving subproblem was searched"]

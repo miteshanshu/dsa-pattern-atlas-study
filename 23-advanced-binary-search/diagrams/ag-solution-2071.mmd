@@ -1,0 +1,13 @@
+graph TD
+    A[Halve the count k] --> B[The k easiest tasks]
+    B --> C[The k strongest workers in a pool]
+    C --> D[Hardest task first]
+    D --> E{Strongest free covers it?}
+    E -->|yes| F[Take that worker, no pill]
+    E -->|no| G{Pill left and a worker reaches need minus boost?}
+    G -->|yes| H[Take the weakest such worker, spend a pill]
+    G -->|no| I[k fails]
+    F --> J{More tasks?}
+    H --> J
+    J -->|yes| D
+    J -->|no| K[k passes]

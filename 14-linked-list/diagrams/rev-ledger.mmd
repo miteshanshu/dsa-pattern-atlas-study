@@ -1,0 +1,6 @@
+flowchart TD
+ A["Five nodes, one walk"]
+ A --> B["reverse: 5 steps, 5 writes"]
+ B --> C["reverseFrom 2 5: 5 and 6"]
+ C --> D["Groups of 2: 9 steps, 7 writes"]
+ D --> E["By values: no link write"]

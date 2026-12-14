@@ -1,0 +1,5 @@
+flowchart TD
+ A["Before output position p<br/>Input through p + k is read"] --> B["Next correct value cannot start later<br/>That would exceed displacement k"]
+ B --> C["It is among held candidates<br/>Remove the heap minimum"]
+ C --> D["Write the next output<br/>Admit one unread value"]
+ D --> E["Candidate frontier is complete again<br/>Continue, then drain"]

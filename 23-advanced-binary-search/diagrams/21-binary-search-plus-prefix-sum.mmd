@@ -1,0 +1,7 @@
+graph TD
+    A[Candidate from the halving] --> B[Count below it by binary search]
+    B --> C[Total below it from the prefix]
+    C --> D[Cost is the candidate times the count less the total]
+    D --> E{Inside the budget?}
+    E -->|yes| F[Keep the upper half]
+    E -->|no| G[Keep the lower half]

@@ -1,0 +1,4 @@
+flowchart TD
+ A["Sorted input: 1, 1, 2, 3"] --> B["Smallest feasible first pair<br/>Second-smallest then smallest: 1, 1"]
+ B --> C["Repeat on remaining sorted values<br/>Next pair: 3, 2"]
+ C --> D["Peak-first wave: 1, 1, 3, 2<br/>Smallest lexicographic result"]

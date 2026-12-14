@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original: -1,0,1,2,-1,-4"] --> B["Sorted copy: -4,-1,-1,0,1,2"]
+ B --> C["Anchor -4: largest possible pair 1+2 gives total -1"]
+ C --> D["Anchor -1: -1+2 supplies first zero triple"]
+ D --> E["Next endpoints 0+1 supply second zero triple"]
+ E --> F["Repeated -1 anchor skipped; output has two unique triples"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Choose the next place to fill"] --> B["Try a value that fits"]
+ B --> C["Go one level deeper"]
+ C --> D["A dead end returns"]
+ D --> E["Undo the value"]
+ E --> F["Try the next value"]

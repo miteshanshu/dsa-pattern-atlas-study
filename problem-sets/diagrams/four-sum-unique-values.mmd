@@ -1,0 +1,6 @@
+flowchart TD
+ A["1,0,-1,0,-2,2; target 0"] --> B["Sorted: -2,-1,0,0,1,2"]
+ B --> C["Anchors -2,-1 find 1,2"]
+ C --> D["Anchors -2,0 find 0,2"]
+ D --> E["Anchors -1,0 find 0,1"]
+ E --> F["Three unique value answers"]

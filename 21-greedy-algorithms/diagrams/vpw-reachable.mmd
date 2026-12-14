@@ -1,0 +1,6 @@
+flowchart TD
+    A[Keep the set of reachable counts] --> B[An open moves a count up]
+    B --> C[A close moves a count down]
+    C --> D[A star does all three]
+    D --> E[An empty set fails the string]
+    E --> F[Zero in the set at the end decides]

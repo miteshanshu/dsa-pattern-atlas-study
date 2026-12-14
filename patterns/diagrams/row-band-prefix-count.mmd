@@ -1,0 +1,6 @@
+flowchart TD
+  A["Matrix rows: 1,-1 / -1,1; target 0"] --> B["Fix top 0, end 0: band 1,-1 gives 1"]
+  B --> C["Extend end 1: band 0,0 gives 3"]
+  C --> D["Reset top 1: band -1,1 gives 1"]
+  D --> E["Total 5; each fixed band gets a fresh map"]
+  E --> F["For a tall matrix, pair columns instead"]

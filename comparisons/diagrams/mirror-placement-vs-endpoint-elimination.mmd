@@ -1,0 +1,5 @@
+flowchart TD
+ A["Required output is reversed order<br/>Positions choose mirror partners"] --> B["Read-only original<br/>Produce a fresh reversed result<br/>Count its k result slots"]
+ B -. "Alternative ownership" .-> C["Caller-visible mutation<br/>Use saved-value endpoint swaps<br/>Constant auxiliary state"]
+ C --> D["Both reversal choices are linear<br/>Neither requires sorted values"]
+ D -. "Different output contract" .-> E["Target-pair search<br/>Discard by a proved inequality<br/>Unsorted endpoints are not enough"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Anchors -2,-1; suffix 0,0,1,2"] --> B["Exact target0: reject first zero row"]
+ B --> C["Reject second zero row"]
+ C --> D["Endpoints1,2 match: product1"]
+ E["Same anchors; strict sum <0"] --> F["First zero row: credit3"]
+ F --> G["Second zero row: credit2"]
+ G --> H["1+2 reaches0: reject equality"]

@@ -1,0 +1,6 @@
+graph TD
+    A[Two sorted arrays] --> B[Guess a product]
+    B --> C[Count pairs at or below]
+    C --> D{Enough pairs?}
+    D -->|yes| E[Search lower]
+    D -->|no| F[Search higher]

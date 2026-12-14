@@ -1,0 +1,7 @@
+flowchart TD
+ A["Binary 1, 0, 1, 0, 1; exact goal 2"] --> B["At most 2: ending counts 1, 2, 3, 4, 4"]
+ B --> C["Total 14"]
+ C --> D["At most 1: ending counts 1, 2, 2, 3, 2"]
+ D --> E["Total 10"]
+ E --> F["Exact 2 = 14 - 10 = 4"]
+ F --> G["Nonnegative values make removed starts stay invalid"]

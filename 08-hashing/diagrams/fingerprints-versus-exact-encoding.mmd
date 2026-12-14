@@ -1,0 +1,6 @@
+flowchart TD
+ A["Fingerprint only"] --> B["Collisions can change answers"]
+ C["Fingerprint and unit verification"] --> D["Exact answer; variable candidate work"]
+ E["Ten DNA letters, full 20 bits"] --> F["Injective key within this domain"]
+ B ~~~ C
+ D ~~~ E

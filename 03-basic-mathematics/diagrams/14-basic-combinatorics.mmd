@@ -1,0 +1,6 @@
+flowchart TD
+ A["Choose 2 distinct items<br/>from A, B, C"] --> B["Ordered choices: 6<br/>AB, AC, BA, BC, CA, CB"]
+ B --> C["AB and BA<br/>are the same unordered pair"]
+ C --> D["AC and CA<br/>are the same unordered pair"]
+ D --> E["BC and CB<br/>are the same unordered pair"]
+ E --> F["Each pair appears 2! times<br/>C(3,2) = 6 / 2 = 3"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Longest contiguous range: first name its validity rule"] --> B["Exact sum with signed values"]
+ B --> C["Earlier prefix = current prefix minus target"]
+ C --> D["Maximize length: keep earliest matching boundary"]
+ D --> E["Nonnegative exact sum is a separate valid window case"]
+ E --> F["At most k zeros has another monotone rule"]
+ F --> G["Neither window rule follows from the word longest alone"]

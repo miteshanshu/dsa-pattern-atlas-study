@@ -1,0 +1,6 @@
+flowchart TD
+ A["Candidate ace; text abcde"] --> B["Match a at text position 0"]
+ B --> C["Skip b; still need c"]
+ C --> D["Match c at position 2"]
+ D --> E["Skip d; match e at 4"]
+ E --> F["All candidate units matched in order"]

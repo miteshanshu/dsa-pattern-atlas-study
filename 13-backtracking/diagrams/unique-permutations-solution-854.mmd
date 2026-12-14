@@ -1,0 +1,6 @@
+flowchart TD
+ A["Start from the first word"] --> B["Find the leftmost wrong slot"]
+ B --> C["Try the letters that belong there"]
+ C --> D["Keep only swaps that help"]
+ D --> E["Walk level by level"] --> F
+ F["First level that matches is the answer"]

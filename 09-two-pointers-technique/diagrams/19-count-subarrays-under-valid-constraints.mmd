@@ -1,0 +1,9 @@
+flowchart TD
+ A[Expand right and update state] --> B{Current nonempty range invalid?}
+ B -->|yes| C[Remove value at left
+Advance left]
+ C --> B
+ B -->|no or empty| D[Valid nonempty starts form one suffix]
+ D --> E[Add number of starts
+right minus left plus one]
+ E --> F[Continue with next right endpoint]

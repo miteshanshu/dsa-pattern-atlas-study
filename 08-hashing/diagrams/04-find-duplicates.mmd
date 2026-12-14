@@ -1,0 +1,5 @@
+flowchart TD
+ A["Read 8 then 3<br/>Seen 8,3; report empty"] --> B["Read 3 again<br/>Seen hit; report 3"]
+ B --> C["Read 8 again<br/>Seen hit; report 3,8"]
+ C --> D["Read 3 third time<br/>Already reported; no append"]
+ D --> E["Read -1 twice<br/>Report 3,8,-1"]

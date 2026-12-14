@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input: 8, -4, 8, -4, 3<br/>Seed both values from index 0<br/>min 8 at 0; max 8 at 0"] --> B["Index 1: -4 is smaller<br/>min becomes -4 at 1<br/>max stays 8 at 0"]
+ B --> C["Index 2: another 8<br/>Equality does not replace<br/>the first maximum at 0"]
+ C --> D["Index 3: another -4<br/>Equality does not replace<br/>the first minimum at 1"]
+ D --> E["Index 4: 3 changes neither bound<br/>Return min -4 at 1; max 8 at 0<br/>Input remains unchanged"]
+ style E fill:#e5f2ed,stroke:#347568

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input 3, 2, 4; target 6"] --> B["Index 0: need 3; absent; store 3 at 0"]
+ B --> C["Index 1: need 4; absent; store 2 at 1"]
+ C --> D["Index 2: need 2; find earlier index 1"]
+ D --> E["Return zero-based 1 and 2, not values 2 and 4"]

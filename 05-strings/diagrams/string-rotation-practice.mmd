@@ -1,0 +1,8 @@
+flowchart TD
+ A["What is the question?"] --> B{"Two strings with cyclic order?"}
+ B -->|Yes| C["Rotate String 796, Easy"]
+ C --> D["Equal lengths then search rotation windows"]
+ B -->|No| E["Repeated Substring Pattern 459, Easy"]
+ E --> F["One string, nontrivial self-rotation only"]
+ D --> G["Exact search and explicit endpoint proof"]
+ F --> G

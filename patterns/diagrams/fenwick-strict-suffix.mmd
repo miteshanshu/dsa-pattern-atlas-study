@@ -1,0 +1,6 @@
+flowchart TD
+ A["Coordinates 1, 2, 3 map to ranks 0, 1, 2"] --> B["Scan original 3, 1, 2, 1 backwards"]
+ B --> C["Last 1: query below rank 0 gives 0<br/>Then record one 1"]
+ C --> D["2: query below rank 1 gives 1<br/>Then record one 2"]
+ D --> E["Earlier 1: strict prefix empty gives 0<br/>Then record second 1"]
+ E --> F["3: lower ranks contain 1, 1, 2<br/>Contribution 3; total 4"]

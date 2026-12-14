@@ -1,0 +1,10 @@
+graph TD
+    A[Weights, days] --> B[Floor: heaviest package]
+    B --> C[Ceiling: total weight]
+    C --> D[Test the middle capacity]
+    D --> E[Fill the days in order]
+    E --> F{Days within budget?}
+    F -->|yes| G[Keep it, search below]
+    F -->|no| H[Search above]
+    G --> I[Smallest capacity that fits]
+    H --> I

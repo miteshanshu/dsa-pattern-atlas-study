@@ -1,0 +1,12 @@
+flowchart TD
+ subgraph S[Strict suffix replacement]
+ A["Read old original<br/>Write old right summary<br/>Then include saved original"]
+ end
+ subgraph T[First warmer distance]
+ B["Retain unresolved indices<br/>Strictly warmer day resolves distance"]
+ end
+ subgraph W[Inclusive water bound]
+ C["Include current endpoint in maximum<br/>Known opposite wall certifies depth<br/>Add once, then move"]
+ end
+ S ~~~ T
+ T ~~~ W

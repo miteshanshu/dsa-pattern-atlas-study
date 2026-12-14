@@ -1,0 +1,5 @@
+flowchart TD
+    A[Accepted bookings never overlap] --> B[Ordered map keyed by start]
+    B[Ordered map keyed by start] --> C[Floor entry must end by the start]
+    C[Floor entry must end by the start] --> D[Ceiling entry must start after the end]
+    D[Ceiling entry must start after the end] --> E[Free means accept]

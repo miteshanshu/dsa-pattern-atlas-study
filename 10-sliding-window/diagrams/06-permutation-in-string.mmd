@@ -1,0 +1,7 @@
+flowchart TD
+ A["Pattern aab: two a, one b"] --> B["Candidate width must be three"]
+ B --> C["caa: wrong stock"]
+ C --> D["aaa: still wrong stock"]
+ D --> E["aab at start two: exact stock"]
+ E --> F["Existence may stop here"]
+ F --> G["Reporting would continue to aba"]

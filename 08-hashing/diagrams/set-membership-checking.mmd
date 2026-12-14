@@ -1,0 +1,5 @@
+flowchart TD
+ A["Build from Aa and BB<br/>Keep original equal keys"] --> B["Query BB: true"]
+ B --> C["Query Z: false<br/>Do not insert Z"]
+ C --> D["Query BB again: true"]
+ D --> E["Return one answer per query<br/>true, false, true"]

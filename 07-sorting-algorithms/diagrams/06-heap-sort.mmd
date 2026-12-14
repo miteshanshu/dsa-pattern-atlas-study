@@ -1,0 +1,7 @@
+flowchart TD
+ A["Input: 4, 1, 7, 3, 2"] --> B["Build max heap: 7, 3, 4, 1, 2"]
+ B --> C["Exchange root with last active slot"]
+ C --> D["Shrink heap; suffix now contains 7"]
+ D --> E["Sink replacement: heap becomes 4, 3, 2, 1"]
+ E --> F["Repeat until active heap has one value"]
+ F --> G["Result: 1, 2, 3, 4, 7"]

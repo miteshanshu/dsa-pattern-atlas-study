@@ -1,0 +1,6 @@
+flowchart TD
+ A["Pattern letters: abcd"] --> B["acdb has identical letter counts"]
+ B --> C["Required words: ab and cd"]
+ C --> D["Tokens ac and db are both unknown"]
+ D --> E["Letter match does not imply token match"]
+ E --> F["Count whole word IDs at each offset"]

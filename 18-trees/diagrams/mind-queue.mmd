@@ -1,0 +1,5 @@
+flowchart TD
+  A[Put the root in a queue] --> B[Read one level]
+  B --> C[Stop at the first node with no children]
+  C --> D[Its level is the minimum depth]
+  D --> E[No deeper level needs reading]

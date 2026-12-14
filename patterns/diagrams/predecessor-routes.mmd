@@ -1,0 +1,6 @@
+flowchart TD
+  A[The previous value of the order] --> B[Descent: keep the last right turn]
+  B --> C[Walk: stop at the first value below]
+  C --> D[They agree on a value in the tree]
+  D --> E[They differ for an absent value]
+  E --> F[A chain of them gives the kth from the top]

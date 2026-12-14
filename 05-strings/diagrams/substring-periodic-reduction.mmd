@@ -1,0 +1,6 @@
+flowchart TD
+ A[Repeat abcd as a virtual stream] --> B[Look for cdabcdab starting in first four offsets]
+ B --> C[Match begins at offset two]
+ C --> D[Eight units finish at offset nine]
+ D --> E[Ten consumed units need three copies]
+ E --> F[No repeated text allocation is required]

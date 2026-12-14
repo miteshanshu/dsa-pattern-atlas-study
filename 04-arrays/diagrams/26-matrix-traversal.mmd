@@ -1,0 +1,8 @@
+flowchart TD
+  A["Grid rows: 1 2 3 / 4 5 6"] --> B["Row order: 1 2 3 4 5 6"]
+  B --> C["Column order: 1 4 2 5 3 6"]
+  C --> D["Boundary starts: top 0, bottom 1, left 0, right 2"]
+  D --> E["Top emits 1 2 3; top becomes 1"]
+  E --> F["Right emits 6; right becomes 1"]
+  F --> G["Bottom emits 5 4; bottom becomes 0"]
+  G --> H["No rows remain; boundary order is 1 2 3 6 5 4"]

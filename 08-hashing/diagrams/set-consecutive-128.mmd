@@ -1,0 +1,5 @@
+flowchart TD
+ A["Distinct values: 1, 2, 3, 4, 100, 200"] --> B["1 has no predecessor<br/>Expand through 2, 3, 4"]
+ B --> C["2, 3, 4 have predecessors<br/>Do not start again"]
+ C --> D["100 and 200 each start<br/>Each run has length 1"]
+ D --> E["Best run length is 4<br/>Distinct starts prevent repeats"]

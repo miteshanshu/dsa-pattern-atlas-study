@@ -1,0 +1,5 @@
+flowchart TD
+ A["Put Aa to 7, BB to 3<br/>Both hash to bucket zero"] --> B["Chain BB:3 then Aa:7<br/>Unequal keys stay separate"]
+ B --> C["Put Aa to null<br/>Skip BB, replace Aa only"]
+ C --> D["Get Aa: present with null<br/>Size remains two"]
+ D --> E["Remove BB at chain head<br/>Aa stays reachable"]

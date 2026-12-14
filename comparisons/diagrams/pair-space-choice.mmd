@@ -1,0 +1,7 @@
+flowchart TD
+ A["Need one exact-sum pair"] --> B["Already sorted: two pointers, constant extra space"]
+ B --> C["Unsorted original indices: earlier-value map, expected linear time"]
+ C --> D["Choose sorting? Decorate original positions; n log n time, linear space"]
+ D --> E["Small input or oracle: enumerate each unordered pair"]
+ E --> F["Choose by the actual contract; these are alternatives"]
+ F --> G["Two positions are not a contiguous range; no prefix-sum equation here"]

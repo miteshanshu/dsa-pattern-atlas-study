@@ -1,0 +1,6 @@
+flowchart TD
+ A["Seed residue 0 at position -1"] --> B
+ B["Fold prefix mod k"] --> C
+ C["Residue seen 2+ places back?"] --> D
+ D["Yes: a good run exists"] --> E
+ E["No: keep earliest position"]

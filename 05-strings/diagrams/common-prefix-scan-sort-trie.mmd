@@ -1,0 +1,7 @@
+flowchart TD
+ A["One common-prefix query"] --> B["Start with a direct scan"]
+ B --> C["Need sorted words anyway?"]
+ C --> D["Then sorted extremes may fit"]
+ D --> E["Already maintain a trie?"]
+ E --> F["Then walk its shared chain"]
+ F --> G["Otherwise keep the scan"]

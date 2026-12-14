@@ -1,0 +1,5 @@
+flowchart TD
+  A[The min heap asks for a parent larger than its child] --> B[The max heap asks for a parent smaller than its child]
+  B --> C[The same array can break one rule and hold the other]
+  C --> D[The lesson array breaks at index one as a min heap]
+  D --> E[And at index two as a max heap]

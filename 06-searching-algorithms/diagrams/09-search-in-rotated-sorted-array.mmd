@@ -1,0 +1,8 @@
+flowchart TD
+ N0["Candidate indices 0 to 6"] --> N1
+ N1["Mid 3 has value 7; target is 0"] --> N2
+ N2["Left values 4 through 7 are sorted"] --> N3
+ N3["Target is outside that left range"] --> N4
+ N4["Keep indices 4 to 6"] --> N5
+ N5["Mid 5 value 1: keep left index 4"] --> N6
+ N6["Mid 4 matches: physical answer 4"]

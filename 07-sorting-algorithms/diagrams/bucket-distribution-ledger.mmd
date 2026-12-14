@@ -1,0 +1,5 @@
+flowchart TD
+ A["Output slices<br/>[0,3) [3,6) [6,6) [6,7)"] --> B["Original positions after scatter<br/>[1,3,5] [0,2,6] [] [4]"]
+ B --> C["Bucket 1 inserts key 38<br/>Positions: 2, 0, 6"]
+ C --> D["Bucket 1 inserts key 30<br/>Positions: 6, 2, 0"]
+ D --> E["Final positions<br/>1, 3, 5, 6, 2, 0, 4"]

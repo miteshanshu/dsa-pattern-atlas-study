@@ -1,0 +1,6 @@
+flowchart TD
+ A["P[0][*] = 0 and P[*][0] = 0"] --> B
+ B["Cell + strip above + strip left - corner"] --> C
+ C["P[r][c] = sum of rows before r, cols before c"] --> D
+ D["Query: P[r2][c2] - P[r1][c2] - P[r2][c1] + P[r1][c1]"] --> E
+ E["Each rectangle answered from four corners"]

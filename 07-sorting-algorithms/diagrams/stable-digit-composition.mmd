@@ -1,0 +1,6 @@
+flowchart TD
+ A["Current order: lowest k digits sorted"] --> B["Count digit k and reserve intervals"]
+ B --> C["Scatter current occurrences forward"]
+ C --> D["Different digit k groups now ordered"]
+ D --> E["Inside equal digit k: old low-digit order survives"]
+ E --> F["Lowest k plus 1 digits now sorted"]

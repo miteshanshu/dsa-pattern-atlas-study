@@ -1,0 +1,5 @@
+flowchart TD
+ A["Generalized input:<br/>-5, -7<br/>Outside official positive domain"] --> B["Index 0 needs original suffix -7<br/>Correct output: -7, -1"]
+ B -->|"Wrong-seed counterexample"| C["Treat seed -1 as a real suffix value<br/>max of -1 and -7 is -1"]
+ C --> D["This gives wrong output -1, -1"]
+ D --> E["Fix: seed from an actual original suffix value<br/>Keep the final-output sentinel separate"]

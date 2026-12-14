@@ -1,0 +1,6 @@
+graph TD
+    A[The table] --> B[Guess a value]
+    B --> C[Count cells at or below]
+    C --> D{Enough cells?}
+    D -->|yes| E[Search lower]
+    D -->|no| F[Search higher]

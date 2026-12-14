@@ -1,0 +1,6 @@
+flowchart TD
+ A["One vertex per call"] --> B["Try the colours in order"]
+ B --> C["A neighbour wears it: refuse"]
+ C --> D["Otherwise place and recurse"]
+ D --> E["Every vertex coloured: record"]
+ E --> F["Undo the colour on the way out"]

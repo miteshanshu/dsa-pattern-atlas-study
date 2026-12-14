@@ -1,0 +1,6 @@
+flowchart TD
+ A["abb: count a=1, b=2"] --> B["Create private 26-count vector"]
+ B --> C["Cache hash; never mutate the vector"]
+ C --> D["Hash selects candidates, equals compares all counts"]
+ D --> E["Same counts join the same bucket"]
+ D --> F["Different counts remain separate even on hash collision"]

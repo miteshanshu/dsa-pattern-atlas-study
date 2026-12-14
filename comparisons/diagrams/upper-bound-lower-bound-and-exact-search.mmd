@@ -1,0 +1,7 @@
+flowchart TD
+ A["Choose required output before search"] --> B["Any equal index: exact search"]
+ B --> C["First at least target: lower bound"]
+ C --> D["First greater than target: upper bound"]
+ D --> E["Upper rejects equality instead of retaining it"]
+ E --> F["No qualifying element returns end"]
+ F --> G["Check result before reading an element"]

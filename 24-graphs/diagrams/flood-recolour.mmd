@@ -1,0 +1,7 @@
+flowchart TD
+    A["Start cell of colour old"] --> B["Take it and write new"]
+    B --> C["Four sides of colour old"]
+    C --> D["Take each and write new"]
+    D --> C
+    C --> E["Frontier empty"]
+    E --> F["The region is recoloured"]

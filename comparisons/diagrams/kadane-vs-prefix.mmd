@@ -1,0 +1,7 @@
+flowchart TD
+ A["At exclusive end b, eligible starts a are earlier than b"] --> B["Prefix view: least P[a] gives largest P[b] minus P[a]"]
+ B --> C["Check candidate BEFORE inserting current prefix as a future start"]
+ C --> D["Ending view: singleton now versus previous best ending plus value"]
+ D --> E["Restart only when previous ending sum is negative; zero keeps earlier start"]
+ E --> F["Both views return the same sum and tie-selected range"]
+ F --> G["Neither sorts values or assumes a monotone window"]

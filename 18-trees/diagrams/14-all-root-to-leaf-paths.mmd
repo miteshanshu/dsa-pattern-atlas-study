@@ -1,0 +1,5 @@
+flowchart TD
+  A[Keep one buffer for the path] --> B[Push a node on the way down]
+  B --> C[At a leaf record a copy]
+  C --> D[Pop the node on the way back]
+  D --> E[So one buffer serves every path]

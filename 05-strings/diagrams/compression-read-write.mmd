@@ -1,0 +1,7 @@
+flowchart TD
+ A[Invariant: encoded prefix ends at write] --> B[Unread suffix begins at read]
+ B --> C[Discover one full run through end]
+ C --> D[Set read to end]
+ D --> E[Emit at most the consumed run length]
+ E --> F[New write is at or before read]
+ F --> G[Unread suffix stays untouched]

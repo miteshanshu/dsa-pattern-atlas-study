@@ -1,0 +1,6 @@
+flowchart TD
+  A["Need fixed row or column order? Use a nested scan."] --> B["Use actual row lengths, or validate a rectangle for column order."]
+  B --> C["Need outside-in edges? Prove the remaining cells form a rectangle."]
+  C --> D["If true: four bounds and collapsed-edge guards."]
+  D --> E["If false: retain explicit state and prove the actual walk."]
+  E --> F["Boundary: O(1) auxiliary. Visited: O(R+N) extra. Both return O(N) values."]

@@ -1,0 +1,10 @@
+flowchart TB
+ A["Read the order promise first"]
+ B["Whole row-major sequence sorted\nFlattened binary search\nHalve virtual offsets"]
+ C["Only rows and columns sorted\nStaircase search\nRemove one active side"]
+ D["Only one axis sorted\nBinary search each row or column"]
+ E["No order promise\nFull scan baseline"]
+ A ~~~ B
+ B ~~~ C
+ C ~~~ D
+ D ~~~ E

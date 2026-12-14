@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input 1,2,0<br/>low=0 scan=0 high=2"] --> B["Accept 1<br/>scan becomes 1"]
+ B --> C["Move 2 to high<br/>1,0,2; high becomes 1"]
+ C --> D["Advancing scan now is wrong<br/>it would skip imported 0"]
+ D --> E["Keep scan at 1<br/>classify imported 0"]
+ E --> F["Swap with low<br/>0,1,2; unknown empty"]

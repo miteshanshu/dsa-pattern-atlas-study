@@ -1,0 +1,7 @@
+flowchart TD
+ A["Original positions: 3, 1, 2, 1"] --> B["Strict inversions from 3: three<br/>From 2: one; equal ones: zero"]
+ B --> C["Total four pairs<br/>Do not count values without positions"]
+ C --> D["Merge method groups remaining left values<br/>when a smaller right value is selected"]
+ C --> E["Fenwick method scans from the end<br/>Query ranks strictly below current rank"]
+ D --> F["Same answer: 4<br/>Input stays unchanged"]
+ E --> F

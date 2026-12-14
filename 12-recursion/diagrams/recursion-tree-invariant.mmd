@@ -1,0 +1,6 @@
+flowchart TD
+ A["Claim: total work equals sum over levels"] --> B
+ B["Each call sits on exactly one level"] --> C
+ C["Level work is the sum of its calls"] --> D
+ D["Add the levels from the root down"] --> E
+ E["Closed forms follow from the levels"]

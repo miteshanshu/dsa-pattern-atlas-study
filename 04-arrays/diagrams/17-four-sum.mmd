@@ -1,0 +1,6 @@
+flowchart TD
+ A["Sorted copy: -2,-1,0,0,1,2"] --> B["Anchors -2,-1; endpoints 0,2; total-1"]
+ B --> C["Move left over both zeros"]
+ C --> D["Endpoints 1,2 give 0: emit -2,-1,1,2"]
+ D --> E["Next anchors -2,0; endpoints 0,2 give 0"]
+ E --> F["Emit -2,0,0,2; skip repeated second anchor"]

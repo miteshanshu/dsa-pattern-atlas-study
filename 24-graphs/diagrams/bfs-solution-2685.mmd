@@ -1,0 +1,8 @@
+flowchart TD
+    A[Unvisited vertex] --> B[Walk its component]
+    B --> C[Collect members]
+    C --> D[Sum the degrees]
+    D --> E[Halve for edges]
+    E --> F{Equals the pairs?}
+    F -->|yes| G[Complete]
+    F -->|no| H[Not complete]

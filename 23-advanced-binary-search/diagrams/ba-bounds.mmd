@@ -1,0 +1,8 @@
+graph TD
+    A[Where the range starts] --> B[Floor: the heaviest book]
+    A --> C[Ceiling: the total]
+    B --> D[Below the floor nothing fits]
+    C --> E[One reader takes everything]
+    D --> F[Search the space between]
+    E --> F
+    F --> G[Smallest feasible limit]

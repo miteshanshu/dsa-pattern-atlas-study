@@ -1,0 +1,8 @@
+flowchart TD
+    A["Negative accumulator result and next digit d"] --> B{"result less than limit divided by 10?"}
+    B -->|Yes| X["Return sign-specific clamp"]
+    B -->|No| C["Multiply result by 10"]
+    C --> D{"result less than limit plus d?"}
+    D -->|Yes| X
+    D -->|No| E["Subtract d safely"]
+    E --> F["Continue digit prefix"]

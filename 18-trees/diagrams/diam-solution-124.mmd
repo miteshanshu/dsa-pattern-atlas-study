@@ -1,0 +1,4 @@
+flowchart TD
+  A[Ask each subtree for its gain] --> B[Clamp a negative gain to zero]
+  B --> C[Update the best with value plus both gains]
+  C --> D[Return value plus the larger gain]

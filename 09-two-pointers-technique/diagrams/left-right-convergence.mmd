@@ -1,0 +1,10 @@
+flowchart TD
+ A[Validate sorted input] --> B[Start at opposite ends]
+ B --> C{Two indices remain?}
+ C -->|No| D[No witness]
+ C -->|Yes| E{Compare long sum}
+ E -->|Equal| F[Return indices]
+ E -->|Below| G[Retire left row]
+ E -->|Above| H[Retire right column]
+ G --> C
+ H --> C

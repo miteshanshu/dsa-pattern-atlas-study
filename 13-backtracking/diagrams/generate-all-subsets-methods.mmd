@@ -1,0 +1,8 @@
+flowchart TD
+ A["Pick or not pick"] --> B
+ B["Answer at each leaf"] --> C
+ C["Two to the n plus 1 minus 1 calls"] --> D
+ D["Include or exclude"] --> E
+ E["Answer at each call"] --> F
+ F["Two to the n calls"] --> G
+ G["Count by mask needs no recursion"]

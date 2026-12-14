@@ -1,0 +1,8 @@
+flowchart TD
+ A["3 2 3 1 2 4 5 5 6
+k = 4"] --> B["Count each key
+Offset signed values by 10000"]
+ B --> C["6 occurs once: rank left 3
+5 occurs twice: rank left 1"]
+ C --> D["4 occurs once: rank covered
+Return 4"]

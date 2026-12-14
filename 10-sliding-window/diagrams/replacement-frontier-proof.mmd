@@ -1,0 +1,7 @@
+flowchart TD
+ A[Exact cost d equals width minus mode] --> B[Extension changes d by zero or one]
+ B --> C[An invalid start stays invalid]
+ C --> D[Left may retire that start forever]
+ D --> E[Removal changes d by zero or minus one]
+ E --> F[Repair reaches earliest feasible start]
+ F --> G[Best over all ends is globally optimal]

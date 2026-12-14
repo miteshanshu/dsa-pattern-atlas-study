@@ -1,0 +1,6 @@
+flowchart TD
+ A["Target 3<br/>Candidates 0..6; middle 3 has 4"] --> B["Discard 3..6 as too large<br/>Keep 0..2"]
+ B --> C["Middle 1 has -2<br/>Discard 0..1 as too small"]
+ C --> D["Keep 2..2; middle 2 has 0"]
+ D --> E["Discard index 2 as too small"]
+ E --> F["low 3 exceeds high 2<br/>No candidates; return -1"]

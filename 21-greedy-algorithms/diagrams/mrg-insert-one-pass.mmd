@@ -1,0 +1,5 @@
+flowchart TD
+    A[Copy intervals that end before it starts] --> B[Absorb those that start before the end]
+    B --> C[Left end takes the minimum]
+    C --> D[Right end takes the maximum]
+    D --> E[Copy the rest]

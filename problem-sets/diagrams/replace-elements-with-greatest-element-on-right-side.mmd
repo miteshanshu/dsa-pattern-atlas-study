@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original: 17, 18, 5, 4, 6, 1<br/>Output final -1; retain original 1"] --> B["i = 4, original 6<br/>Write 1, then maximum becomes 6"]
+ B --> C["i = 3, original 4<br/>Write 6; maximum stays 6"]
+ C --> D["i = 2, original 5<br/>Write 6; maximum stays 6"]
+ D --> E["i = 1, original 18<br/>Write 6, then maximum becomes 18"]
+ E --> F["i = 0, original 17<br/>Write 18<br/>Return 18, 6, 6, 6, 1, -1"]

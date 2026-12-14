@@ -1,0 +1,8 @@
+flowchart TD
+ N0["Every possible match is in low to high"] --> N1
+ N1["Check midpoint equality first"] --> N2
+ N2["Identify a sorted half"] --> N3
+ N3["Test target against ordered endpoints"] --> N4
+ N4["Discard only impossible candidates"] --> N5
+ N5["Move beyond the tested midpoint"] --> N6
+ N6["Empty interval proves absence"]

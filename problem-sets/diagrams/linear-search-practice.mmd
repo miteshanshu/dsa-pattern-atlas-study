@@ -1,0 +1,7 @@
+flowchart TD
+ A["Read the requested coordinate system"] --> B["2089: positions after sorting"]
+ B --> C["Count less and equal; emit sorted interval"]
+ A --> D["2942: positions of matching words"]
+ D --> E["Scan each word; stop its first match"]
+ C --> F["Verify increasing answer and unchanged input"]
+ E --> G["Verify one answer per matching word"]

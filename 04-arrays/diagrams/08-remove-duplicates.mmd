@@ -1,0 +1,7 @@
+flowchart TD
+ A["Selected sorted range -2 -2 0 0 5; from 1"] --> B["Keep first -2; write becomes 2"]
+ B --> C["Skip repeated -2; write stays 2"]
+ C --> D["Read original 0; put it at slot 2; write 3"]
+ D --> E["Skip repeated 0; then append 5 at slot 3"]
+ E --> F["Return absolute end 4; count is 4 minus 1"]
+ F --> G["Only slots 1 2 3 are result; outside range unchanged"]

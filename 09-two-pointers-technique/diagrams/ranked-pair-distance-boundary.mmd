@@ -1,0 +1,6 @@
+flowchart TD
+ A["Sorted 1,1,3; index distances 0,2,2"] --> B["Find rank 2; range 0..2"]
+ B --> C["middle 1: cumulative count 1"]
+ C --> D["Too few; low 2"]
+ D --> E["low equals high 2; rank distance 2"]
+ E --> F["Rank 3 also 2; keep multiplicity"]

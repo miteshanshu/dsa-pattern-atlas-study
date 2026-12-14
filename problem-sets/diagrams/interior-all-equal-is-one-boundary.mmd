@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input: 7, 7, 7<br/>Final min and max are both 7<br/>Each extreme counter is 3"] --> B["Wrong: subtract both counts<br/>3 - 3 - 3 = -3<br/>The same positions were excluded twice"]
+ B -. "Use this finalization instead" .-> C["Correct: first check min equals max<br/>No strict smaller or greater witness exists<br/>Return 0"]
+ style B fill:#fce9e7,stroke:#ca382f
+ style C fill:#e5f2ed,stroke:#347568

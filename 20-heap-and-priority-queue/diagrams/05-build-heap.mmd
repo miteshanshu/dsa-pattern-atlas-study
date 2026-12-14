@@ -1,0 +1,5 @@
+flowchart TD
+  A[The second half of the array holds only leaves] --> B[So each of those nodes is already a heap]
+  B --> C[Repair the nodes before them, last first]
+  C --> D[Every repair meets subtrees that are heaps]
+  D --> E[One pass builds the whole array]

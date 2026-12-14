@@ -1,0 +1,6 @@
+flowchart TD
+ A["Active indices remain in original order"] --> B["Pick a pivot from their values"]
+ B --> C["Scan right to left; count less and equal keys seen"]
+ C --> D["Equal gets less count; greater gets less plus equal"]
+ D --> E["Stable scatter into less, equal, greater index groups"]
+ E --> F["Recur on less and greater; equal group finished"]

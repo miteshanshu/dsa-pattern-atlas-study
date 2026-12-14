@@ -1,0 +1,4 @@
+flowchart TD
+ A["Current value at later index j<br/>Need target minus value"] --> B["Read earlier complement frequency<br/>Each occurrence is a left-index choice"]
+ B --> C["Add that full frequency<br/>No self-pair and no reverse copy"]
+ C --> D["Record current value once<br/>Map now represents next prefix"]

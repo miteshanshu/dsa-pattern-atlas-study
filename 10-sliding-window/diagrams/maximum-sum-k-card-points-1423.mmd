@@ -1,0 +1,6 @@
+flowchart TD
+ A[Take exactly k end cards] --> B[Untouched interval has width n minus k]
+ B --> C{Width zero?}
+ C -- Yes --> D[All cards chosen: total]
+ C -- No --> E[Roll minimum leftover sum]
+ E --> F[Score equals total minus minimum]

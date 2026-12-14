@@ -1,0 +1,7 @@
+flowchart TD
+ A["Keys: 2, -1, 2, 0, -1"] --> B["Offset by -1: buckets 0 through 3"]
+ B --> C["Frequencies: 2, 1, 0, 2"]
+ C --> D["Exclusive starts: 0, 2, 3, 3"]
+ D --> E["Forward input scan takes next slot of its key"]
+ E --> F["Original indices: 1, 4, 3, 0, 2"]
+ F --> G["Sorted: -1, -1, 0, 2, 2; equal labels stay ordered"]

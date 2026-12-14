@@ -1,0 +1,5 @@
+flowchart TD
+ A["Values 3, 2, 4; target 6"] --> B["Index 0: need 3<br/>Empty map, then store 3 at 0"]
+ B --> C["Index 1: need 4<br/>Absent, then store 2 at 1"]
+ C --> D["Index 2: need 2<br/>Found earlier index 1"]
+ D --> E["Return 1 and 2<br/>Do not return the values"]

@@ -1,0 +1,8 @@
+flowchart TD
+ A["Count available magazine letters"] --> B["Read next demanded letter"]
+ B --> C{"Available count zero?"}
+ C -->|yes| D["Cannot construct"]
+ C -->|no| E["Consume one available occurrence"]
+ E --> F{"Demand remains?"}
+ F -->|yes| B
+ F -->|no| G["Can construct; extra supply allowed"]

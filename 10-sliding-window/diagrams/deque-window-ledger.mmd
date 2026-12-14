@@ -1,0 +1,6 @@
+flowchart TD
+ A["i 0..3: build 1, 2, 3 deque"] --> B
+ B["i 4: expire 1, pop 3 and 2"] --> C
+ C["i 5: append 5 behind 4"] --> D
+ D["i 6: pop 5 and 4"] --> E
+ E["i 7: pop 6, answer 7"]

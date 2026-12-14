@@ -1,0 +1,7 @@
+flowchart TD
+    A[Edges] --> B[Add one to each end]
+    B --> C[Count per vertex]
+    C --> D[Largest count]
+    D --> E{Equals vertices minus one?}
+    E -->|yes| F[That vertex is the centre]
+    E -->|no| G[Refuse, not a star]

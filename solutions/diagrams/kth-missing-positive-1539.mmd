@@ -1,0 +1,10 @@
+flowchart TB
+ A["low 0 high length"] --> B["low less than high?"]
+ B -->|yes| C["Read real middle
+missing is arr middle minus middle minus 1"]
+ C --> D["missing at least k?"]
+ D -->|yes| E["high becomes middle"]
+ D -->|no| F["low becomes middle plus 1"]
+ E --> B
+ F --> B
+ B -->|no| G["return k plus low"]

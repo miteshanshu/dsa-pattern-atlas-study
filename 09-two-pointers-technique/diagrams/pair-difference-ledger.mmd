@@ -1,0 +1,6 @@
+flowchart TD
+ A["Probe 0,1: gap 0; count 0"] --> B["Probe 0,2: gap 1; count 1"]
+ B --> C["Skip lower 1 s; next probe 2,3"]
+ C --> D["Probe 2,4: gap 1; count 2"]
+ D --> E["Skip lower 2 s; probe 4,5 gap 0"]
+ E --> F["right 6 ends; no trailing row"]

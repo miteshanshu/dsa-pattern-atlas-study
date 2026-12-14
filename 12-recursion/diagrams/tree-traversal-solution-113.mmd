@@ -1,0 +1,6 @@
+flowchart TD
+ A["Start with an empty path"] --> B
+ B["Add the value, lower the sum"] --> C
+ C["At a leaf: sum 0, copy the path"] --> D
+ D["Else call for each child"] --> E
+ E["Remove the value, return"]

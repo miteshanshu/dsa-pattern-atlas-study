@@ -1,0 +1,6 @@
+flowchart TD
+  A[Three bits] --> B[Eight codes]
+  B --> C[Each step flips one bit]
+  C --> D[Encode: a position xor its half]
+  D --> E[Decode: fold the code down]
+  E --> F[The round trip returns the position]

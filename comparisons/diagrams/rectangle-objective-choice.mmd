@@ -1,0 +1,10 @@
+flowchart TD
+  A["A few specified regions: direct scan"]
+  B["Many static sum queries: 2D prefix"]
+  C["All target rectangles: compressed bands and frequencies"]
+  D["Maximum rectangle: compressed bands and nonempty max solver"]
+  E["Updates between queries: reassess the static design"]
+  A ~~~ B
+  B ~~~ C
+  C ~~~ D
+  D ~~~ E

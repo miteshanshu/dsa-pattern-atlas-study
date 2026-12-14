@@ -1,0 +1,14 @@
+flowchart TD
+ A["Deficit = need minus have
+Only target keys stored"] --> B["Positive: copies missing
+Zero: exact supply
+Negative: surplus"]
+ B --> C["Incoming required unit
+Decrement its deficit"]
+ C --> D["Old value positive?
+Then missing decreases"]
+ D --> E["Outgoing required unit
+Inside valid shrink loop
+Increment its deficit"]
+ E --> F["Old value zero?
+Then missing increases"]

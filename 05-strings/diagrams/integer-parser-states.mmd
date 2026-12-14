@@ -1,0 +1,9 @@
+flowchart TD
+    A["LEADING"] -->|ASCII space| A
+    A -->|One sign| B["NUMBER"]
+    A -->|Digit| C["Check and process same digit"]
+    C --> B
+    A -->|Other| D["Return zero"]
+    B -->|Digit| E["Check and accumulate"]
+    E --> B
+    B -->|Other or end| F["Return current signed value"]

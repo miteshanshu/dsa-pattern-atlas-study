@@ -1,0 +1,6 @@
+flowchart TD
+    A[Balloons sharing no point need one arrow each] --> B[The largest such set is a lower bound]
+    B --> C[Sort by end and keep a table]
+    C --> D[Add one to the best chain that finishes first]
+    D --> E[The scan reaches the same number]
+    E --> F[So the bound is the answer]

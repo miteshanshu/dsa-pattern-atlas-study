@@ -1,0 +1,6 @@
+flowchart TD
+ A["Call one, no pieces"] --> B["Take 1, then 1, then 1, then 1"]
+ B --> C["Four pieces, no digits left: record"]
+ C --> D["Back up and try 11 and 111"]
+ D --> E["The digit count prunes them"]
+ E --> F["Five branches pruned in all"]

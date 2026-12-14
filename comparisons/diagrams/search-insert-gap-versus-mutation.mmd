@@ -1,0 +1,7 @@
+flowchart TD
+ A["What does the caller need?"] --> B["Exact match: index or missing encoding"]
+ B --> C["Before equals: first not-smaller gap"]
+ C --> D["After equals: first greater gap"]
+ D --> E["Checked ordering adds a linear scan"]
+ E --> F["New inserted array adds linear copying"]
+ F --> G["Do not hide coordinate or mutation changes"]

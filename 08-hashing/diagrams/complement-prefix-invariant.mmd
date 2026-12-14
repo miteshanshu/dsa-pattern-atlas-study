@@ -1,0 +1,4 @@
+flowchart TD
+ A["Map contains only earlier indices"] --> B["Compute long complement"]
+ B --> C["If complement fits int<br/>look for its first earlier index"]
+ C --> D["Match: return distinct indices<br/>No match: keep current first index<br/>then advance right"]

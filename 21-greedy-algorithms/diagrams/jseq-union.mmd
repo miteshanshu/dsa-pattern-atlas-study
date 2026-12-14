@@ -1,0 +1,4 @@
+flowchart TD
+  A[A slot that is taken points at the slot before it] --> B[A lookup follows the pointers]
+  B[A lookup follows the pointers] --> C[It lands on the largest free slot]
+  C[It lands on the largest free slot] --> D[Path halving shortens the next lookup]

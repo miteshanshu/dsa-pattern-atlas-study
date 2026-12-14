@@ -1,0 +1,5 @@
+flowchart TD
+    A[Record last occurrences] --> B[Keep a stack and a used table]
+    B --> C[Pop while larger and coming again]
+    C --> D[Push the character]
+    D --> E[The stack is the answer]

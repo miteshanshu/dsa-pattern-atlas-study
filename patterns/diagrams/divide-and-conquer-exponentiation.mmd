@@ -1,0 +1,5 @@
+flowchart TD
+ A["power 3^13 mod 17<br/>one call at e=6"] --> B["e=6<br/>one call at e=3"]
+ B --> C["e=3<br/>one call at e=1"]
+ C --> D["e=1<br/>base call e=0"]
+ D --> E["return residues<br/>1, 3, 10, 15, 12"]

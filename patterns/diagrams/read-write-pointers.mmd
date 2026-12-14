@@ -1,0 +1,6 @@
+flowchart TD
+ A["Read 0,4,0,2,7,0<br/>Keep original nonzero order"] --> B["Append 4, then 2, then 7<br/>write never exceeds read"]
+ B --> C["Temporary array 4,2,7,2,7,0<br/>First 3 slots are established"]
+ C --> D["Prefix-only filter<br/>Return boundary 3<br/>Remaining values unspecified"]
+ D -. "A stronger output contract" .-> E["Full Move Zeroes<br/>Clear remaining slots 3,4,5<br/>Result 4,2,7,0,0,0"]
+ E --> F["The keep rule gives a prefix<br/>The required output decides the tail"]

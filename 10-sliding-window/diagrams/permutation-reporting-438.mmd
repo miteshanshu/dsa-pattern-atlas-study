@@ -1,0 +1,8 @@
+flowchart TD
+ A["Missing starts at pattern length"] --> B["Insert: fill a missing copy if possible"]
+ B --> C["Expire: restore missing if a quota is lost"]
+ C --> D{"Full width and missing zero?"}
+ D -->|Yes| E["Append current start"]
+ D -->|No| F["Continue"]
+ E --> F
+ F --> G["Move one position, preserve overlap"]

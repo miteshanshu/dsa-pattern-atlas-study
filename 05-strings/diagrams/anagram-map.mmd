@@ -1,0 +1,5 @@
+flowchart TD
+ A["aab builds a:2 and b:1"] --> B["Read aba: a becomes 1"]
+ B --> C["b reaches zero: remove b"]
+ C --> D["a reaches zero: remove a"]
+ D --> E["Empty map proves no unmatched multiplicity"]

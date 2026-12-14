@@ -1,0 +1,7 @@
+flowchart TD
+ A["Need a total occurrence count"] --> B{"Can afford quadratic map entries?"}
+ B -->|no| C["Sorted copy; two anchors; pair frontier"]
+ B -->|yes| D["Original order; temporal pair-frequency map"]
+ C --> E["General cubic scan; no pair storage"]
+ D --> F["Expected quadratic hash work"]
+ G["Need all unique value answers"] --> H["Use unique-output guide; do not substitute count"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["34: first search saves equal fallback"] --> B["Absent returns minus 1,minus 1"]
+ B --> C["Present runs last search in other direction"]
+ C --> D["2089: sort private clone"]
+ D --> E["Lower and upper enclose equal positions"]
+ E --> F["Emit half-open interval as increasing indices"]
+ F --> G["Compare with independent scan and count"]

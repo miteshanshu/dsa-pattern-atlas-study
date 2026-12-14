@@ -1,0 +1,6 @@
+flowchart TD
+ A["pmax[i] = max(pmax[i-1], a[i])"] --> B
+ B["Maximum has no inverse"] --> C
+ C["Split is valid when max(left) <= min(right)"] --> D
+ D["Peak uses the smallest on each side"] --> E
+ E["Best pair uses the running maximum"]

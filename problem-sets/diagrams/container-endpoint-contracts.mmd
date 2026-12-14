@@ -1,0 +1,6 @@
+flowchart TD
+ A["Two endpoint scans need different proofs"] --> B["Container: nonnegative cap and shrinking width"]
+ B --> C["Measure, then remove shorter wall; return area"]
+ C --> D["Sorted pair sum: ordered values bound every partner"]
+ D --> E["Sum too small: left moves; too large: right moves"]
+ E --> F["Return distinct one-based positions"]

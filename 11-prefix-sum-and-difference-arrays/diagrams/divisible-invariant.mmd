@@ -1,0 +1,6 @@
+flowchart TD
+ A["Boundaries 0..j mapped by remainder"] --> B
+ B["New value folds prefix mod k"] --> C
+ C["Stored count = earlier equal boundaries"] --> D
+ D["Count first, then record"] --> E
+ E["Each counted pair is one divisible run"]

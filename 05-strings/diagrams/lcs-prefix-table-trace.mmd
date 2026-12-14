@@ -1,0 +1,8 @@
+flowchart TD
+ A["abc against ac; start at cell 3,2 = 2"] --> B["c equals c; write c at result index 1"]
+ B --> C["Move to cell 2,1 = 1"]
+ C --> D["b differs from a"]
+ D --> E["Above 1 beats left 0; drop b"]
+ E --> F["Cell 1,1; a equals a"]
+ F --> G["Write a at result index 0"]
+ G --> H["Empty prefix reached; result ac"]

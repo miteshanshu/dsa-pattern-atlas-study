@@ -1,0 +1,8 @@
+flowchart TD
+ A[Live range a b c] --> B[Incoming b]
+ B --> C[Remove a from front]
+ C --> D[Still contains b]
+ D --> E[Remove old b from front]
+ E --> F[Live range c]
+ F --> G[Add new b]
+ G --> H[Live range c b]

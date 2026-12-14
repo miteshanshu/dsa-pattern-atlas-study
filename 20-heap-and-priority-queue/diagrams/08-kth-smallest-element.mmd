@@ -1,0 +1,6 @@
+flowchart TD
+  A[The kth smallest is the largest of the k smallest] --> B[Keep a max heap of exactly k values]
+  B --> C[Its root is the answer when the array ends]
+  C --> D[Or partition around a pivot]
+  D --> E[Keep only the side that holds the place]
+  E --> F[Stop when the place is the pivot]

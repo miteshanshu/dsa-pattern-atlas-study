@@ -1,0 +1,5 @@
+flowchart TD
+ A["Sorted [1, 2, 4, 6], target 8"] --> B["left 0, right 3: 1 + 6 = 7"]
+ B --> C["Too small: eliminate left value 1"]
+ C --> D["left 1, right 3: 2 + 6 = 8"]
+ D --> E["Return true using distinct indices"]

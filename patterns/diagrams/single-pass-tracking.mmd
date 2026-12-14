@@ -1,0 +1,8 @@
+flowchart TD
+ A["Name the exact answer<br/>Values only, first indices,<br/>a total or extreme counts?"] --> B["Define the processed-prefix state<br/>Seed it from a valid input<br/>or handle empty input separately"]
+ B --> C["Read one original value<br/>Update every required field<br/>Keep the stated tie policy"]
+ C --> D["Prove the new state summarizes<br/>the whole enlarged prefix"]
+ D --> E{"Unread values remain?"}
+ E -->|yes| C
+ E -->|no| F["Finalize only the requested answer<br/>One pass is useful only when<br/>this state really is sufficient"]
+ style F fill:#e5f2ed,stroke:#347568

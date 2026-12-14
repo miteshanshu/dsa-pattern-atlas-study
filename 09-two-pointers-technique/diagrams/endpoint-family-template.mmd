@@ -1,0 +1,7 @@
+flowchart TD
+ A["Fixed ordered positions and nonnegative heights"] --> B["For each endpoint: can I bound all partners?"]
+ B --> C{"Container cap and shrinking width?"}
+ C -->|Yes| D["Measure candidate, then retire bounded family"]
+ C -->|No| E["Do not force this pointer rule"]
+ D --> F["Best bounds every excluded pair"]
+ F --> G["Empty candidate interval certifies optimum"]

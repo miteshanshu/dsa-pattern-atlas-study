@@ -1,0 +1,12 @@
+flowchart TD
+ A["3 1 2 4 5
+Bound 4"] --> B["Swap 3 with 1
+Swap 3 with 2"]
+ B --> C["Keep 3 then 4
+Keep 4 then 5"]
+ C --> D["1 2 3 4 5
+Last swapped pair starts at 1"]
+ D --> E["Positions 2 through 4 final
+Next bound is 1"]
+ E --> F["Compare only 1 with 2
+No swaps and stop"]

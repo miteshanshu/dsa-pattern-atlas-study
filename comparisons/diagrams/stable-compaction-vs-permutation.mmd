@@ -1,0 +1,6 @@
+flowchart TD
+ A["What does the output require?"] --> B["Stable kept prefix only<br/>Suffix unspecified<br/>Return logical boundary"]
+ B -. "Stronger contract" .-> C["All original array slots matter<br/>Move literal zeros to the end<br/>Keep nonzero relative order"]
+ C --> D["Read/write overwrite then clear<br/>Or zero-gap swap frontier<br/>Both linear, constant workspace"]
+ D -. "Different task" .-> E["Reverse or rotate positions<br/>Every item has a permutation destination<br/>Compaction does not implement it"]
+ E -. "Another difference" .-> F["Arbitrary records in two stable groups<br/>Zero-fill destroys discarded identities<br/>Do not generalize literal-zero code"]

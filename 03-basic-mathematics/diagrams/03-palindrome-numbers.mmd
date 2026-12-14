@@ -1,0 +1,5 @@
+flowchart TD
+ A["even-length example: 1221<br/>prefix 1221; suffix 0"] --> B["move one digit<br/>prefix 122; suffix 1"]
+ B --> C["move another digit<br/>prefix 12; suffix 12"]
+ C --> D["equal halves<br/>return true"]
+ D -. "contrast a boundary" .-> E["input 10 is rejected first<br/>nonzero trailing zero"]

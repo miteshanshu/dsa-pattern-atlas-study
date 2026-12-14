@@ -1,0 +1,15 @@
+%%{init: {"themeVariables":{"fontSize":"24px"},"flowchart":{"padding":24,"wrappingWidth":320}}}%%
+flowchart TD
+ A["Original range indices 1 through 5
+Values -8,-3,0,5,12
+Target 4"] --> B["low 1, high 5
+middle 3 stores 0"]
+ B --> C["0 is too small
+low becomes 4"]
+ C --> D["low 4, high 5
+middle 4 stores 5"]
+ D --> E["5 is too large
+high becomes 3"]
+ E --> F["low 4 exceeds high 3
+No candidates remain
+Return minus one"]

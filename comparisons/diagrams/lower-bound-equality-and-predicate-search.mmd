@@ -1,0 +1,12 @@
+flowchart TD
+ N0["Any equality match may return immediately"]
+ N1["Lower bound keeps equality as true"]
+ N2["Upper bound treats equality as false"]
+ N3["No qualifying element returns to"]
+ N4["Boundary below to? Now equality can be checked"]
+ N5["Choose result contract before endpoint updates"]
+ N0 --> N1
+ N1 --> N2
+ N2 --> N3
+ N3 --> N4
+ N4 --> N5

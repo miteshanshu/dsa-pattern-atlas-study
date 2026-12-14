@@ -1,0 +1,6 @@
+flowchart TD
+ A["A call has its number n"] --> B
+ B["Pre-order: print n, then call on n-1"] --> C
+ C["Post-order: call on n-1, then print n"] --> D
+ D["Pre-order prints n down to 1"] --> E
+ E["Post-order prints 1 up to n"]

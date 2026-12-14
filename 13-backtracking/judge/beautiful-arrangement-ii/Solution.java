@@ -1,0 +1,1 @@
+class Solution { public int[] constructArray(int n, int k) { int[] out = new int[n]; int lo = 1, hi = k + 1; for (int i = 0; i <= k; i++) { out[i] = i % 2 == 0 ? lo++ : hi--; } for (int i = k + 1; i < n; i++) { out[i] = i + 1; } return out; } }

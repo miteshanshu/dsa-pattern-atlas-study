@@ -1,0 +1,6 @@
+flowchart TD
+  A[Compare the node with the target] --> B[Smaller: a floor candidate, go right]
+  B --> C[Larger: a ceiling candidate, go left]
+  C --> D[Equal: both answers at once]
+  D --> E[The last candidate is the answer]
+  E --> F[No candidate means no floor or no ceiling]

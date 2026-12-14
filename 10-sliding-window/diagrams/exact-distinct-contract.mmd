@@ -1,0 +1,8 @@
+flowchart TD
+ A["Public array and target"] --> B["Reject null or negative K"]
+ B --> C["Count methods: read-only scan"]
+ B --> D["Trace: snapshot array"]
+ D --> E["Process all reads"]
+ E --> F["Retain at most cap immutable steps"]
+ C --> G["Return long count"]
+ F --> H["Input copy and output costs explicit"]

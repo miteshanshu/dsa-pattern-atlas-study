@@ -1,0 +1,14 @@
+flowchart TD
+ subgraph A[Phase 1: detect]
+ A1{Two fast steps?} -->|No| A4[No cycle]
+ A1 -->|Yes| A2[Slow 1, fast 2]
+ A2 --> A3{Same ID?}
+ A3 -->|No| A1
+ end
+ subgraph B[Phase 2: entry]
+ B1[Reset slow to head] --> B2{Same ID?}
+ B2 -->|Yes| B4[Return entry]
+ B2 -->|No| B3[Both move 1]
+ B3 --> B2
+ end
+ A3 -->|Yes| B1

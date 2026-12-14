@@ -1,0 +1,7 @@
+flowchart TD
+ A[Contiguous no-repeat objective] --> B[Find earliest valid start]
+ B --> C[Option one: set of live members]
+ C --- D[Expire through old occurrence]
+ D --- E[Alternative: map of latest positions]
+ E --> F[Jump past live conflict without moving backwards]
+ F --> G[Both keep the same earliest valid suffix]

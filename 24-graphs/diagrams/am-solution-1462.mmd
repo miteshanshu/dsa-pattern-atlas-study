@@ -1,0 +1,8 @@
+flowchart TD
+    A[Direct pairs] --> B[For each course as a link]
+    B --> C{Row reaches the link?}
+    C -->|no| B
+    C -->|yes| D[Copy what the link reaches]
+    D --> B
+    B --> E[Table of answers]
+    E --> F[One lookup per query]

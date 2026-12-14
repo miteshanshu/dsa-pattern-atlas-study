@@ -1,0 +1,11 @@
+flowchart TB
+ A["Strictly increasing positive values"] --> B["At index i
+missing is value minus i minus 1"]
+ B --> C["Count below k
+Boundary is after middle"]
+ B --> D["Count at least k
+Boundary is at or before middle"]
+ C --> E["Half-open interval shrinks"]
+ D --> E
+ E --> F["low equals high
+Return k plus low"]

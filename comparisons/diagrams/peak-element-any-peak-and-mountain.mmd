@@ -1,0 +1,8 @@
+flowchart TD
+ N0["Need any strict local peak?"] --> N1
+ N1["Unequal neighbours allow slope search"] --> N2
+ N2["Need the unique mountain apex?"] --> N3
+ N3["Strict rise then fall allows same core"] --> N4
+ N4["Need first peak, every peak or arbitrary maximum?"] --> N5
+ N5["Scan original values and neighbours"] --> N6
+ N6["A local peak can be below a discarded maximum"]

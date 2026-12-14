@@ -1,0 +1,6 @@
+flowchart TB
+ A["Sorted unresolved values<br/>-6 -2 0 3 5"] --> B["Magnitudes at ends<br/>6 versus 5"]
+ B --> C["Choose -6<br/>write 36 in final slot"]
+ C --> D["Unresolved -2 0 3 5<br/>final suffix 36"]
+ D --> E["Choose 5 then 3 then-2 then 0"]
+ E --> F["Sorted output<br/>0 4 9 25 36"]

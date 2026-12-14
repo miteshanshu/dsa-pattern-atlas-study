@@ -1,0 +1,5 @@
+flowchart TD
+  A[A value arrives] --> B[It goes into the max heap of the smaller half]
+  B --> C[If it is larger than the other front it crosses over]
+  C --> D[The counts are balanced to differ by one at most]
+  D --> E[The median is the max heap front, or the mean of both]

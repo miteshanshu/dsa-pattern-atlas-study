@@ -1,0 +1,7 @@
+flowchart TD
+  A[Postorder records a node after its children] --> B[One stack pushes a node twice]
+  B --> C[The second push is marked expanded]
+  C --> D[An expanded node is recorded]
+  D --> E[Two stacks push a node right then left]
+  E --> F[The second stack holds node right left]
+  F --> G[Emptying it gives the reverse]

@@ -1,0 +1,6 @@
+flowchart TB
+ A["Shorter input 9,4,2,4<br/>remaining 9,4,2"] --> B["Scan 9:success<br/>out 9; remaining 4,2"]
+ B --> C["Scan 4:success<br/>out 9,4; remaining 2"]
+ C --> D["Scan 7:absent<br/>unchanged"]
+ D --> E["Scan 9:already consumed<br/>unchanged"]
+ E --> F["Scan 1:absent<br/>final 9,4"]

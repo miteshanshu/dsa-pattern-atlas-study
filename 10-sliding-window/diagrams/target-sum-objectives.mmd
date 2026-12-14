@@ -1,0 +1,7 @@
+flowchart TD
+ A["State whether minimum, maximum or exact removals is requested"] --> B
+ B["Shortest at least: record then shrink while sufficient"] --> C
+ C["Longest at most: restore validity before recording"] --> D
+ D["End removals: maximize exact retained middle"] --> E
+ E["Signed shortest: keep nondominated prefix starts"] --> F
+ F["Choose the proof before choosing the template"]

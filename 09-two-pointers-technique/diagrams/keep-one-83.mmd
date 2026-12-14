@@ -1,0 +1,5 @@
+flowchart TD
+ A["A1(1),A2(1),B(2),C1(3),C2(3)"] --> B["Keep A1; bypass A2"]
+ B --> C["A1.next=B; keep B"]
+ C --> D["B.next=C1; bypass C2"]
+ D --> E["C1.next=null; return A1"]

@@ -1,0 +1,8 @@
+flowchart TB
+ A["[1,14] probe 7\n27 / 7 = 3, reject 7 and above"]
+ B["[1,6] probe 3\n27 / 3 = 9, save 3"]
+ C["[4,6] probe 5\n27 / 5 = 5, save 5"]
+ D["[6,6] probe 6\n27 / 6 = 4, reject 6; return 5"]
+ A --> B
+ B --> C
+ C --> D

@@ -1,0 +1,7 @@
+graph TD
+    A[Rows and columns rise] --> B[Guess a value]
+    B --> C[Walk from bottom left]
+    C --> D[Count at or below]
+    D --> E{Enough values?}
+    E -->|yes| F[Search lower]
+    E -->|no| G[Search higher]

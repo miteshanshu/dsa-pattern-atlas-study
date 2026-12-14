@@ -1,0 +1,17 @@
+flowchart TD
+ A["Right = 5
+[0,6) ADOBEC
+Length 6 recorded"] --> B["Remove A at 0
+Missing A again"]
+ B --> C["Right = 10 adds A
+Shrink irrelevant D O"]
+ C --> D["Remove surplus B at 3
+Still covered"]
+ D --> E["Remove C at 5
+Missing C again"]
+ E --> F["Right = 12 adds C
+[8,13) EBANC: length 5"]
+ F --> G["Remove E
+[9,13) BANC: length 4"]
+ G --> H["Remove B at 9
+Invalid; keep BANC"]

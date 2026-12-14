@@ -1,0 +1,8 @@
+flowchart TD
+ A["Choose the output and width contract"] --> B{"Which question?"}
+ B -->|Witness| C["Four zero walls: all six pairs tie"]
+ C --> D["Enumeration gives 0,1; convergence gives 0,3"]
+ B -->|Geometry| E["Coordinates 0,1,100; heights 10,10,1"]
+ E --> F["Physical width gives100; index width gives10"]
+ D --> G["Any witness is not all witnesses"]
+ F --> H["Ordered positions keep proof; width must be real"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A{Swapped ends equal?} -->|yes| B[1128: canonical pair]
+ A -->|no| C{Exact coordinate cell?}
+ C -->|yes| D[874: ordered packed cell]
+ C -->|no| E[149: direction per anchor]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Reject null and inverted ranges"] --> B
+ B["Reject stop marks off the array"] --> C
+ C["Marks first, one sweep after"] --> D
+ D["Marks and totals in long"] --> E
+ E["Empty batch returns zeros"]

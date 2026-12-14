@@ -1,0 +1,10 @@
+graph TD
+    A[Shelf of books, students allowed] --> B[Floor: largest book]
+    B --> C[Ceiling: total pages]
+    C --> D[Test the middle limit]
+    D --> E[Greedy pass counts students]
+    E --> F{Count at most allowed?}
+    F -->|yes| G[Keep it, search below]
+    F -->|no| H[Search above]
+    G --> I[Smallest limit that works]
+    H --> I

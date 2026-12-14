@@ -1,0 +1,7 @@
+flowchart TD
+ N0["Exact permutation requires exact width"] --> N1
+ N1["Existence stops at the first equality"] --> N2
+ N2["Reporting records every equal window"] --> N3
+ N3["Coverage is a different predicate"] --> N4
+ N4["A cover may contain extras and be wider"] --> N5
+ N5["For minimum cover, shrink while valid"]

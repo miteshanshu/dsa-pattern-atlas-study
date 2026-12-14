@@ -1,0 +1,11 @@
+flowchart TD
+ A[Add next right character] --> B[Update deficit and missing count]
+ B --> C{All occurrences covered?}
+ C -->|No| G{More right characters?}
+ C -->|Yes| D[Record current candidate first]
+ D --> E[Remove left character]
+ E --> F{Coverage still valid?}
+ F -->|Yes| D
+ F -->|No| G
+ G -->|Yes| A
+ G -->|No| H[Return shortest recorded substring]

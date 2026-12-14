@@ -1,0 +1,5 @@
+flowchart TD
+  A[Every node returns a small table for its subtree] --> B[The parent combines the tables]
+  B --> C[It never asks the subtree anything again]
+  C --> D[So each node is solved once]
+  D --> E[The answer is read off the root's table]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Validate both lowercase alphabets"] --> B["If lengths differ: return false"]
+ B --> C["Otherwise increment first letter and decrement second letter"]
+ C --> D["After all positions, inspect all 26 counts"]
+ D --> E["Every count zero: true; any nonzero count: false"]

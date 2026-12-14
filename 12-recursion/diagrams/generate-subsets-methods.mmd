@@ -1,0 +1,6 @@
+flowchart TD
+ A["Plain: two calls per item"] --> B
+ B["Loop: every call is a subset"] --> C
+ C["Repeated values: skip the run"] --> D
+ D["Guarded: refuse on a sum"] --> E
+ E["Mask loop: one bit per item"]

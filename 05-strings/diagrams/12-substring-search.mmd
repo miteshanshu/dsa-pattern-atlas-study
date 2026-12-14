@@ -1,0 +1,6 @@
+flowchart TD
+ A[Need the first exact contiguous occurrence] --> B[Direct scan compares each start]
+ B --> C[KMP instead retains pattern borders]
+ C --> D[Z instead retains an equal prefix box]
+ D --> E[Rabin Karp instead filters with rolling hash]
+ E --> F[Hash candidates need exact verification]

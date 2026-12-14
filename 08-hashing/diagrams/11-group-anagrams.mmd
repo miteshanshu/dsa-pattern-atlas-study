@@ -1,0 +1,6 @@
+flowchart TD
+ A["Choose lowercase-letter multiplicity as equality"] --> B["Build the complete 26-count signature"]
+ B --> C["Numeric hash locates candidate keys"]
+ C --> D["Full equals compares every count"]
+ D --> E["Append this original index exactly once"]
+ E --> F["Return stable groups, preserving duplicate occurrences"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Before read r: counts encode consumed prefix"] --> B["Validate full domain before this loop"]
+ B --> C["Consume current value v once"]
+ C --> D["Increment counts at v"]
+ D --> E["Count 2 witnesses an earlier equal position"]
+ E --> F["Otherwise advance r; keep prefix invariant"]

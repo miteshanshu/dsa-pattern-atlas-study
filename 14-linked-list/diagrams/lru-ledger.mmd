@@ -1,0 +1,6 @@
+flowchart TD
+ A["Nine calls, capacity two"]
+ A --> B["Two way 38 writes, no scan"]
+ B --> C["Array 6 comparisons"]
+ C --> D["One way 10 comparisons"]
+ D --> E["All three agree"]

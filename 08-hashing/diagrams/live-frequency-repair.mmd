@@ -1,0 +1,5 @@
+flowchart TB
+ A["Live range a b c<br/>all counts 1"] --> B["Append b<br/>b count becomes 2"]
+ B --> C["Expire a<br/>b still has count 2"]
+ C --> D["Expire old b<br/>b count becomes 1"]
+ D --> E["Live range c b<br/>earliest valid suffix"]

@@ -1,0 +1,6 @@
+flowchart TD
+  A[A tree can be written two ways] --> B[Each node holds two references]
+  B --> C[A missing child is an empty reference]
+  C --> D[Or each node sits in a numbered slot]
+  D --> E[The left child sits at twice the slot plus one]
+  E --> F[A gap marks a missing child]

@@ -1,0 +1,7 @@
+flowchart TD
+  A[A binary tree is nodes and edges] --> B[The pointer form stores two references per node]
+  B --> C[A missing child is an empty reference]
+  C --> D[The array form stores one slot per position]
+  D --> E[The children of slot i sit at 2i plus 1 and 2]
+  E --> F[A gap marks a missing child]
+  F --> G[Both forms describe the same tree]

@@ -1,0 +1,4 @@
+flowchart TD
+ A["Equal prefix key at starts a and b<br/>Assume a is earlier than b"] --> B["Fix any future end r<br/>Both starts satisfy the same key"]
+ B --> C["Length from a is r minus a<br/>Length from b is r minus b"]
+ C --> D["Earlier a always gives more length<br/>Keep a and discard later b"]

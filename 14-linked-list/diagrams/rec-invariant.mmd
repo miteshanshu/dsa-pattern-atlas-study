@@ -1,0 +1,6 @@
+flowchart TD
+ A["Each frame holds one node"]
+ A --> B["The rest is already reversed"]
+ B --> C["The next node points back"]
+ C --> D["The old next is cleared"]
+ D --> E["Every node is visited once"]

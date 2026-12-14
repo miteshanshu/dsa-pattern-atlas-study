@@ -1,0 +1,5 @@
+flowchart TD
+  A[Merge two lists at a time] --> B[Every value is merged once per round]
+  B --> C[Eight lists need three rounds]
+  C --> D[One heap of cursors takes each value once]
+  D --> E[The gap grows with the number of lists]

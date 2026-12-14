@@ -1,0 +1,5 @@
+flowchart TB
+ A["Candidate set 2,4,9"] --> B["Scan 4: remove succeeds"]
+ B --> C["Emit 4<br/>candidate set 2,9"]
+ C --> D["Scan 4 again<br/>remove fails"]
+ D --> E["No second emission<br/>membership has been consumed"]

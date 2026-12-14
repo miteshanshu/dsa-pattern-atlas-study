@@ -1,0 +1,7 @@
+flowchart TD
+ A["abc against ac"] --> B["c matches c; keep it"]
+ B --> C["Solve ab against a"]
+ C --> D["b differs from a"]
+ D --> E["Drop b gives 1; drop a gives 0"]
+ E --> F["Take 1 and add kept c"]
+ F --> G["LCS ac has length 2"]

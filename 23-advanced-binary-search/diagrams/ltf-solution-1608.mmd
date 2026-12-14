@@ -1,0 +1,5 @@
+flowchart TD
+ A["Sort a copy of the array"] --> B["For a candidate x count entries at least x"]
+ B --> C["The count falls while x rises"]
+ C --> D["Take the last x whose count still reaches x"]
+ D --> E["Keep it only if the count equals x"]

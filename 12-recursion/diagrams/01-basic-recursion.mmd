@@ -1,0 +1,6 @@
+flowchart TD
+ A["Name the smallest input"] --> B
+ B["Answer it directly: base case"] --> C
+ C["Hand a smaller input to the next call"] --> D
+ D["Combine the returned answer"] --> E
+ E["Calls wait on the stack, then return"]

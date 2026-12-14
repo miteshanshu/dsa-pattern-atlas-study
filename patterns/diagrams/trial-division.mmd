@@ -1,0 +1,5 @@
+flowchart TD
+ A["factor 84<br/>residual = 84"] --> B["divide by 2 twice<br/>emit 2, 2; residual 21"]
+ B --> C["divide by 3 once<br/>emit 3; residual 7"]
+ C --> D["next candidate 4<br/>4 > 7 / 4"]
+ D --> E["append residual 7<br/>factors: 2, 2, 3, 7"]

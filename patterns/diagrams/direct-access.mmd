@@ -1,0 +1,5 @@
+flowchart TD
+ A["What does the query supply?"] --> B["Known index 1"]
+ B --> C["Validate bounds<br/>read values[1] = -8"]
+ A --> D["Value -8<br/>index unknown"]
+ D --> E["Search or a prepared index<br/>is needed"]

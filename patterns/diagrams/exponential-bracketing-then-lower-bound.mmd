@@ -1,0 +1,7 @@
+flowchart TD
+A["Clue: sorted indexed source, unknown bound"] --> B["Predicate: END or value at least target"]
+ B --> C["Expand while false; exclude proven prefix"]
+ C --> D["First true remains in low..high"]
+ D --> E["True mid keeps left half including mid"]
+ E --> F["False mid discards through mid"]
+ F --> G["Converged lower bound, then equality check"]

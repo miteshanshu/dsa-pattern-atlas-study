@@ -1,0 +1,8 @@
+flowchart TB
+ A["n = 27\nCandidate roots in increasing order"]
+ B["1  2  3  4  5 are feasible\nTheir squares do not exceed 27"]
+ C["6 and every larger value fail\nTheir squares exceed 27"]
+ D["Boundary result is 5\nIt is a floor root, not an exact root"]
+ A --> B
+ B --> C
+ C --> D

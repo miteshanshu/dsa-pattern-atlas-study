@@ -1,0 +1,7 @@
+flowchart TD
+ A["Choose full-int tokens or validated scalars"] --> B
+ B["Reject null and negative budget"] --> C
+ C["Validate entire scalar text before zero result"] --> D
+ D["Return immutable half-open coordinates"] --> E
+ E["Account for maps and projection arrays"] --> F
+ F["Keep trace copy and output costs explicit"]

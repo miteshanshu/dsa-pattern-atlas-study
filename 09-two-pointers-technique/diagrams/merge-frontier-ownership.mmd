@@ -1,0 +1,9 @@
+flowchart TD
+ subgraph F["Alternative: fresh output"]
+ F1["Read two independent heads"] --> F2["Write to detached array<br/>Unread inputs untouched"]
+ end
+ subgraph B["Alternative: supplied tail space"]
+ B1["i=m-1, j=n-1<br/>k=m+n-1"] --> B2["While j remains<br/>k-i=j+1 is positive"]
+ B2 --> B3["Write larger tail<br/>Right wins ties"]
+ end
+ F2 ~~~ B1

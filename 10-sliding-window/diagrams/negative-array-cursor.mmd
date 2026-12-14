@@ -1,0 +1,6 @@
+flowchart TD
+ A["Window 0 to 1: 0, 0"] --> B["cursor reaches exclusive end 2: missing"]
+ B --> C["Window 1 to 2: inspect only new index 2"]
+ C --> D["cursor reaches end 3: missing"]
+ D --> E["Window 2 to 3: index 3 has -4"]
+ E --> F["Keep cursor 3 while it stays active"]

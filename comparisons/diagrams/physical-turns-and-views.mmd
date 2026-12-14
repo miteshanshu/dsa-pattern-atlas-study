@@ -1,0 +1,7 @@
+flowchart TD
+ A["Choose the required contract"] --> B["Mutate square: constant working space"]
+ B --> C["Reject shared row objects"]
+ C --> D["Fresh rectangle: new columns by rows"]
+ D --> E["Zero outer rows lose width"]
+ E --> F["Equality: read four coordinate maps"]
+ F --> G["View: check direction and aliasing"]

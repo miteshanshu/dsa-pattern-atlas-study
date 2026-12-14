@@ -1,0 +1,5 @@
+flowchart TD
+ A["k 3, threshold 4<br/>required total 12"] --> B["Start sums: 6,6,9<br/>all below 12"]
+ B --> C["Next sum 12<br/>equality qualifies, count 1"]
+ C --> D["Next sums 15 and 18<br/>count becomes 3"]
+ D --> E["Six full windows inspected<br/>return count 3"]

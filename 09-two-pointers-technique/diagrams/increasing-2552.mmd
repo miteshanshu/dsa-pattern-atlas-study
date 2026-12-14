@@ -1,0 +1,8 @@
+flowchart TD
+ A["New position x; scan earlier j"] --> B{"nums[j] < nums[x]?"}
+ B -->|yes| C["x is l: add waiting triples[j]"]
+ C --> D["Increment smallerBefore for future j"]
+ B -->|no, larger| E["x is k: triples[j] += smallerBefore"]
+ E --> F["Keep state for a later closing l"]
+ D --> G["Next earlier j"]
+ F --> G

@@ -1,0 +1,7 @@
+graph TD
+    A[Middle column] --> B[Largest value in that column]
+    B --> C{Left neighbour bigger?}
+    C -->|yes| D[Keep the left half]
+    C -->|no| E{Right neighbour bigger?}
+    E -->|yes| F[Keep the right half]
+    E -->|no| G[This cell is a peak]

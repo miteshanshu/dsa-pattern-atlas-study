@@ -1,0 +1,5 @@
+flowchart TD
+ A["Only category numbers?<br/>Count then rewrite is enough"] --> B["Actual records with payload?<br/>Move original references"]
+ B --> C["Within-group order may change?<br/>In-place DNF uses fixed scratch"]
+ C --> D["Within-group order must stay?<br/>Use stable fresh output"]
+ D --> E["Returned references need<br/>linear output storage"]

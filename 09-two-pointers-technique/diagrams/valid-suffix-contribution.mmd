@@ -1,0 +1,11 @@
+flowchart TD
+ A[At fixed right endpoint r] --> B[Starts before L are invalid]
+ A --> C[Starts L through r are valid]
+ B --> D[Old discarded starts stay invalid
+under right extension]
+ C --> E[Valid range stays valid
+under left removal]
+ D --> F[Smallest valid start is L]
+ E --> F
+ F --> G[Count r minus L plus one
+Then sum across right endpoints]

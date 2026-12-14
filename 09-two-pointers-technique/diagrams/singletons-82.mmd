@@ -1,0 +1,5 @@
+flowchart TD
+ A["Dummy; A1(1),A2(1),B(2),C1(3),C2(3)"] --> B["Repeated1; dummy.next=B"]
+ B --> C["Singleton B; previous=B"]
+ C --> D["Repeated3; B.next=null"]
+ D --> E["Return B"]

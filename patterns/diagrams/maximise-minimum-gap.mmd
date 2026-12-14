@@ -1,0 +1,7 @@
+graph TD
+    A[Sorted positions, items to choose] --> B[Take the first position]
+    B --> C[Walk the rest in order]
+    C --> D[Take the first that clears the gap]
+    D --> E{Enough items taken?}
+    E -->|yes| F[Gap is feasible]
+    E -->|no| G[Gap is too large]

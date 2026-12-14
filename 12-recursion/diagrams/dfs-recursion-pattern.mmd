@@ -1,0 +1,6 @@
+flowchart TD
+ A["Call for one node"] --> B
+ B["Missing node: return"] --> C
+ C["Call for each child"] --> D
+ D["Work before, between or after"] --> E
+ E["Return what the parent needs"]

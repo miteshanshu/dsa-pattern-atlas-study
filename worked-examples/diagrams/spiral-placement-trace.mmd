@@ -1,0 +1,8 @@
+flowchart TD
+ A["4 by 5: rows 0..3, columns 0..4"] --> B["Top values 1..5; top becomes 1"]
+ B --> C["Right values 6..8; right becomes 3"]
+ C --> D["Bottom values 9..12; bottom becomes 2"]
+ D --> E["Left values 13..14; left becomes 1"]
+ E --> F["Inner 2 by 3: rows 1..2, columns 1..3"]
+ F --> G["Top 15..17; right 18; bottom 19..20"]
+ G --> H["No left cells remain; all 20 assigned"]

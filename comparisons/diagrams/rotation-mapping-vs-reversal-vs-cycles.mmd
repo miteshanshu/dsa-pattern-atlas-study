@@ -1,0 +1,5 @@
+flowchart TD
+ A["Choose the required output contract<br/>These are alternatives, not steps to run together"] --> B["Independent fresh range<br/>Modular placement reads unchanged input<br/>Linear returned storage"]
+ B -. "Or caller-visible mutation" .-> C["Three reversals<br/>Exchange adjacent blocks<br/>Restore each block's internal order<br/>Constant workspace"]
+ C -. "Alternative mutation proof" .-> D["Destination cycles<br/>Save the displaced original<br/>Finish every gcd class<br/>Constant workspace"]
+ D -. "Different question" .-> E["Only recognize sorted rotation<br/>Count strict circular drops<br/>Do not rearrange input"]

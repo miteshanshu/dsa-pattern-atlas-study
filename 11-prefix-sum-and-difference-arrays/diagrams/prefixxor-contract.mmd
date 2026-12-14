@@ -1,0 +1,6 @@
+flowchart TD
+ A["Empty array allowed, null rejected"] --> B
+ B["pre[0] = 0 is the seed"] --> C
+ C["Range l..r uses boundaries l and r+1"] --> D
+ D["XOR stays in int, no carry"] --> E
+ E["Triplet count accumulated in long"]

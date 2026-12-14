@@ -1,0 +1,12 @@
+flowchart TB
+ subgraph S["Squares"]
+ A["Sorted input"] --> B["Compare endpoint magnitudes<br/>write maximum at back"]
+ end
+ subgraph K["Closest values"]
+ C["Keep k values"] --> D["Discard farthest endpoint<br/>tie discards right"]
+ end
+ subgraph P["Pair rank"]
+ E["Rank among pair distances"] --> F["Sort copy, count within d<br/>binary search threshold"]
+ end
+ S ~~~ K
+ K ~~~ P

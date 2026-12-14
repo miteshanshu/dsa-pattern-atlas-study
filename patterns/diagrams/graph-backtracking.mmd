@@ -1,0 +1,5 @@
+flowchart TD
+ A["One vertex per call"] --> B["Test the colour on its neighbours"]
+ B --> C["Refuse what a neighbour holds"]
+ C --> D["Place the rest and recurse"]
+ D --> E["Dead end: undo the colour"]

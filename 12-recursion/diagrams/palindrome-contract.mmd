@@ -1,0 +1,6 @@
+flowchart TD
+ A["Reject lengths above the limit"] --> B
+ B["Compare the two end items"] --> C
+ C["Stop false at the first mismatch"] --> D
+ D["Call on the inner range"] --> E
+ E["Stop true when the pointers meet"]

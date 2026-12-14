@@ -1,0 +1,6 @@
+flowchart TD
+ A["State: playlist length and different songs"] --> B
+ B["Length 0: 1 only with 0 songs"] --> C
+ C["Last song is new: n minus songs so far"] --> D
+ D["Last song repeats: songs minus k, at least 0"] --> E
+ E["Add the two, reduce, store"]

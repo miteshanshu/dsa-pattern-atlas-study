@@ -1,0 +1,7 @@
+flowchart TD
+ A["Build signed long prefixes"] --> B
+ B["Front sufficient: record then retire"] --> C
+ C["Front failure means larger prefixes fail too"] --> D
+ D["Back prefix at least current: dominated"] --> E
+ E["Append current index for future ends"] --> F
+ F["Each index enters and leaves at most once"]

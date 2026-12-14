@@ -1,0 +1,6 @@
+flowchart TD
+ A["Lower half: max-heap"] --> B
+ B["Upper half: min-heap"] --> C
+ C["Leaving value: write it in a table"] --> D
+ D["Discard stale tops, then balance"] --> E
+ E["Read the median at the edge"]

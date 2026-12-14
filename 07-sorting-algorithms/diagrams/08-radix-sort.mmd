@@ -1,0 +1,5 @@
+flowchart TD
+ A["Keys: 21A, 12B, 11C, 22D"] --> B["Stable units pass: 21A, 11C, 12B, 22D"]
+ B --> C["Stable tens pass: 11C, 12B, 21A, 22D"]
+ C --> D["Tens decide groups; units order survives inside each group"]
+ D --> E["Reverse a tied tens group and the units result is lost"]

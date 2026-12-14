@@ -1,0 +1,8 @@
+flowchart TD
+ subgraph Cases["Separate cases for n = 4"]
+ B["First-position match<br/>1 comparison"]
+ C["Uniform present position<br/>mean 2.5 comparisons"]
+ D["Last or absent target<br/>4 comparisons"]
+ B ~~~ C
+ C ~~~ D
+ end

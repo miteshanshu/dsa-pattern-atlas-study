@@ -1,0 +1,6 @@
+flowchart TD
+ A["Count matching starts, not distinct strings"] --> B["Derive one fixed width"]
+ B --> C["Compare exact multiplicities"]
+ C --> D["Collect starts or answer existence"]
+ D --> E["Hard contrast: words are atomic tokens"]
+ E --> F["Independent oracles before reuse"]

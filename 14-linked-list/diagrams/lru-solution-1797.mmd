@@ -1,0 +1,6 @@
+flowchart TD
+ A["Generate stores an expiry"]
+ A --> B["Renew only a live token"]
+ B --> C["Purge before each call"]
+ C --> D["Expiry beats the action"]
+ D --> E["The heap drops stale stamps"]

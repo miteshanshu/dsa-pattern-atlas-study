@@ -1,0 +1,5 @@
+flowchart TD
+ A["level 0: 1 call"] --> B["level 1: 2 calls"]
+ B --> C["level 2: 4 calls"]
+ C --> D["total calls 1+2+4 = 7"]
+ A --> E["only 3 frames on one active path"]

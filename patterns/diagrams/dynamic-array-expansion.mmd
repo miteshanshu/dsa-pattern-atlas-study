@@ -1,0 +1,5 @@
+flowchart TD
+ A["size 1, capacity 1"] --> B["append: copy 1, capacity 2"]
+ B --> C["append: copy 2, capacity 4"]
+ C --> D["append without copy, size 4"]
+ D --> E["append: copy 4, capacity 8"]

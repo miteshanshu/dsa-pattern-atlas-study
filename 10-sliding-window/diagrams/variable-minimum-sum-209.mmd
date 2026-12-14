@@ -1,0 +1,5 @@
+flowchart TD
+ A["Insert the next positive value"] --> B["Sum reaches target?"]
+ B --> C["Record nonempty length before removal"]
+ C --> D["Remove this start: its earliest sufficient end is now recorded"]
+ D --> E["Repeat while sufficient; otherwise expand"]

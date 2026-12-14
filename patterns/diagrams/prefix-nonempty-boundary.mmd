@@ -1,0 +1,6 @@
+flowchart TD
+ A["One value: -7"] --> B["Legal nonempty range 0..1 has sum -7"]
+ B --> C["Before end 1, eligible prefix minimum is 0 at boundary 0"]
+ C --> D["Candidate -7 minus 0 equals -7"]
+ D --> E["Only now record new minimum -7 at boundary 1"]
+ E --> F["Updating minimum first would compare -7 minus -7 and invent empty sum 0"]

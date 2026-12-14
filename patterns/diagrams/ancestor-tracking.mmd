@@ -1,0 +1,6 @@
+flowchart TD
+  A[The answer depends on the ancestors] --> B[Carry them down or record one]
+  B --> C[Record only on the side the answer lives]
+  C --> D[Keep the last record of the right kind]
+  D --> E[Pass this node down as the next ancestor]
+  E --> F[Return a missing answer when none qualifies]

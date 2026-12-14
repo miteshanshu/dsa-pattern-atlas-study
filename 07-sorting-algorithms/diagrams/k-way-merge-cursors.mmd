@@ -1,0 +1,5 @@
+flowchart TD
+ A["A = 2, 5; B empty; C = 1, 2, 9<br/>Cursors 0, 0, 0"] --> B["Choose C0 = 1<br/>Cursors become 0, 0, 1"]
+ B --> C["A0 = 2 ties C1 = 2<br/>Earlier row A wins"]
+ C --> D["Choose C1 = 2, then A1 = 5<br/>Only chosen cursors move"]
+ D --> E["Choose C2 = 9, all exhausted<br/>Result 1, 2, 2, 5, 9"]

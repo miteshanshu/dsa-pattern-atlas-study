@@ -1,0 +1,7 @@
+flowchart TD
+ A["Input: a chain"]
+ A --> B["Empty chain has no cycle"]
+ B --> C["Both references start at head"]
+ C --> D["Test fast and fast next"]
+ D --> E["Return true on a meeting"]
+ E --> F["Return false when fast ends"]

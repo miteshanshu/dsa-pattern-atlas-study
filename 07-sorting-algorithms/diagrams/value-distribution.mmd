@@ -1,0 +1,6 @@
+flowchart TD
+ A["Inclusive int endpoints<br/>min 7, max 91, range 85"] --> B["Map floor((key-7) times 4 / 85)<br/>Widen arithmetic first"]
+ B --> C["Counts: 3, 3, 0, 1"]
+ C --> D["Boundaries: 0, 3, 6, 6, 7"]
+ D --> E["Write cursors scatter positions<br/>1, 3, 5, 0, 2, 6, 4"]
+ E --> F["Coarse order only<br/>42, 38, 30 still needs sorting"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["index 0 waits for suffix 1"] --> B["index 1 waits for suffix 2"]
+ B --> C["index 2 waits for suffix 3"]
+ C --> D["index 3 returns zero"]
+ D --> E["unwind 9,16,20; peak 4 frames"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["2,0,2,1,1,0"] --> B["Move first 2 to back<br/>0,0,2,1,1,2"]
+ B --> C["Classify two front 0s<br/>low=2 scan=2 high=4"]
+ C --> D["Move next 2 to back<br/>0,0,1,1,2,2<br/>scan stays 2"]
+ D --> E["Classify both 1s<br/>scan=4 high=3"]
+ E --> F["Done<br/>equal interval is indices 2 and 3"]

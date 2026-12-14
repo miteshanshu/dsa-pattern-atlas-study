@@ -1,0 +1,5 @@
+flowchart TD
+ A["Right shift of 1,2,3,4,5 by 2<br/>A=1,2,3 and B=4,5"] --> B["Reverse A then B<br/>3,2,1,5,4"]
+ B --> C["Reverse the full concatenation<br/>4,5,1,2,3"]
+ C --> D["Block order changes<br/>Each block reverses twice<br/>Its original internal order returns"]
+ D --> E["A single full reversal gives 5,4,3,2,1<br/>That is not the requested rotation"]

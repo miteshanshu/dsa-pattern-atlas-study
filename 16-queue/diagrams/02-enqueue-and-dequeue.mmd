@@ -1,0 +1,5 @@
+flowchart TD
+ A["Work leaves in the order it arrived"]
+ A --> B["Enqueue writes at the back"]
+ B --> C["Dequeue reads at the front"]
+ C --> D["Each answer is the contract"]

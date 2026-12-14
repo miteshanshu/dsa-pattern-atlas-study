@@ -1,0 +1,11 @@
+flowchart TD
+ A[Choose the input domain] --> B{Lowercase English only?}
+ B -->|Yes| C[26 flags with validation]
+ B -->|No| D{Individual Java char units?}
+ D -->|Yes| E[65536 direct flags]
+ D -->|No| F[Decode values and use set]
+ C --> G[Index current value]
+ E --> G
+ G --> H{Flag already true?}
+ H -->|No| I[Set true and append]
+ H -->|Yes| J[Skip without a count]

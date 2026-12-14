@@ -1,0 +1,4 @@
+flowchart TD
+  A[The buffer is reused] --> B[So a leaf copies it]
+  B --> C[A stored list must not change]
+  C --> D[Which is what the copy prevents]

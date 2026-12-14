@@ -1,0 +1,6 @@
+flowchart TD
+ A["10 LEDs: 4 for hours, 6 for minutes"] --> B
+ B["A call decides one LED"] --> C
+ C["More LEDs on than asked: stop"] --> D
+ D["All decided, none left: check"] --> E
+ E["Hour at most 11, minute at most 59"]

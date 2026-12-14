@@ -1,0 +1,6 @@
+graph TD
+    A[Any valid placement] --> B[Move its first cow to the first stall]
+    B --> C[Distance to the next cow only grows]
+    C --> D[Move the second cow the same way]
+    D --> E[Repeat for every cow]
+    E --> F[The placement becomes the greedy one]

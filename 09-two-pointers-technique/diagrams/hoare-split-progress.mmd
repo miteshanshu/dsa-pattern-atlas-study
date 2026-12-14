@@ -1,0 +1,8 @@
+flowchart TD
+ A["Copy FIRST selected value<br/>left=from-1, right=to"] --> B["Advance left at least once<br/>stop on value >= pivot"]
+ B --> C["Decrease right at least once<br/>stop on value <= pivot"]
+ C --> D{"left >= right?"}
+ D -->|Yes| E["Return cut=right+1<br/>from < cut < to<br/>NO fixed pivot index"]
+ D -->|No| F["Exchange stopped values<br/>left gets <= pivot<br/>right gets >= pivot"]
+ F --> B
+ E --> G["Selection keeps ONE side<br/>wanted < cut: [from,cut)<br/>otherwise: [cut,to)"]

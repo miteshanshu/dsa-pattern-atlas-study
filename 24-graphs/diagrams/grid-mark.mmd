@@ -1,0 +1,7 @@
+flowchart TD
+    A["A land cell"] --> B["Taken into a patch"]
+    B --> C["Turned to water"]
+    C --> D["Never a start again"]
+    C --> E["Never a neighbour worth taking"]
+    D --> F["One array saved"]
+    E --> F

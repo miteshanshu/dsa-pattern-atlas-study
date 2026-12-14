@@ -1,0 +1,6 @@
+flowchart TB
+ A["Same mathematical answer<br/>shared values 4 and 9"]
+ A ~~~ B["Alternative 1: nested scans<br/>first-array order 9,4"]
+ B ~~~ C["Alternative 2: hash removal<br/>scan order 9,4 here"]
+ C ~~~ D["Alternative 3: sorted copies<br/>increasing order 4,9"]
+ D ~~~ E["Separate alternatives<br/>not consecutive algorithm stages"]

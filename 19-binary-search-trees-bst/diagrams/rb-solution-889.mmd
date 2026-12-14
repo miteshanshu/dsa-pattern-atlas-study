@@ -1,0 +1,5 @@
+flowchart TD
+  A[The first preorder value is the root] --> B[The next value starts the left subtree]
+  B --> C[Its postorder position counts that subtree]
+  C --> D[Cut the postorder there]
+  D --> E[Recurse on the two sides]

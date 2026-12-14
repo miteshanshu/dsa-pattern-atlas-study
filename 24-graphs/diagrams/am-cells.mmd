@@ -1,0 +1,9 @@
+flowchart TD
+    A[Cell at row a and column b] --> B{True?}
+    B -->|yes| C[Edge from a to b]
+    B -->|no| D[No edge]
+    C --> E{Row equals column?}
+    E -->|yes| F[Self-loop]
+    E -->|no| G[Ordinary edge]
+    A --> H[Undirected: both cells true]
+    H --> I[Table is symmetric]

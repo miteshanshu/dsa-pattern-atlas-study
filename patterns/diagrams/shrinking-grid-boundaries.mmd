@@ -1,0 +1,12 @@
+flowchart TD
+  A["Unvisited rectangle: top..bottom, left..right"] --> B["Emit top edge; top increases"]
+  B --> C["Emit right edge; right decreases"]
+  C --> D{"top still at most bottom?"}
+  D -- yes --> E["Emit bottom edge; bottom decreases"]
+  D -- no --> F{"left still at most right?"}
+  E --> F
+  F -- yes --> G["Emit left edge; left increases"]
+  F -- no --> H{"Both bound pairs still valid?"}
+  G --> H
+  H -- yes --> A
+  H -- no --> I["No unvisited cells remain"]

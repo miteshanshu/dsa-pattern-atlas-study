@@ -1,0 +1,5 @@
+flowchart TD
+ A[Read current value] --> B[Recover nearest previous equal index]
+ B --> C[If distance is at most K return true]
+ C --> D[Otherwise keep current index as latest]
+ D --> E[Continue or return false]

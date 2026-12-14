@@ -1,0 +1,5 @@
+flowchart TD
+ A["Broken loop on characters 1,2,3,4<br/>Assign left from right<br/>Then right from the changed left"] --> B["First pair becomes 4 and 4<br/>4,2,3,4<br/>Original 1 is already lost"]
+ B --> C["Second pair becomes 3 and 3<br/>4,3,3,4<br/>Not the required 4,3,2,1"]
+ C --> D["Save old left before either write<br/>A second pointer is not storage"]
+ style C fill:#fbe9e7,stroke:#b24a42

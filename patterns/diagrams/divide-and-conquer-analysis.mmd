@@ -1,0 +1,5 @@
+flowchart TD
+ A["input<br/>7,2,5,1"] --> B["split ranges<br/>7,2 and 5,1"]
+ B --> C["sorted half-answers<br/>2,7 and 1,5"]
+ C --> D["merge front values<br/>1 then 2 then 5 then 7"]
+ D --> E["combined range<br/>1,2,5,7"]

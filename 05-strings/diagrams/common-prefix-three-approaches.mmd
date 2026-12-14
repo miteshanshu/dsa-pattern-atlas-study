@@ -1,0 +1,7 @@
+flowchart TD
+ A["flower, flow, flight"] --> B["Scan: f and l pass"]
+ B --> C["Column 2 differs; return fl"]
+ C --> D["Sort: flight to flower"]
+ D --> E["Extremes share fl only"]
+ E --> F["Trie: shared path root-f-l"]
+ F --> G["At fl choose i or o; stop"]

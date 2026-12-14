@@ -1,0 +1,7 @@
+flowchart TD
+ A["Remove prefix and suffix"] --> B
+ B["Remaining middle sum is total minus x"] --> C
+ C["Fewest removals means longest middle"] --> D
+ D["Handle negative keep and zero keep"] --> E
+ E["Shrink while retained sum is too high"] --> F
+ F["On exact equality maximize retained length"]

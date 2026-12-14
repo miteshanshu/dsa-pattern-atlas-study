@@ -1,0 +1,6 @@
+flowchart TD
+ A[Substring means contiguous] --> B[Repeated unit breaks validity]
+ B --> C[Move left past its previous copy]
+ C --> D[Never move left backwards]
+ D --> E[Measure repaired range]
+ E --> F[Keep largest length]

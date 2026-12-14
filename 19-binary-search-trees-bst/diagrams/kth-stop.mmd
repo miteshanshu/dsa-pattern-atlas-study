@@ -1,0 +1,6 @@
+flowchart TD
+  A[Push the node and go left] --> B[Repeat until there is no left child]
+  B --> C[Pop the deepest node and emit it]
+  C --> D[Move to its right child]
+  D --> E[The stack holds the ancestors not yet emitted]
+  E --> F[Stop when the kth value is emitted]

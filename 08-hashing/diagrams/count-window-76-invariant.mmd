@@ -1,0 +1,5 @@
+flowchart TD
+ A["Source AAAB, target AAB<br/>Missing three occurrences"] --> B["Read AAA<br/>A demand filled, one surplus"]
+ B --> C["Read B: fully covered<br/>Window AAAB"]
+ C --> D["Remove first A<br/>Still covered: AAB"]
+ D --> E["Next A removal loses demand<br/>Best window remains AAB"]

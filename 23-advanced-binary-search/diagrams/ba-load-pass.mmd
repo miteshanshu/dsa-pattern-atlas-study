@@ -1,0 +1,9 @@
+graph TD
+    A[Limit and the row] --> B[Open the first reader]
+    B --> C[Add the next book]
+    C --> D{Fits the limit?}
+    D -->|yes| C
+    D -->|no| E[Open a new reader]
+    E --> C
+    C --> F[Count the readers]
+    F --> G[Readers needed]

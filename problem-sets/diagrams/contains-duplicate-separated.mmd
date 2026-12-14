@@ -1,0 +1,5 @@
+flowchart TD
+ A["1, 2, 3, 2"] --> B["Adjacent comparisons all differ"]
+ B --> C["Comparing only with first 1 also misses repeat"]
+ C --> D["Processed membership includes 2"]
+ D --> E["Last add 2 fails: true"]

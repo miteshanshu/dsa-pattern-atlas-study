@@ -1,0 +1,8 @@
+flowchart TD
+ A["Rectangle: width times endpoint minimum"] --> B["Retire shorter endpoint family"]
+ B ~~~ C["Terrain sum: water above every column"]
+ C --> D["Finalize using boundary maxima"]
+ D ~~~ E["Stock: later price minus earlier price"]
+ E --> F["Track minimum earlier price"]
+ F ~~~ G["Sorted target: ordered endpoint sum"]
+ G --> H["Retire impossible target sums"]

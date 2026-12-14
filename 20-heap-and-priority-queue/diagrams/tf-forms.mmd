@@ -1,0 +1,5 @@
+flowchart TD
+  A[Count every value once] --> B[A heap orders the counts as it reads]
+  B --> C[A bucket array uses the count as an index]
+  C --> D[A small bounded count favours buckets]
+  D --> E[A stream or a large count favours the heap]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["At right index 3, current height 3<br/>Pending indices 0, 1, 2<br/>Heights 4, 2, 0"] --> B["Pop bottom index 2, height 0<br/>Left index 1 has height 2"]
+ B --> C["New layer width 1, depth 2<br/>Add 2, not the full basin"]
+ C --> D["Current 3 still exceeds top 2<br/>Pop bottom index 1"]
+ D --> E["Left index 0 has height 4<br/>Width 2, depth 1; add 2"]
+ E --> F["Push index 3<br/>Pending heights 4, 3<br/>Total so far 4"]

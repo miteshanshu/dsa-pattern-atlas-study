@@ -1,0 +1,9 @@
+graph TD
+    A[A candidate time] --> B[Walk the boards]
+    B --> C{Would it overflow?}
+    C -->|yes| D[Close the run]
+    C -->|no| E[Add to the run]
+    D --> F[Count the painters]
+    E --> B
+    F --> G[Compare with the budget]
+    G --> H[A decision, not an estimate]

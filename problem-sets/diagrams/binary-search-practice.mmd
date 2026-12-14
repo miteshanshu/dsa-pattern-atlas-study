@@ -1,0 +1,6 @@
+flowchart TD
+ A["704: explicit sorted unique array"] --> B["Read nums at middle<br/>Return its index or -1"]
+ B --> C["374: implicit number range 1..n"]
+ C --> D["Call stable guess oracle<br/>Return the picked number"]
+ D --> E["Both eliminate an impossible side<br/>using one directional observation"]
+ E --> F["Keep each problem signature<br/>and absence contract separate"]

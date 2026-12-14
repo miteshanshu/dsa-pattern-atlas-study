@@ -1,0 +1,5 @@
+flowchart TD
+  A[Call the walk on the node] --> B[Record the node's value]
+  B --> C[Call the walk on the left child]
+  C --> D[Call the walk on the right child]
+  D --> E[An empty child returns at once]

@@ -1,0 +1,5 @@
+flowchart TD
+    A[One predicate, two questions] --> B[Smallest candidate that passes]
+    B[Smallest candidate that passes] --> C[Largest candidate that passes]
+    C[Largest candidate that passes] --> D[Each keeps its own sentinel]
+    D[Each keeps its own sentinel] --> E[The two answers meet at one boundary]

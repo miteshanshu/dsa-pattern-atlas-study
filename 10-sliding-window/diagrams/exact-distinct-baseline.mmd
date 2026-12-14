@@ -1,0 +1,8 @@
+flowchart TD
+ A["Choose start 0"] --> B["Extend end with fresh frequency map"]
+ B --> C{"Support versus K"}
+ C -->|less| B
+ C -->|equal| D["Count this positional range"]
+ D --> B
+ C -->|greater| E["All later ends stay invalid"]
+ E --> F["Advance start and clear map"]

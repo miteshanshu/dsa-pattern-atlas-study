@@ -1,0 +1,5 @@
+flowchart TD
+ A["Turn each position into a number"] --> B
+ B["Build the prefix cells once"] --> C
+ C["Query l to r: pre[r + 1] minus pre[l]"] --> D
+ D["One subtraction per query"]

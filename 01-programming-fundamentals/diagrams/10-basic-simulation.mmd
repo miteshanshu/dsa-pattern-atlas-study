@@ -1,0 +1,6 @@
+flowchart TD
+ A["start (0, 0), direction North"] --> B["G: add vector (0, 1)"]
+ B --> C["state (0, 1), North"]
+ C --> D["L: rotate direction, no movement"]
+ D --> E["state (0, 1), West"]
+ E --> F["Return one-block state only"]

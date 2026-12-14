@@ -1,0 +1,10 @@
+flowchart TD
+ A[Previous legal indices
+right minus k through right minus one] --> B[Subtract old left item]
+ B --> C[Add item at right]
+ C --> D[Current legal sum
+exactly k entries]
+ D --> E[Compare to best of
+all earlier candidates]
+ E --> F[Advance to next start
+until every start examined]

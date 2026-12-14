@@ -1,0 +1,6 @@
+flowchart TD
+ A["n by n board"] --> B["One queen per row"]
+ B --> C["Test the column against placed queens"]
+ C --> D["Or three boolean arrays"]
+ D --> E["Place, recurse, undo"]
+ E --> F["92 boards at n=8"]

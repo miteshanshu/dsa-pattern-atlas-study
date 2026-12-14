@@ -1,0 +1,7 @@
+flowchart TD
+ A["Unsorted 1, 9, 2, 6; target 8"] --> B["Blind endpoints: 1 plus 6 is 7, move left"]
+ B --> C["9 plus 6 is 15, drop the 6"]
+ C --> D["But 2 plus 6 is the valid pair now lost"]
+ D --> E["Earlier-value map reads 1, 9, 2, then finds needed 2 at index 2"]
+ E --> F["Return original positions 2 and 3"]
+ F --> G["A helpful-looking direction is not a discard proof"]

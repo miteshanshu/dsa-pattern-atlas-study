@@ -1,0 +1,6 @@
+flowchart TD
+ A["Lower half: sorted map of counts"] --> B
+ B["Upper half: sorted map of counts"] --> C
+ C["Add and remove by key, exactly"] --> D
+ D["Move one value across the edge"] --> E
+ E["Read the median at the edge"]

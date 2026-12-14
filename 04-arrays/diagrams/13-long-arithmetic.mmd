@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input ints: 2147483647, 1"] --> B["Long prefixes: 0, 2147483647, 2147483648"]
+ B --> C["Target 2147483648; needed earlier zero"]
+ C --> D["One valid full range; int sum would wrap"]
+ D --> E["All zeros length 65536: count 2147516416"]
+ E --> F["Count also needs long; int wrappers convert exactly"]

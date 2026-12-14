@@ -1,0 +1,5 @@
+flowchart TD
+  A[Add the new value] --> B[Mark the leaving value as delayed]
+  B --> C[Throw away delayed fronts]
+  C --> D[Balance the two halves by their true sizes]
+  D --> E[Read the median]

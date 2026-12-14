@@ -1,0 +1,6 @@
+flowchart TD
+ A["Before r: left is the smallest valid start"] --> B
+ B["Add r: the sum cannot fall"] --> C
+ C["Shrink until the sum is at most b"] --> D
+ D["Valid starts are left up to r"] --> E
+ E["Added amount is r minus left plus one"]

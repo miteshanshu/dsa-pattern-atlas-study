@@ -1,0 +1,5 @@
+flowchart TD
+ A["Batch every update into two cells"] --> B
+ B["No reads until the batch ends"] --> C
+ C["One prefix walk rebuilds every value"] --> D
+ D["O(1) per update, O(n) once"]

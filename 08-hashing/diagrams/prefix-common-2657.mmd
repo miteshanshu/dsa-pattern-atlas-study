@@ -1,0 +1,6 @@
+flowchart TB
+ A["A:1,3,2,4<br/>B:3,1,2,4"] --> B["i 0:add 1 to A,3 to B<br/>common 0"]
+ B --> C["i 1:add 3 then 1<br/>both cross old prefixes<br/>common 2"]
+ C --> D["i 2:add 2 to A then B<br/>equal arrivals count once<br/>common 3"]
+ D --> E["i 3:add 4 to A then B<br/>common 4"]
+ E --> F["Output 0,2,3,4"]

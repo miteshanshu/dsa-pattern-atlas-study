@@ -1,0 +1,6 @@
+flowchart TD
+  A[Walk in order] --> B{Same as the previous value}
+  B -->|yes| C[The run grows]
+  B -->|no| D[Close the run and start a new one]
+  C --> E[Keep the best count and its values]
+  D --> E

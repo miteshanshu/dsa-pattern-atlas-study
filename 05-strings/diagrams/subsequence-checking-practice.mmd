@@ -1,0 +1,6 @@
+flowchart TD
+ A["392: one fixed candidate"] --> B["Two forward frontiers"]
+ B --> C["792: known batch of words"]
+ C --> D["Wait by next letter; freeze each generation"]
+ D --> E["Duplicates count separately"]
+ E --> F["Local examples passed; no online acceptance claim"]

@@ -1,0 +1,8 @@
+flowchart TD
+ A["Binary nonnegative values"] --> B["At most goal"]
+ A --> C["At most goal-1"]
+ B --> D["Count every valid suffix"]
+ C --> D
+ D --> E["Subtract for exact sum"]
+ E --> F["goal zero keeps all-zero ranges"]
+ F --> G["Only negative limit returns zero immediately"]

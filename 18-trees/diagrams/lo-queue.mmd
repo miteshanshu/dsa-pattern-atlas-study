@@ -1,0 +1,5 @@
+flowchart TD
+  A[The queue holds one level's children] --> B[Its size is the width of the next level]
+  B --> C[Take exactly that many nodes]
+  C --> D[Push each node's children]
+  D --> E[Then the level is finished]

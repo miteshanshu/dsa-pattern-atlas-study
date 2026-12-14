@@ -1,0 +1,10 @@
+flowchart TD
+ A["Inspect one unknown item<br/>Choose exactly ONE case<br/>by comparison with pivot"]
+ A ~~~ B
+ B["CASE 1 ONLY: less than pivot<br/>swap with low<br/>advance low and mid"] --> C["Replacement was equal or self<br/>Finish this iteration"]
+ C ~~~ D
+ D["OR CASE 2 ONLY: equal to pivot<br/>advance mid only"] --> E["Equal interval grows by one<br/>Finish this iteration"]
+ E ~~~ F
+ F["OR CASE 3 ONLY: greater than pivot<br/>swap with high<br/>decrease high only"] --> G["Replacement is still unknown<br/>Leave mid for NEXT iteration"]
+ G ~~~ H
+ H["The boxes above are alternatives<br/>Never run all three on one item<br/>One unknown consumed per iteration<br/>Stop when mid > high"]

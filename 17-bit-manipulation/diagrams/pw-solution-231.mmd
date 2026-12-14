@@ -1,0 +1,7 @@
+flowchart TD
+  A[Value n] --> B{Positive}
+  B -->|no| C[False]
+  B -->|yes| D[n and n minus one]
+  D --> E{Zero}
+  E -->|yes| F[True]
+  E -->|no| C

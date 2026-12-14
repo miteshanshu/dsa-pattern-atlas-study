@@ -1,0 +1,5 @@
+flowchart TD
+ A["one child: e 13"] --> B["e 6, then 3, then 1"]
+ B --> C["e 0 returns 1"]
+ C --> D["unwind saved halves"]
+ D --> E["do not recompute each half twice"]

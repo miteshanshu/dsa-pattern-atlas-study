@@ -1,0 +1,5 @@
+flowchart TB
+ A["Sentinel ring orders count buckets"] --> B["count 1: key alpha<br/>count 3: key beta, key gamma"]
+ B --> C["inc alpha<br/>only adjacent count 2 is eligible"]
+ C --> D["Create bucket 2 if absent<br/>move alpha, unlink empty 1"]
+ D --> E["Minimum is first bucket's first key<br/>maximum is last bucket's first key"]

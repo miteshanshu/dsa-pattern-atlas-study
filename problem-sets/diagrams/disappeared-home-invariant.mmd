@@ -1,0 +1,5 @@
+flowchart TD
+ A["Range checked before all writes<br/>Current value v has home v-1"] --> B["If home already holds v, advance<br/>Otherwise swap v into its home<br/>and recheck the incoming value"]
+ B --> C["Each successful swap fixes a new home<br/>No correct home is broken"]
+ C --> D["At most n swaps and n advances<br/>Equal residents cannot loop forever"]
+ D --> E["After placement finishes<br/>Mismatch at i means i+1 is absent"]

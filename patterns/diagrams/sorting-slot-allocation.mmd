@@ -1,0 +1,5 @@
+flowchart TD
+  A[Every job takes one slot and has a deadline] --> B[Sort the jobs by what they pay]
+  B[Sort the jobs by what they pay] --> C[Place each one in the latest free slot at or before its deadline]
+  C[Place each one in the latest free slot at or before its deadline] --> D[No free slot means the job is dropped]
+  D[No free slot means the job is dropped] --> E[A parent array jumps to the next free slot]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Used: 2, 8, 10<br/>capacity 7, size 3<br/>Insert block 4, 6 at gap 1"] --> B["Move old 10 from index 2 to 4<br/>Move old 8 from index 1 to 3<br/>Read high positions first"]
+ B --> C["Write external block at indices 1, 2<br/>Used: 2, 4, 6, 8, 10<br/>Return size 5"]
+ C --> D["Erase interval from 1 through 2<br/>Half-open bounds: from 1, to 3<br/>Move 8 and 10 left two slots"]
+ D --> E["Clear vacated indices 3, 4<br/>Used: 2, 8, 10<br/>Return size 3, capacity still 7"]
+ E --> F["Originally inactive indices 5, 6<br/>were never part of the sequence<br/>They remain untouched"]

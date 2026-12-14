@@ -1,0 +1,5 @@
+flowchart TD
+  A[Each subtree returns two numbers] --> B[Taken: this node is robbed]
+  B --> C[Skipped: this node is not robbed]
+  C --> D[Taken adds the children's skipped values]
+  D --> E[Skipped takes the better of each child]

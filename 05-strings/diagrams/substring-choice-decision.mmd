@@ -1,0 +1,6 @@
+flowchart TD
+ A[First ask whether a linear worst case is required] --> B[Use KMP for linear time and pattern sized memory]
+ B --> C[Use Z if prefix agreement at every position is useful]
+ C --> D[Without that bound direct comparison is the simplest baseline]
+ D --> E[Verified rolling hash is another low allocation option]
+ E --> F[Hash verification can still cost quadratic time]

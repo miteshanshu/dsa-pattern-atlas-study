@@ -1,0 +1,6 @@
+flowchart TD
+ A["Citations: 3, 0, 6, 1, 5; n is 5"] --> B["Cap at 5; counts: 1, 1, 0, 1, 0, 2"]
+ B --> C["Threshold 5: qualifying papers 2, too few"]
+ C --> D["Threshold 4: qualifying papers 2, too few"]
+ D --> E["Threshold 3: qualifying papers 3, feasible"]
+ E --> F["Return 3; larger thresholds already failed"]

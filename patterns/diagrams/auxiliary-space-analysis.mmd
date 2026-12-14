@@ -1,0 +1,4 @@
+flowchart TD
+ A["input 4,7,9 remains live"] --> B["allocate output of length 3"]
+ B --> C["write 4 at 2; 7 at 1; 9 at 0"]
+ C --> D["output 9,7,4; constant local<br/>state"]

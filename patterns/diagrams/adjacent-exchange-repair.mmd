@@ -1,0 +1,9 @@
+flowchart TD
+ A["2A 1B 2C 1D"] --> B["Swap 2A with 1B
+Equal keys never swap"]
+ B --> C["1B 2A 2C 1D"]
+ C --> D["Swap 2C with 1D"]
+ D --> E["1B 2A 1D 2C"]
+ E --> F["Next pass swaps 2A with 1D"]
+ F --> G["1B 1D 2A 2C
+Equal-key identity order kept"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Number n with no move: the player loses"] --> B
+ B["Try each divisor x with 0 < x < n"] --> C
+ C["Ask whether the other player loses at n - x"] --> D
+ D["Win if any such move exists"] --> E
+ E["Store the answer for n"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Map starts with prefix 0 seen once"] --> B
+ B["Add the next value to the prefix"] --> C
+ C["Look up prefix minus k, add its count"] --> D
+ D["Record the prefix, then go on"]

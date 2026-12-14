@@ -1,0 +1,6 @@
+flowchart TD
+ A["Range 1,2,3,4,5<br/>Right shift 2: split A=1,2,3 and B=4,5"] --> B["Reverse A only<br/>3,2,1,4,5"]
+ B --> C["Reverse B only<br/>3,2,1,5,4"]
+ C --> D["Reverse the whole range<br/>4,5,1,2,3"]
+ D --> E["Order inside both blocks is restored<br/>Outside range positions were never touched"]
+ style E fill:#e5f2ed,stroke:#347568

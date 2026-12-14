@@ -1,0 +1,6 @@
+flowchart TD
+ A["Validate every cost before shortcuts"] --> B["Nonnegative int values; long limits"]
+ B --> C["Original half-open result boundaries and actual sum"]
+ C --> D["Immutable records; detached unmodifiable trace"]
+ D --> E["Frame cap limits retained output, not validation or scan"]
+ E --> F["Constructor checks shape, not array provenance or optimality"]

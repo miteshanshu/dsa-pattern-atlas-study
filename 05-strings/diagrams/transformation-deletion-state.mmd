@@ -1,0 +1,9 @@
+flowchart TD
+ A["D i,j: deletion cost for two prefixes"] --> B["Empty prefix?
+Delete the other prefix"]
+ B --> C["Otherwise compare final units"]
+ C --> D["Equal: keep both
+Use previous diagonal"]
+ D --> E["Different: one plus minimum
+Delete left or delete right"]
+ E --> F["Fill shorter prefixes first"]

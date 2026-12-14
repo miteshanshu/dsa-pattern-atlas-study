@@ -1,0 +1,6 @@
+flowchart TD
+ A["D i,j asks about two prefixes"] --> B["Empty prefix gives zero"]
+ B --> C["Otherwise inspect last units"]
+ C --> D["Equal: diagonal plus one"]
+ D --> E["Unequal: best of above and left"]
+ E --> F["Store this prefix answer"]

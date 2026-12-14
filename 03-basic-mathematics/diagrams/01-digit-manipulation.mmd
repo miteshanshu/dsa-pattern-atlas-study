@@ -1,0 +1,5 @@
+flowchart TD
+ A["same input: -1200"] --> B["signed remainders<br/>0, 0, -2, -1"]
+ B --> C["extraction stores magnitudes<br/>0, 0, 2, 1"]
+ C --> D["reversal instead appends<br/>0, 0, -2, -21"]
+ D --> E["array keeps digit positions<br/>numeric answer is -21"]

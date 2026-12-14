@@ -1,0 +1,7 @@
+flowchart TD
+ A["A cell holds the next letter"] --> B["Mark it"]
+ B --> C["Try four neighbours"]
+ C --> D["Recurse on a match"]
+ D --> E["Clear the mark"]
+ E --> F["Try the next neighbour"]
+ F --> G["No neighbour left, return"]

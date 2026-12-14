@@ -1,0 +1,8 @@
+flowchart TD
+    A[One source] --> B{Which waits first?}
+    B -->|oldest| C[Breadth first]
+    B -->|newest| D[Depth first]
+    B -->|cheapest| E[Dijkstra]
+    C --> F[Shortest steps]
+    D --> G[Reachability]
+    E --> H[Shortest weight]

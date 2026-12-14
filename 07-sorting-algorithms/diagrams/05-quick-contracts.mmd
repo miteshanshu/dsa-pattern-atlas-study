@@ -1,0 +1,10 @@
+flowchart TD
+ N0["Alternative partition contracts"]
+ N1["Lomuto final index: exclude that index"]
+ N2["Hoare boundary: retain both boundary sides"]
+ N3["Three-way equal band: exclude the band"]
+ N4["Derive recursion from that specific contract"]
+ N0 --- N1
+ N1 --- N2
+ N2 --- N3
+ N3 --- N4

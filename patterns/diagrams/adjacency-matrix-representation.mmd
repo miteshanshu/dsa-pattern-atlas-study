@@ -1,0 +1,9 @@
+flowchart TD
+A["Clue: many pair questions over one graph"] --> B["Table of n rows and n columns"]
+B --> C["Cell a,b: is there an edge a to b"]
+C --> D{"Undirected?"}
+D -->|"yes"| E["Fill both cells, table symmetric"]
+D -->|"no"| F["Fill one cell"]
+B --> G["Lookup costs one cell"]
+B --> H["Walk costs one row"]
+B --> I["Space costs n squared"]

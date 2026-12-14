@@ -1,0 +1,12 @@
+flowchart TD
+    N0["Call promises index or absence"]
+    N1["Check empty before array access"]
+    N2["Compare only a live midpoint"]
+    N3["Discard side proved impossible"]
+    N4["Exclude tested midpoint"]
+    N5["Return child result unchanged"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5

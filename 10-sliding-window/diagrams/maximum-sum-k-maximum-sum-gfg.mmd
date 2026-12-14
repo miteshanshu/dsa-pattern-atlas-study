@@ -1,0 +1,9 @@
+flowchart TD
+ A[Build first full sum in long] --> B[Keep best long sum]
+ B --> C[Expire old and add new]
+ C --> D[Compare full candidate]
+ D --> E{More candidates?}
+ E -- Yes --> C
+ E -- No --> F{Best fits int?}
+ F -- Yes --> G[Return exact int]
+ F -- No --> H[Throw instead of wrap]

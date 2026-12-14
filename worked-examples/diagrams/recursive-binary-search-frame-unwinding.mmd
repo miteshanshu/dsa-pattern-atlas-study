@@ -1,0 +1,14 @@
+flowchart TD
+    N0["Frame one owns indices 1 through 5"]
+    N1["Middle index 3 holds zero"]
+    N2["Target four: call indices 4 through 5"]
+    N3["Middle index 4 holds five"]
+    N4["Call empty interval 4 through 3"]
+    N5["Empty call returns minus one"]
+    N6["Every waiting caller forwards minus one"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6

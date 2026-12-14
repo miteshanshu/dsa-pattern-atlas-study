@@ -1,0 +1,8 @@
+graph TD
+    A[Rotated sorted array] --> B[Two sorted runs, one seam]
+    B --> C[Compare the midpoint with the left end]
+    C --> D{Left half sorted?}
+    D -->|yes| E[Use its range to decide]
+    D -->|no| F[The right half is sorted]
+    G[Repeats at both ends] --> H[Trim one from each end]
+    H --> C

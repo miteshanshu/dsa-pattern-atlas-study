@@ -1,0 +1,6 @@
+flowchart TD
+ A[Key 1,32: hash 0] --> C[Same hash route]
+ B[Key 2,1: hash 0] --> C
+ C --> D[Compare full pair equality]
+ D --> E[Keep two entries]
+ E --> F[Fresh key 2,1 retrieves second]

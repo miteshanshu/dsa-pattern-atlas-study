@@ -1,0 +1,7 @@
+flowchart TD
+ A["Build prefix zero and nondecreasing totals"] --> B
+ B["For each start, lo is start plus one"] --> C
+ C["Compare prefix mid minus prefix start"] --> D
+ D["Passing moves hi to mid"] --> E
+ E["Failing moves lo past mid"] --> F
+ F["Check final difference before recording range"]

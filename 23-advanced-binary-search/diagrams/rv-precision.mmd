@@ -1,0 +1,9 @@
+graph TD
+    A[A real answer is never hit exactly] --> B[Stop when the interval is narrower than an error]
+    A --> C[Stop after a fixed number of halvings]
+    B --> D{Range wider than the error?}
+    D -->|yes| E[Halve again]
+    D -->|no| F[Report the passing end]
+    C --> G[Count the halvings]
+    G --> H[Report the passing end]
+    B --> I[Error below the arithmetic never ends]

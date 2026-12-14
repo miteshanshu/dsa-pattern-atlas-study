@@ -1,0 +1,7 @@
+flowchart TD
+  A[The values are already in order] --> B[Take the middle of the range]
+  B --> C[Make it the node]
+  C --> D[Recurse on the left half]
+  C --> E[Recurse on the right half]
+  D --> F[Both halves differ by at most one]
+  E --> F

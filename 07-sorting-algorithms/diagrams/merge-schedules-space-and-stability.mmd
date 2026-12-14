@@ -1,0 +1,10 @@
+flowchart TD
+    N0["Array top-down: linear buffer plus log stack"]
+    N1["Array bottom-up: linear buffer, no recursion"]
+    N2["Adaptive ordered boundary: skip merge writes"]
+    N3["Linked bottom-up: relink using fixed pointers"]
+    N4["Full retained trace: quadratic snapshot output"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4

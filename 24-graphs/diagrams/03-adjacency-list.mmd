@@ -1,0 +1,9 @@
+flowchart TD
+    A[Graph of n vertices] --> B[One list per vertex]
+    B --> C{Directed?}
+    C -->|no| D[Two entries, one each way]
+    C -->|yes| E[One entry at the tail]
+    D --> F[Both lists agree]
+    E --> G[List and column differ]
+    B --> H[Walk reads one list]
+    B --> I[Lookup scans one list]

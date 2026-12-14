@@ -1,0 +1,6 @@
+flowchart TD
+ A[Add right a b or c] --> B[Update positive count slots]
+ B --> C[Shrink while all three present]
+ C --> D[Retained suffix now misses a type]
+ D --> E[Every earlier start is valid]
+ E --> F[Add left to total]

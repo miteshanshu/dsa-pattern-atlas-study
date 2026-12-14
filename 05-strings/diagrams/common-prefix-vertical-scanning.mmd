@@ -1,0 +1,7 @@
+flowchart TD
+ A["Validate every word"] --> B["Choose column c"]
+ B --> C["Check word lengths before reading c"]
+ C --> D{"All words contain the same unit?"}
+ D -->|yes| E["Accept c and advance"]
+ E --> B
+ D -->|no| F["Return first prefix ending before c"]

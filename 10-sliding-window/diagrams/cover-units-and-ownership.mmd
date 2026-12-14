@@ -1,0 +1,7 @@
+flowchart TD
+ A[Immutable Java String] --> B[Decode code points]
+ B --> C[Record UTF16 boundary offsets]
+ C --> D[Minimize number of code points]
+ D --> E[Return immutable Range with both units]
+ E --> F[Slice once using UTF16 offsets]
+ F --> G[No grapheme or normalization promise]

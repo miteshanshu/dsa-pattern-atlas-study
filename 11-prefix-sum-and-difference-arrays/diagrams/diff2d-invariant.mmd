@@ -1,0 +1,6 @@
+flowchart TD
+ A["Start corners add delta"] --> B
+ B["Stop corners subtract it"] --> C
+ C["Prefix at (r, c) counts covering updates"] --> D
+ D["Outside cells cancel to zero"] --> E
+ E["value(r, c) is exact"]

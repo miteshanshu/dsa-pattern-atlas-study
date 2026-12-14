@@ -1,0 +1,5 @@
+flowchart TD
+  A[Walk down from the root] --> B[Each subtree reports what it found]
+  B --> C[The first node with both sides found is the answer]
+  C --> D[Or map every parent and walk up]
+  D --> E[The first shared value is the answer]

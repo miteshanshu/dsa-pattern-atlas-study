@@ -1,0 +1,9 @@
+flowchart TD
+    A[Sorted copy of the values] --> B[2563: window from a floor to a ceiling]
+    B --> C[Lower bound for the floor]
+    B --> D[Upper bound for the ceiling]
+    C --> E[Partners that fit]
+    D --> E
+    F[Prices sorted once] --> G[2070: running maximum of beauty]
+    G --> H[Last price at or below the query]
+    H --> I[Best beauty that fits]

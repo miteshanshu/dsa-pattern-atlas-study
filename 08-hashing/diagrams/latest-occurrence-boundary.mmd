@@ -1,0 +1,6 @@
+flowchart TB
+ A["Read incoming token<br/>find old position p"]
+ A --> B["Candidate lower bound<br/>p plus 1 if p exists"]
+ B --> C["New left is maximum of<br/>old left and lower bound"]
+ C --> D["Stale history cannot<br/>move left backwards"]
+ D --> E["Record current position<br/>compare valid suffix length"]

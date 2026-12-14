@@ -1,0 +1,14 @@
+flowchart TD
+    N0["Selected sorted range"]
+    N1["Closed helper: low and high"]
+    N2["Empty interval? Return minus one"]
+    N3["Otherwise probe safe middle"]
+    N4["Equal? Return original index"]
+    N5["Otherwise return one smaller child"]
+    N6["Parent returns child answer"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6

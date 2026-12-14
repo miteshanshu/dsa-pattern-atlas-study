@@ -1,0 +1,7 @@
+flowchart TD
+ A["Which result does the task require?"] --> B["Any matching index: ordinary search"]
+ B --> C["Two endpoints: saved equality searches"]
+ C --> D["Equal interval: lower and upper boundaries"]
+ D --> E["Every index: include output length cost"]
+ E --> F["Unsorted original positions: scan"]
+ F --> G["Unsorted sorted-positions query: count or sort"]

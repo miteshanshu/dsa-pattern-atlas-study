@@ -1,0 +1,7 @@
+graph TD
+    A[Two ends] --> B[Floor: the longest board]
+    B --> C[Ceiling: the whole row]
+    C --> D[Middle: low plus half the gap]
+    D --> E[Keep the last one that passes]
+    E --> F[Sentinel one step below]
+    F --> G[The smallest feasible time]

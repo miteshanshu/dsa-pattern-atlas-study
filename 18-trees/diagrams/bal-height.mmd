@@ -1,0 +1,5 @@
+flowchart TD
+  A[Ask the left subtree for its height] --> B[Ask the right subtree for its height]
+  B --> C[If either is negative, pass the sentinel up]
+  C --> D[If the two differ by more than one, pass the sentinel up]
+  D --> E[Otherwise return one plus the larger]

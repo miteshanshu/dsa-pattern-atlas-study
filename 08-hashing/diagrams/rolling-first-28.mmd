@@ -1,0 +1,7 @@
+flowchart TD
+ A["At current start"] --> B{"Window hash equals target?"}
+ B -->|No| E["Roll if another window exists"]
+ B -->|Yes| C["Compare actual units"]
+ C --> D{"All units equal?"}
+ D -->|Yes| F["Return earliest start"]
+ D -->|No| E

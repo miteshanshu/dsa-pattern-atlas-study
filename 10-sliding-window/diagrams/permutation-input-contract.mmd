@@ -1,0 +1,7 @@
+flowchart TD
+ N0["Pattern first, text second"] --> N1
+ N1["Reject null or an empty pattern"] --> N2
+ N2["Read every symbol of both inputs"] --> N3
+ N3["Reject any symbol outside lowercase a-z"] --> N4
+ N4["Only then search full-width candidates"] --> N5
+ N5["Return original start, or -1 when absent"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Each rectangle touches four cells of diff"] --> B
+ B["Two corners add, two corners subtract"] --> C
+ C["After all updates: one 2D prefix walk"] --> D
+ D["cell(r,c) = sum of marks above and left"] --> E
+ E["Many updates, one rebuild"]

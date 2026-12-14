@@ -1,0 +1,7 @@
+flowchart TD
+ A["source abcde and goal cdeab"] --> B{"Equal lengths?"}
+ B -->|No| C["Not a rotation"]
+ B -->|Yes| D["Doubled source abcdeabcde"]
+ D --> E["Find a length five window"]
+ E --> F["Start two gives cdeab"]
+ F --> G["Two left shifts produce the goal"]

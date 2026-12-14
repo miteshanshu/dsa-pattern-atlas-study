@@ -1,0 +1,4 @@
+flowchart TD
+  A[Count the tasks] --> B[Max heap of the remaining counts]
+  B[Max heap of the remaining counts] --> C[Queue the task just run]
+  C[Queue the task just run] --> D[Idle only when the queue blocks all]

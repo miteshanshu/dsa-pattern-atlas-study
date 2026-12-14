@@ -1,0 +1,6 @@
+flowchart TD
+  A[The node's value must stay between its sides] --> B[Its successor is the next larger value]
+  B --> C[Which has no left child]
+  C --> D[So it leaves cleanly]
+  D --> E[The predecessor is the mirror case]
+  E --> F[Either keeps the order]

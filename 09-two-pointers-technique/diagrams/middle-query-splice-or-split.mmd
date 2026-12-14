@@ -1,0 +1,6 @@
+flowchart TD
+ A["Choose ONE operation"] --> B["Query<br/>return borrowed node<br/>write no links"]
+ A --> C["OR delete upper<br/>save predecessor<br/>splice and detach"]
+ A --> D["OR split after lower<br/>save right head<br/>cut edge, prove shrink"]
+ B ~~~ C
+ C ~~~ D

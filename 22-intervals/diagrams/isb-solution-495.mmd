@@ -1,0 +1,5 @@
+flowchart TD
+    A[Walk the attack times in order] --> B[Each attack covers its own duration]
+    B[Each attack covers its own duration] --> C[The next attack cuts it short]
+    C[The next attack cuts it short] --> D[Add the smaller of the two]
+    D[Add the smaller of the two] --> E[The last attack adds all of it]

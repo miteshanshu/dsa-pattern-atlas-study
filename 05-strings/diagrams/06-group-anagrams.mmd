@@ -1,0 +1,6 @@
+flowchart TD
+ A["Read eat, tea, tan, ate"] --> B["Build one canonical key per word"]
+ B --> C["aet bucket receives eat, tea, ate"]
+ B --> D["ant bucket receives tan"]
+ C --> E["Return original words, not keys"]
+ D --> E

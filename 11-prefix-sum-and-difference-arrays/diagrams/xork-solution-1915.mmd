@@ -1,0 +1,5 @@
+flowchart TD
+ A["mask ^= bit of the letter"] --> B
+ B["Same earlier mask: all counts even"] --> C
+ C["Mask ^ one bit: exactly one odd"] --> D
+ D["Add both counts, then record mask"]

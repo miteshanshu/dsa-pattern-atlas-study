@@ -1,0 +1,6 @@
+flowchart TD
+ A["Claim: go(n, acc) = acc + sum to n"] --> B
+ B["Base: n is 0, return acc"] --> C
+ C["Step: go(n-1, acc+n)"] --> D
+ D["Induction on n"] --> E
+ E["Start with acc = 0"]

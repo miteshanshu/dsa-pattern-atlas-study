@@ -1,0 +1,5 @@
+flowchart TD
+ A["Each value waits for a greater one"]
+ A --> B["The stack keeps the waiters"]
+ B --> C["A greater value answers the top"]
+ C --> D["The rest stay waiting"]

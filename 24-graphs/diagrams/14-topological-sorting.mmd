@@ -1,0 +1,5 @@
+flowchart TD
+    A["A graph with edges"] --> B["Kahn: take what nothing waits on"]
+    A --> C["Postorder: finish, then reverse"]
+    B --> D["An order, or nothing on a cycle"]
+    C --> D

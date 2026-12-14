@@ -1,0 +1,10 @@
+flowchart TD
+ A["Fix first and second occurrence"] --> B["left = second+1; right = n-1"]
+ B --> C{"Complete sum < target?"}
+ C -->|yes| D["Credit right-left partners for this left"]
+ D --> E["Advance left"]
+ C -->|no| F["Retire right; its entire column fails"]
+ E --> G{"left < right?"}
+ F --> G
+ G -->|yes| C
+ G -->|no| H["Reset suffix for next anchor pair"]

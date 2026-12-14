@@ -1,0 +1,5 @@
+flowchart TD
+  A[Pop the most frequent task] --> B[Run it this interval]
+  B[Run it this interval] --> C[Queue it until its cooldown ends]
+  C[Queue it until its cooldown ends] --> D[Release it when that interval comes]
+  D[Release it when that interval comes] --> E[Idle only when nothing is allowed]

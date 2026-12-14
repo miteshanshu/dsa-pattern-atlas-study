@@ -1,0 +1,8 @@
+flowchart TD
+    A[Graph: vertices and edges] --> B[Vertex: a labelled thing]
+    A --> C[Edge: a pair of vertices]
+    C --> D{Directed?}
+    D -->|no| E[Walked either way]
+    D -->|yes| F[Leaves one end, enters the other]
+    E --> G[One degree per vertex]
+    F --> H[Out degree and in degree]

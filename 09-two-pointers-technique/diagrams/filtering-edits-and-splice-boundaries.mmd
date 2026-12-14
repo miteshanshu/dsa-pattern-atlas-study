@@ -1,0 +1,8 @@
+flowchart TD
+ A["Fixed predicate excludes punctuation"] --> B["Filtered mirror scan"]
+ B ~~~ C["One retained deletion allowed"]
+ C --> D["First mismatch: test two exact middles"]
+ D ~~~ E["One cut joins two equal-length sources"]
+ E --> F["Cross shell then one whole-source middle"]
+ F ~~~ G["Need retained random access later"]
+ G --> H["Store retained original positions"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["At index i<br/>Only earlier legal indices active"] --> B["Floor-divide value by valueDiff+1"]
+ B --> C["Check same cell<br/>Return true if occupied"]
+ C -->|No match| D["Otherwise inspect neighbor cells<br/>Check actual long differences"]
+ D --> E["If no pair, insert current<br/>Then evict i-indexDiff"]
+ E --> F["Next iteration has exact legal window<br/>No local sorting"]

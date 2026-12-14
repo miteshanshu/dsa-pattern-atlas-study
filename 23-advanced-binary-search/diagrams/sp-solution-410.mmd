@@ -1,0 +1,8 @@
+graph TD
+    A[The limit to test] --> B[Count the pieces in order]
+    B --> C[Compare with the pieces allowed]
+    C --> D{Within the budget?}
+    D -->|yes| E[Search below]
+    D -->|no| F[Search above]
+    E --> G[The smallest limit]
+    F --> G

@@ -1,0 +1,5 @@
+flowchart TD
+    A[Take the later start] --> B[Take the earlier end]
+    B --> C[Later start not past earlier end]
+    C --> D[They share a point]
+    D --> E[Floor the shared length at zero]

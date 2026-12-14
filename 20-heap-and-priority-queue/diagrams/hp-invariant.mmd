@@ -1,0 +1,5 @@
+flowchart TD
+  A[Compare each index with its parent] --> B[A parent larger than its child breaks the rule]
+  B --> C[The first such index names the break]
+  C --> D[Siblings are never compared]
+  D --> E[So a heap is weaker than sorted order]

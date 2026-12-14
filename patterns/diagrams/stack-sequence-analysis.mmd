@@ -1,0 +1,5 @@
+flowchart TD
+ A["incoming top: 20,10"] --> B["transfer only if outgoing empty"]
+ B --> C["outgoing top: 10,20"]
+ C --> D["add 30 to incoming; keep<br/>outgoing order"]
+ D --> E["remove 10,20; then transfer 30"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input digits 2, 1, 3, 1, 2, 3<br/>Start with empty parity at boundary 0"] --> B["At boundary 4, odd digits are 2 and 3<br/>Earlier state 2 was at boundary 1"]
+ B --> C["One-bit difference gives length 3<br/>Substring 1, 3, 1 can be rearranged"]
+ C --> D["At boundary 5, only digit 3 is odd<br/>Empty earlier state gives length 5"]
+ D --> E["At boundary 6, all counts are even<br/>Equal empty mask gives full length 6"]

@@ -1,0 +1,6 @@
+flowchart TD
+  A[The walk in order returns sorted values] --> B[So position k is the kth value]
+  B --> C[Push the left edge onto a stack]
+  C --> D[Pop one value and count it]
+  D --> E[Stop when the count reaches k]
+  E --> F[The rest of the tree is never read]

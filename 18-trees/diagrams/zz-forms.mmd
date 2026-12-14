@@ -1,0 +1,5 @@
+flowchart TD
+  A[The queue form reads a level then flips it] --> B[The depth form builds each level in place]
+  B --> C[Odd levels take their values at the front]
+  C --> D[So no level is ever reversed]
+  D --> E[Both give the same lists]

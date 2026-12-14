@@ -1,0 +1,10 @@
+graph TD
+    A[Books, students allowed] --> B[Floor: largest book]
+    A --> C[Ceiling: total pages]
+    B --> D[Search the middle]
+    C --> D
+    D --> E{Count at most allowed?}
+    E -->|yes| F[Move the ceiling down]
+    E -->|no| G[Move the floor up]
+    F --> H[Floor meets ceiling]
+    G --> H

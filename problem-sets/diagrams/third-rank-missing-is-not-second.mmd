@@ -1,0 +1,7 @@
+flowchart TD
+ A["Input: 5, 5, 4<br/>Seed first 5<br/>Other ranks absent"] --> B["Read equal 5<br/>No new distinct rank<br/>State stays 5, absent, absent"]
+ B --> C["Read 4<br/>State becomes 5, 4, absent"]
+ C --> D["Wrong fallback: return 4<br/>The statement asks for maximum<br/>when third rank is absent"]
+ D -. "Correct finalization" .-> E["Return first: 5<br/>Presence is separate from payload<br/>MIN_VALUE may be a real third"]
+ style D fill:#fce9e7,stroke:#ca382f
+ style E fill:#e5f2ed,stroke:#347568

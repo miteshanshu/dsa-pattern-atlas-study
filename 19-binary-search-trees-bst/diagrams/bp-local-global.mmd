@@ -1,0 +1,6 @@
+flowchart TD
+  A[A node compares its two children] --> B[Every level can pass]
+  B --> C[A value deep below is missed]
+  C --> D[Ten at the root, six below]
+  D --> E[Six is on the wrong side]
+  E --> F[The interval from the root catches it]

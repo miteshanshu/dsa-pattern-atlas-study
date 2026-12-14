@@ -1,0 +1,6 @@
+flowchart TD
+ A["right 2: queue positions 1, 2"] --> B["Window 0 to 2 answers position 1"]
+ B --> C["right 3: left 1 keeps position 1"]
+ C --> D["right 4: left 2 expires position 1"]
+ D --> E["Queue front 2 now answers -9"]
+ E --> F["right 5: expire 2, append 5, answer -3"]

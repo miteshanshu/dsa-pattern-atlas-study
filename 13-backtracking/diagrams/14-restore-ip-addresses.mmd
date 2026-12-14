@@ -1,0 +1,6 @@
+flowchart TD
+ A["A text of digits and a start"] --> B["Try a piece of one to three digits"]
+ B --> C["Refused: a leading zero or over 255"]
+ C --> D["Accepted: place it and recurse"]
+ D --> E["Four pieces and no digits left: record"]
+ E --> F["Digits cannot fill the open slots: prune"]

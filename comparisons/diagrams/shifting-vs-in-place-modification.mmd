@@ -1,0 +1,6 @@
+flowchart TD
+ A["Required sequence<br/>Insert block 4,6 into 2,8,10<br/>at gap 1"] --> B["Fresh copy<br/>New five-slot result: 2,4,6,8,10<br/>Old three-slot input stays unchanged"]
+ B --> C["Different storage contract<br/>Spare-capacity same-object edit<br/>Used prefix becomes 2,4,6,8,10"]
+ C --> D["Both preserve sequence order<br/>Both move the old suffix<br/>Only one writes caller storage"]
+ D --> E["Another same-object algorithm<br/>Sorted compaction keeps run representatives<br/>It need not shift a whole suffix per deletion"]
+ E --> F["Compare output and ownership first<br/>Then count movement, clearing,<br/>temporary slots and returned slots"]

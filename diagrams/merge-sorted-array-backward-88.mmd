@@ -1,0 +1,7 @@
+flowchart TD
+ A["Live runs: 1, 2, 3 and 2, 5, 6<br/>out=5"] --> B["Copy 6 to 5<br/>right moves left"]
+ B --> C["Copy 5 to 4<br/>right moves left"]
+ C --> D["Copy 3 to 3<br/>left moves left"]
+ D --> E["Equal 2 tails<br/>Copy second-run 2 to 2"]
+ E --> F["Second run empty<br/>First prefix already placed"]
+ F --> G["1, 2, 2, 3, 5, 6"]

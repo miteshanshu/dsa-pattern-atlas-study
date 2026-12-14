@@ -1,0 +1,7 @@
+flowchart TD
+ A["Corner ownership for a complete ring"] --> B["Top owns both upper corners"]
+ B --> C["Right starts below top-right; owns bottom-right"]
+ C --> D["Bottom starts left of bottom-right; owns bottom-left"]
+ D --> E["Left starts above bottom-left; stops below top-left"]
+ E --> F["Each side retires its bound immediately"]
+ F --> G["Updated guards skip a vanished opposite side"]

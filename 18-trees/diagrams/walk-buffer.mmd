@@ -1,0 +1,4 @@
+flowchart TD
+  A[Push the node before descending] --> B[Every child sees the same buffer]
+  B --> C[At a leaf the buffer is one path]
+  C --> D[Pop before returning]

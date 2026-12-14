@@ -1,0 +1,6 @@
+flowchart TD
+ A["Five nodes, one order"]
+ A --> B["Split: 10 moves, 7 writes"]
+ B --> C["Array: 10 moves, 5 writes"]
+ C --> D["Stack: 12 moves, 5 writes"]
+ D --> E["Only the split allocates nothing"]

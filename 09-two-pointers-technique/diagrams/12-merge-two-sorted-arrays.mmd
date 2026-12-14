@@ -1,0 +1,5 @@
+flowchart TD
+ A["While both suffixes remain<br/>Compare current heads"] --> B["Emit smaller head<br/>Left wins equal keys"]
+ B --> D["Advance only its input<br/>Repeat while both remain"]
+ D --> E["After comparison loop<br/>Copy remaining suffix"]
+ E --> F["All occurrences emitted<br/>No unread head discarded"]

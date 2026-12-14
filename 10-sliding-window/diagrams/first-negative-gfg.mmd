@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input: -8, 2, 3, -6, 10; k 2"] --> B["Window -8, 2: position 0 gives -8"]
+ B --> C["Window 2, 3: position 0 expires, answer 0"]
+ C --> D["Window 3, -6: append position 3, answer -6"]
+ D --> E["Window -6, 10: keep position 3, answer -6"]

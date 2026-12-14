@@ -1,0 +1,7 @@
+flowchart TD
+ A["Need first strictly greater value"] --> B["Rejected prefix: values at most target"]
+ B --> C["Accepted suffix: values greater than target"]
+ C --> D["Prove no later return to rejected values"]
+ D --> E["Find transition with half-open search"]
+ E --> F["Translate boundary into requested output"]
+ F --> G["Count, insertion, predecessor or explicit wrap"]

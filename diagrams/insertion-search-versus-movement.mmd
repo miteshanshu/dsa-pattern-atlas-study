@@ -1,0 +1,6 @@
+flowchart TD
+ A["Few inversions or short range?<br/>Linear insertion can fit"] --> B["Expensive comparisons?<br/>Binary search finds the gap"]
+ B --> C["Binary search still leaves array shifts<br/>Worst movement stays quadratic"]
+ C --> D["Two sorted runs plus spare slots?<br/>Backward merge avoids repeated shifts"]
+ D --> E["Large stream asks only for counts?<br/>Frequency index avoids materialization"]
+ E --> F["General large unsorted input?<br/>Choose another sorting method"]

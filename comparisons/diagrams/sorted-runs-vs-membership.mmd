@@ -1,0 +1,5 @@
+flowchart TD
+ A["Sorted input; keep one per run<br/>Last retained value is sufficient<br/>Linear time; constant workspace"] -. "Different input promise" .-> B["Arbitrary input; keep first encounters<br/>Scan retained prefix for membership<br/>Quadratic worst time; constant state"]
+ B -. "Another membership representation" .-> C["Arbitrary input; hash seen values<br/>Expected linear under hash model<br/>Extra membership entries"]
+ C -. "Different output multiplicity" .-> D["Sorted input; keep at most two<br/>Run count or retained write minus 2<br/>Linear time; constant state"]
+ D -. "Different output selection" .-> E["Unique intersection of two inputs<br/>Consume first-input membership<br/>Scan second to choose order"]

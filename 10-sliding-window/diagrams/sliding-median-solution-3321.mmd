@@ -1,0 +1,6 @@
+flowchart TD
+ A["Pair: count, value, ordered together"] --> B
+ B["Top set holds the best x pairs"] --> C
+ C["Rest set holds the other pairs"] --> D
+ D["A count change: take pair out, put new pair in"] --> E
+ E["Refill top, then swap while rest beats top"]

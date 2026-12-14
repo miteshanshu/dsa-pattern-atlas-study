@@ -1,0 +1,5 @@
+flowchart TD
+    A[Sort the events by their end] --> B[Keep a prefix maximum of values]
+    B --> C[For each event find the last end before its start]
+    C --> D[Add its value to that prefix best]
+    D --> E[Take the largest of all of them]

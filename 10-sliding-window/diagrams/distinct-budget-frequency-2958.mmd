@@ -1,0 +1,6 @@
+flowchart TD
+ A["Before expansion every key fits its copy cap"] --> B
+ B["Only incoming key gains a copy"] --> C
+ C["Expire while incoming copies exceed K"] --> D
+ D["Other counts only decrease"] --> E
+ E["Retain longest valid suffix length"]

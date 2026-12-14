@@ -1,0 +1,6 @@
+flowchart TD
+ A["Before scan step<br/>write <= read"] --> B["0 through write<br/>Stable kept prefix"]
+ B --> C["write through read<br/>Consumed stale slots"]
+ C --> D["read through n<br/>Unread original values"]
+ D --> E["Save current nonzero<br/>Write only at or behind read"]
+ E --> F["After scan ends<br/>Fill complete zero suffix"]

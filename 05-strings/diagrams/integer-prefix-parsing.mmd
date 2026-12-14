@@ -1,0 +1,7 @@
+flowchart TD
+    A["Current position starts at zero"] --> B["Skip ASCII spaces only"]
+    B --> C["Read at most one optional sign"]
+    C --> D{"Next character is ASCII digit?"}
+    D -->|Yes| E["Check bound then append digit"]
+    E --> D
+    D -->|No or end| F["Return signed accumulated prefix"]

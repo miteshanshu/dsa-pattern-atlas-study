@@ -1,0 +1,6 @@
+flowchart TD
+ A["1634 has k = 4 digits"] --> B["precompute v^4<br/>for digit values 0 through 9"]
+ B --> C["digit 4: sum 256"]
+ C --> D["digit 3: sum 337"]
+ D --> E["digit 6: sum 1633"]
+ E --> F["digit 1: sum 1634<br/>equals original: true"]

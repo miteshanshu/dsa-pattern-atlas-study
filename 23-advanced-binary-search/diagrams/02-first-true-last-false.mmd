@@ -1,0 +1,7 @@
+flowchart TD
+ A["One boundary in a range"] --> B["Test one candidate"]
+ B --> C["False on one side, true on the other"]
+ C --> D["First true reads the boundary from above"]
+ D --> E["Last false reads it from below"]
+ E --> F["They differ by one"]
+ F --> G["Each side has its own sentinel"]

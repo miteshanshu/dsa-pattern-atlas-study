@@ -1,0 +1,8 @@
+flowchart TD
+ A[Initialize target multiplicities] --> B[Add source occurrence]
+ B --> C[Reduce needed only for a positive old balance]
+ C --> D{Needed equals zero}
+ D -->|Yes| E[Score shortest candidate before removing left]
+ E --> F[Positive new balance means coverage lost]
+ F --> D
+ D -->|No| B

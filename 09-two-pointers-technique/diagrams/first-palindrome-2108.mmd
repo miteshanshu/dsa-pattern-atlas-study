@@ -1,0 +1,6 @@
+flowchart TD
+ A["Array order: abc, car, ada, racecar, cool"] --> B["abc: a differs from c"]
+ B --> C["car: c differs from r"]
+ C --> D["ada: a matches a; one center remains"]
+ D --> E["Return original ada reference"]
+ E --> F["Do not inspect later words"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Same 5 distinct people<br/>Select 2 without replacement"] --> B["Question 1: captain and deputy<br/>AB and BA are different"]
+ B --> C["5 first choices, then 4<br/>P(5,2) = 20"]
+ C -->|"Contrast: change the question"| D["Question 2: a two-person committee<br/>AB and BA are the same"]
+ D --> E["Every committee has 2 orders<br/>C(5,2) = 20 / 2! = 10"]
+ E --> F["Need the actual people in each answer?<br/>A scalar count is not enumeration"]

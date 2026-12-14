@@ -1,0 +1,6 @@
+flowchart TD
+    A[Closed intervals share an end point] --> B[Sort by the right end]
+    B[Sort by the right end] --> C[Take the first interval's end]
+    C[Take the first interval's end] --> D[A point there stabs it]
+    D[A point there stabs it] --> E[Skip every interval that contains it]
+    E[Skip every interval that contains it] --> F[Place the next point at the next end]

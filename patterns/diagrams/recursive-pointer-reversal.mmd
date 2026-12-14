@@ -1,0 +1,7 @@
+flowchart TD
+ A["One frame per node"]
+ A --> B["The frame keeps its node"]
+ B --> C["Recurse on the rest"]
+ C --> D["Rewire on the way back"]
+ D --> E["Return the new head"]
+ E --> F["Depth is the length"]

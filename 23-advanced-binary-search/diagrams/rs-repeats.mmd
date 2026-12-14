@@ -1,0 +1,7 @@
+graph TD
+    A[Left end, midpoint and right end equal] --> B[Neither half is known sorted]
+    B --> C[Trim one value from each end]
+    C --> D[Interval still holds every candidate]
+    D --> E{Worst case?}
+    E -->|all equal| F[Linear, one trim per test]
+    E -->|distinct| G[Logarithmic as before]

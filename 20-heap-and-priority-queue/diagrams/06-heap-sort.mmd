@@ -1,0 +1,6 @@
+flowchart TD
+  A[Build a max heap over the whole array] --> B[The largest value is at the top]
+  B --> C[Swap it with the last value of the heap]
+  C --> D[That value is now in its final place]
+  D --> E[Repair the root over the shorter heap]
+  E --> F[Repeat until one value is left]

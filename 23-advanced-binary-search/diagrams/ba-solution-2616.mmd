@@ -1,0 +1,9 @@
+graph TD
+    A[A candidate gap] --> B[Sort the prices]
+    B --> C[Walk neighbouring pairs]
+    C --> D{Within the gap?}
+    D -->|yes| E[Take the pair, skip two]
+    D -->|no| F[Move one step]
+    E --> G[Count the pairs]
+    F --> G
+    G --> H{Enough pairs?}

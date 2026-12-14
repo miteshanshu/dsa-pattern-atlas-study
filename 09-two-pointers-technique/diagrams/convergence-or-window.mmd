@@ -1,0 +1,20 @@
+flowchart TD
+ subgraph S[Symmetry]
+ A[Exact destinations or equalities] --> B[Settle both endpoints]
+ end
+ subgraph P[Pair search]
+ C[Sorted values] --> D[Eliminate one candidate row or column]
+ end
+ subgraph CT[Container]
+ E[Nonnegative fixed heights] --> F[Retire a dominated wall]
+ end
+ subgraph R[Rain depth]
+ G[Known side maxima] --> H[Settle one contribution]
+ end
+ subgraph W[Sliding window]
+ I[Contiguous aggregate] --> J[Find a validity rule]
+ end
+ B ~~~ C
+ D ~~~ E
+ F ~~~ G
+ H ~~~ I

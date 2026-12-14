@@ -1,0 +1,6 @@
+flowchart TD
+ A["Read one chosen value"] --> B{"Key already seen?"}
+ B -->|no| C["Insert count one at end"]
+ B -->|yes| D["Replace old count with old plus one"]
+ C --> E["First-seen key order retained"]
+ D --> E

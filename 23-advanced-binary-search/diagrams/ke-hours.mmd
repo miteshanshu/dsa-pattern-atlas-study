@@ -1,0 +1,8 @@
+graph TD
+    A[A candidate rate] --> B[Take one pile]
+    B --> C[Ceiling of pile over rate]
+    C --> D[Add the hours]
+    D --> E{More piles?}
+    E -->|yes| B
+    E -->|no| F[Compare with the hours]
+    F --> G[A decision, not an estimate]

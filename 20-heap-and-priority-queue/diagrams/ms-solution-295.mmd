@@ -1,0 +1,5 @@
+flowchart TD
+  A[addNum pushes into the max heap] --> B[Cross over if it beats the other front]
+  B --> C[Balance the two counts]
+  C --> D[findMedian reads the front, or both fronts]
+  D --> E[No sorting is ever done again]

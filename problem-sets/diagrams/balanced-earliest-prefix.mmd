@@ -1,0 +1,7 @@
+flowchart TD
+ A["Binary 0, 1, 0; treat 0 as -1 and 1 as +1"] --> B["Boundary 0: balance 0, earliest 0"]
+ B --> C["Boundary 1: balance -1, store earliest 1"]
+ C --> D["Boundary 2: balance 0, earlier boundary 0"]
+ D --> E["Range 0 to 2 is balanced; length 2"]
+ E --> F["Boundary 3: balance -1, earlier boundary 1"]
+ F --> G["Range 1 to 3 also length 2; best remains 2"]

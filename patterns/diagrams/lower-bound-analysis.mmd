@@ -1,0 +1,6 @@
+flowchart TD
+ A["three inspected cells contain 0"] --> B["fourth cell is unread"]
+ B --> C["fourth = 0: target 1 absent"]
+ B --> D["fourth = 1: target 1 present"]
+ C --> E["same observations cannot decide<br/>both"]
+ D --> E

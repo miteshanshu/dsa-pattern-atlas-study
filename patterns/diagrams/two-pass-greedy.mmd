@@ -1,0 +1,5 @@
+flowchart TD
+  A[A constraint that looks one way only] --> B[One pass fixes the bounds it can see]
+  B[One pass fixes the bounds it can see] --> C[The other side needs its own pass]
+  C[The other side needs its own pass] --> D[Keep the larger of the two bounds]
+  D[Keep the larger of the two bounds] --> E[Both constraints hold and the total is fewest]

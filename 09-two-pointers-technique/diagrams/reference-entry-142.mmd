@@ -1,0 +1,4 @@
+flowchart TD
+ A["Confirmed collision D<br/>head A, entry B"] --> B["Reset ONE reference<br/>A / D"]
+ B --> C["Move both once<br/>B / B"]
+ C --> D["Return original B reference<br/>do not allocate a replacement"]

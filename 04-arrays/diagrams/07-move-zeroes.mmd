@@ -1,0 +1,8 @@
+flowchart TD
+ A["Selected range 0,4,0,2,7,0<br/>from=1, to=7 in a larger array"] --> B["read=1 sees 0<br/>write=1 stays<br/>No kept value yet"]
+ B --> C["read=2 sees 4<br/>Write slot 1, then write=2<br/>Kept prefix is 4"]
+ C --> D["read=3 sees 0<br/>write stays 2<br/>Unread values still safe"]
+ D --> E["read=4 sees 2<br/>Write slot 2, then write=3<br/>read=5 writes 7 at slot 3"]
+ E --> F["read reaches to=7<br/>Kept prefix 4,2,7<br/>Absolute boundary is 4"]
+ F --> G["Only now clear slots 4,5,6<br/>Result 4,2,7,0,0,0<br/>Outside sentinels 90 and 80 stay"]
+ style G fill:#e5f2ed,stroke:#347568

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Text A, smiling face, A<br/>UTF-16 length is 4"] --> B["Unit scan visits offsets<br/>0, 1, 2, 3"]
+ A --> C["Code-point scan visits offsets<br/>0, 1, 3"]
+ B --> D["Surrogate halves are separate units<br/>Count A twice"]
+ C --> E["Paired halves form one value<br/>Count smiling face once"]
+ D --> F["Choose the unit first<br/>Neither loop counts visible graphemes"]
+ E --> F

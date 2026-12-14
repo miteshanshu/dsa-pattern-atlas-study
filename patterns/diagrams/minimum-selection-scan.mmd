@@ -1,0 +1,13 @@
+flowchart TD
+ A["Prefix fixed
+Suffix starts at i"] --> B["minimum = i
+Candidate belongs to suffix"]
+ B --> C["Inspect next suffix value"]
+ C --> D{"Smaller than current candidate?"}
+ D -->|Yes| E["Remember its index"]
+ D -->|No| F["Keep candidate"]
+ E --> G{"Suffix exhausted?"}
+ F --> G
+ G -->|No| C
+ G -->|Yes| H["Candidate is suffix minimum
+Only now fix position i"]

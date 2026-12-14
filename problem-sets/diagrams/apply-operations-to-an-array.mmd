@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input 1,2,2,1,1,0<br/>Process original adjacent positions once"] --> B["i=0 compares 1 and 2<br/>No merge"]
+ B --> C["i=1 merges 2 and 2<br/>1,4,0,1,1,0"]
+ C --> D["i=2 sees 0 and 1<br/>No merge<br/>i=3 merges 1 and 1"]
+ D --> E["After all adjacent operations<br/>1,4,0,2,0,0"]
+ E --> F["Stable nonzero compaction<br/>1,4,2,0,0,0<br/>Never merge the compacted result again"]

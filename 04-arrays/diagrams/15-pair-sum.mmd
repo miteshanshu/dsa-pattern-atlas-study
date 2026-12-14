@@ -1,0 +1,6 @@
+flowchart TD
+ A["Pair sum: two distinct positions, not a contiguous range"] --> B["Already sorted with constant extra space?"]
+ B -->|"yes"| C["Compare the two ends; prove which endpoint is impossible"]
+ B -->|"no"| D["Unsorted original positions: query an earlier-value map"]
+ D --> E["Need sorted processing? Decorate each value with its original index"]
+ E --> F["Choose an output contract before choosing an implementation"]

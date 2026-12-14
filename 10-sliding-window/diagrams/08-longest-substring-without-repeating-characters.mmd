@@ -1,0 +1,6 @@
+flowchart TD
+ A[Read next token] --> B[Recover previous position]
+ B --> C[Left is maximum of old left and previous plus one]
+ C --> D[Repaired suffix is unique]
+ D --> E[Record only a strict length improvement]
+ E --> F[Keep earliest tied answer]

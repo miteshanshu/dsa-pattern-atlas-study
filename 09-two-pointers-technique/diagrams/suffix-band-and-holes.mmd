@@ -1,0 +1,11 @@
+flowchart TD
+ A[Choose by the shape of valid starts]
+ A --- B[Alternative 1: one suffix
+Nonnegative upper sum or positive integer product
+Use the first-valid boundary]
+ B ~~~ C[Alternative 2: exact band
+Nonnegative integer sum equality
+Subtract two at-most counts]
+ C ~~~ D[Alternative 3: holes or returning starts
+Signed sums or zero-product failures
+Do not use the one-boundary formula]

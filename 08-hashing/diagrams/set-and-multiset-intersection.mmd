@@ -1,0 +1,5 @@
+flowchart TB
+ A["Inputs<br/>A:4,4,4,9<br/>B:4,4,7"]
+ A ~~~ B["Alternative 1: set contract<br/>each common value once<br/>output 4"]
+ B ~~~ C["Alternative 2: multiset contract<br/>minimum count per value<br/>output 4,4"]
+ C ~~~ D["A pair join is different<br/>six pairs for value 4"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Running XOR covers values 0..j-1"] --> B
+ B["Fold one more value"] --> C
+ C["pre[r+1] ^ pre[l] = run XOR"] --> D
+ D["Equal halves mean run XOR 0"] --> E
+ E["Equal boundaries, count before record"]

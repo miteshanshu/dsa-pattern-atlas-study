@@ -1,0 +1,12 @@
+flowchart TB
+ A["Probe positive middle
+Compare middle with n / middle"]
+ B["If feasible, save middle
+Search larger candidates"]
+ C["If infeasible, discard middle
+Search smaller candidates"]
+ D["Repeat until range is empty
+Return last saved feasible value"]
+ A ~~~ B
+ B ~~~ C
+ C ~~~ D

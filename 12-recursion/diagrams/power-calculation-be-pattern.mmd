@@ -1,0 +1,6 @@
+flowchart TD
+ A["Exponent 0 returns 1 mod m"] --> B
+ B["Odd: take out one factor of x"] --> C
+ C["Even: square x, halve e"] --> D
+ D["Reduce after each product"] --> E
+ E["The digits of e drive the calls"]

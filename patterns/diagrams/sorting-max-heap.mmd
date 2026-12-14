@@ -1,0 +1,5 @@
+flowchart TD
+  A[Sort by the limit each item needs] --> B[Push what the limit now allows]
+  B[Push what the limit now allows] --> C[A max heap holds the best of them]
+  C[A max heap holds the best of them] --> D[Take the front and raise the limit]
+  D[Take the front and raise the limit] --> E[The sort makes the pushes one way]

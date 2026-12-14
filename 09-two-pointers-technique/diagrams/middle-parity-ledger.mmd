@@ -1,0 +1,5 @@
+flowchart TD
+ A["All payloads = 7<br/>indices distinguish objects"] --> B["Choose ONE trace"]
+ B --> C["LOWER<br/>(0,1) then (1,3)<br/>then (2,5)<br/>answer index 2"]
+ B --> D["OR UPPER<br/>(0,0) then (1,2)<br/>then (2,4), (3,null)<br/>answer index 3"]
+ C ~~~ D

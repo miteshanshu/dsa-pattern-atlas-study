@@ -1,0 +1,5 @@
+flowchart TD
+  A[Walk down pushing every node] --> B[When there is no left child, pop]
+  B --> C[Record the popped node]
+  C --> D[Then walk its right subtree]
+  D --> E[The stack holds the left spine]

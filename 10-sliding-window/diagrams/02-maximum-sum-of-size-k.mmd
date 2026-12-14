@@ -1,0 +1,7 @@
+flowchart TD
+ A[Positive fitting width gives full candidates] --> B[Build first k values and first witness]
+ B --> C[For each incoming position]
+ C --> D[Remove outgoing then add incoming]
+ D --> E[Observe next complete width k sum]
+ E --> F[Replace best only on strict improvement]
+ F --> G[After last candidate return earliest maximum]

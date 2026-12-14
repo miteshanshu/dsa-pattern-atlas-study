@@ -1,0 +1,6 @@
+flowchart TD
+ A["State: dice left and sum still needed"] --> B
+ B["No dice left: 1 only if the sum is 0"] --> C
+ C["Prune sums that cannot be reached"] --> D
+ D["Add the ways for each face 1 to k"] --> E
+ E["Store the sum modulo 10^9 + 7"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Read 1 as open, 0 as close"] --> B
+ B["Cut where the balance is 0"] --> C
+ C["Each part is 1, inside, 0"] --> D
+ D["Make each inside largest"] --> E
+ E["Sort the parts, largest first"] --> F
+ F["Join them"]

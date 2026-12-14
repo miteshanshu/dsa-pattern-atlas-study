@@ -1,0 +1,9 @@
+flowchart TD
+ N0["162 input: nonempty, unequal neighbours"] --> N1
+ N1["852 input: strict interior mountain"] --> N2
+ N2["Both standalone files trust official input"] --> N3
+ N3["Compare a[mid] with a[mid+1]"] --> N4
+ N4["Retain the side certified by its new boundary"] --> N5
+ N5["Return index in O(log n) time and O(1) space"] --> N6
+ N6["Local checked adapters scan the full domain"] --> N7
+ N7["Validation makes checked total O(n)"]

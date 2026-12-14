@@ -1,0 +1,5 @@
+flowchart TD
+  A[One event per endpoint] --> B[Sort the events by time]
+  B[Sort the events by time] --> C[Add every event at the same time]
+  C[Add every event at the same time] --> D[The sum covers the piece before it]
+  D[The sum covers the piece before it] --> E[Skip the pieces with no colour]

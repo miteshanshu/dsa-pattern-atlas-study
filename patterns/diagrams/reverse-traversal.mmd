@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original: 2, 9, 1<br/>Seed from original 1<br/>Last output becomes -1"] --> B["i = 1: save original value 9"]
+ B --> C["Write suffix maximum 1<br/>Array now: 2, 1, -1"]
+ C --> D["Correct update uses saved 9<br/>rightMaximum becomes 9"]
+ D --> E["i = 0 receives 9<br/>Correct result: 9, 1, -1"]
+ E -->|"Contrast an invalid update"| F["Reading overwritten 1 would lose original 9<br/>Next output would wrongly be 1"]

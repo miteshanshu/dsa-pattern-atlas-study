@@ -1,0 +1,6 @@
+flowchart TD
+ A["Claim: a stored answer is the answer of its state"] --> B
+ B["Answer depends only on the state"] --> C
+ C["Store only after computing"] --> D
+ D["So a later call may reuse it"] --> E
+ E["Calls: 1 + work of the solved states"]

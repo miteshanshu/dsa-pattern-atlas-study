@@ -1,0 +1,6 @@
+flowchart TD
+ A["Choose the compared sequence first"] --> B["Raw UTF-16 units: a supplementary value is two units"]
+ B --> C["Java decoded values: a surrogate pair is one value"]
+ C --> D["Printable ASCII filter: retain letters and digits, fold A to Z"]
+ D --> E["One deletion: raw units, remove zero or one position"]
+ E --> F["These contracts can disagree; none means normalized graphemes"]

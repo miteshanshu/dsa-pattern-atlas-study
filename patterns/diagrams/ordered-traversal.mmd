@@ -1,0 +1,6 @@
+flowchart TD
+  A[The rule orders every subtree] --> B[Descend one side per comparison]
+  B --> C[Or read the whole order once]
+  C --> D[A range prunes both sides]
+  D --> E[A merge walks two orders]
+  E --> F[The cost is the depth or the size]

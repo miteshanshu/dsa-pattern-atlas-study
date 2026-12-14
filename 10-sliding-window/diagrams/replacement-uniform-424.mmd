@@ -1,0 +1,6 @@
+flowchart TD
+ A[Add incoming occurrence] --> B[Recompute the exact live maximum]
+ B --> C[While deficit exceeds budget remove left]
+ C --> D[Recompute maximum after every removal]
+ D --> E[Stop only when exact deficit fits]
+ E --> F[Score the repaired width into saved best]

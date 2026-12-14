@@ -1,0 +1,8 @@
+flowchart TD
+ A["Count ranges<br/>Store each key frequency"]
+ B["Longest range<br/>Keep earliest boundary per key"]
+ C["Existence only<br/>Presence is enough"]
+ D["XOR has no numeric monotonicity<br/>No target-comparison shrinking rule"]
+ A ~~~ B
+ B ~~~ C
+ C ~~~ D

@@ -1,0 +1,5 @@
+flowchart TD
+ A{"Equal group sizes?"} -->|Yes| B["2035 count buckets, then pairs"]
+ A -->|No| C{"Exact later values?"}
+ C -->|Yes| D["2367 monotone targets"]
+ C -->|No| E["923 occurrence run counts"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Move n disks from source to target"] --> B
+ B["Move n - 1 to the spare peg"] --> C
+ C["Move disk n to the target"] --> D
+ D["Move n - 1 from the spare to the target"] --> E
+ E["The base case is 0 disks"]

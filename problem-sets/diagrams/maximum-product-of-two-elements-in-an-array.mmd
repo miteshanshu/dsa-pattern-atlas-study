@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input: 1, 5, 4, 5<br/>First two positions seed<br/>highest 5; second highest 1"] --> B["Read 4 at index 2<br/>highest 5; second highest 4"]
+ B --> C["Read 5 at index 3<br/>highest 5; second highest 5<br/>Equal values, different positions"]
+ C --> D["Choose indices 1 and 3<br/>Shift both values by one<br/>4 times 4 = 16"]
+ style D fill:#e5f2ed,stroke:#347568

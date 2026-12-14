@@ -1,0 +1,5 @@
+flowchart TD
+  A[The new value goes in the next free slot] --> B[The shape stays complete]
+  B --> C[The value walks up while its parent is larger]
+  C --> D[It stops at the root or at a parent no larger]
+  D --> E[One path up is repaired]

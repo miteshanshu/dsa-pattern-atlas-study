@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original row r, column c"] --> B["Swap only one triangle"]
+ B --> C["Transpose: row c, column r"]
+ C --> D["Reverse elements in each row"]
+ D --> E["Row c, column n-1-r"]
+ E --> F["Clockwise quarter turn"]

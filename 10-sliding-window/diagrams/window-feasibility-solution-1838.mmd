@@ -1,0 +1,5 @@
+flowchart TD
+ A["Sort a copy, build prefix sums"] --> B
+ B["Guess a group size L"] --> C
+ C["Window ending at r: raise L values to a at r"] --> D
+ D["Some r within k: yes, try larger"]

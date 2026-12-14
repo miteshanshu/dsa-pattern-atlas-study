@@ -1,0 +1,6 @@
+flowchart TD
+ A["2 5 9 / 4 8 13 / 7 11 16\nTarget 11; begin at top right"] --> B["0,2 is 9: discard row 0"]
+ B --> C["1,2 is 13: discard column 2"]
+ C --> D["1,1 is 8: discard row 1"]
+ D --> E["2,1 is 11: return match"]
+ E --> F["Each mismatch removes one side\nNever remove both without proof"]

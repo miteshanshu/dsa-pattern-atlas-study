@@ -1,0 +1,7 @@
+flowchart TD
+ A["At every loop test"] --> B["Before low: all 0"]
+ B --> C["From low to scan, excluded end<br/>all 1"]
+ C --> D["From scan through high<br/>not yet classified"]
+ D --> E["After high: all 2"]
+ E --> F["Each branch removes exactly<br/>one unknown item"]
+ F --> G["n unknown items become zero<br/>exactly n classifications"]

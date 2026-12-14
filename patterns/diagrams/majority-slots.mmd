@@ -1,0 +1,6 @@
+flowchart TD
+ A["Live slot 2 holds value 2; slot 1 is empty"] --> B["Next item is 2"]
+ B --> C["Correct: match live slot 2 before testing vacancies"]
+ C --> D["Increment balance 2; leave slot 1 empty"]
+ D --> E["Counterexample: filling empty slot 1 first would copy 2 there"]
+ E --> F["Both live slots would hold 2; distinctness proof fails"]

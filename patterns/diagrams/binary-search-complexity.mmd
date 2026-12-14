@@ -1,0 +1,6 @@
+flowchart TD
+ A["indices 0..4; middle 2 has 6"] --> B["target 9 is larger"]
+ B --> C["indices 3..4; middle 3 has 9"]
+ C --> D["return 3"]
+ C --> E["target 8 instead: high becomes 2"]
+ E --> F["empty interval; return -1"]

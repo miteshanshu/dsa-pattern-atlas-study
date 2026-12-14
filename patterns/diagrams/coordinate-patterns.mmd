@@ -1,0 +1,6 @@
+flowchart TD
+ A["Row r, column c"] --> B{"r equals c?"}
+ B -->|yes| C["Emit star"]
+ B -->|no| D["Emit dot"]
+ C --> E["After final column, emit newline"]
+ D --> E

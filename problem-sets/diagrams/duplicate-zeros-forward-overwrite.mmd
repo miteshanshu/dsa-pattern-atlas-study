@@ -1,0 +1,4 @@
+flowchart TD
+ A["Unsafe forward expansion<br/>Original: 0,1,2,3<br/>read 0 holds zero"] --> B["Write zero at output 0<br/>Then duplicate it at output 1<br/>Original 1 is destroyed"]
+ B --> C["Next source read is index 1<br/>It now looks like another zero<br/>The original sequence is lost"]
+ C --> D["Required prefix: 0,0,1,2<br/>Use a separate output<br/>or settle expanded positions backwards"]

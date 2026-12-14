@@ -1,0 +1,6 @@
+flowchart TD
+ A["Choose a pivot value inside the range"] --> B["Partition into less, equal and greater"]
+ B --> C["Equal band is finished"]
+ C --> D["Recurse only on the smaller side"]
+ D --> E["Loop on the larger side in the same frame"]
+ E --> F["Stop when each unfinished range has at most one value"]

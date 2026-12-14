@@ -1,0 +1,7 @@
+flowchart TD
+ A["Contiguous original range; width unknown"] --> B["State the cost domain and objective"]
+ B --> C["Upper budget: shrink while invalid, then record"]
+ C --> D["Lower target: record while valid, then shrink"]
+ D --> E["These are alternatives, not consecutive phases"]
+ E --> F["Prove discarded starts cannot help later"]
+ F --> G["Count total moves and each update cost"]

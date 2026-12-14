@@ -1,0 +1,6 @@
+flowchart TD
+ A["Words a, aa, empty, a; text a"] --> B["Empty word completes immediately"]
+ B --> C["Three states wait in a bucket"]
+ C --> D["Freeze generation size at 3"]
+ D --> E["Two a words finish; aa waits for another a"]
+ E --> F["Total complete is 3, not 4"]

@@ -1,0 +1,5 @@
+flowchart TD
+  A[Ask the left subtree for its depth] --> B[Ask the right subtree for its depth]
+  B --> C[The path through this node is the two added]
+  C --> D[Keep the best path seen so far]
+  D --> E[Return one plus the larger depth]

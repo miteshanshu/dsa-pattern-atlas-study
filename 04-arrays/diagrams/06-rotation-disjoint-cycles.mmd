@@ -1,0 +1,6 @@
+flowchart TD
+ A["Six positions, right shift 2<br/>Start with 0,1,2,3,4,5"] --> B["Cycle from 0: destinations 2,4,0<br/>Carry old 0, then old 2, then old 4"]
+ B --> C["After first cycle: 4,1,0,3,2,5<br/>Odd positions are still unfinished"]
+ C --> D["Cycle from 1: destinations 3,5,1<br/>Carry old 1, then old 3, then old 5"]
+ D --> E["Final: 4,5,0,1,2,3<br/>gcd of 6 and 2 is 2<br/>Two cycles of three placements"]
+ style C fill:#fff4df,stroke:#ad8239

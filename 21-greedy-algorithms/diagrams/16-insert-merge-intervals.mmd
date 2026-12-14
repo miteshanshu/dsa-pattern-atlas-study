@@ -1,0 +1,6 @@
+flowchart TD
+    A[Sort on the left end] --> B[Carry the current interval]
+    B --> C[Next starts at or before the end]
+    C --> D[Grow the end and carry on]
+    D --> E[Otherwise finish it and start again]
+    E --> F[The merged list]

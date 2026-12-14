@@ -1,0 +1,5 @@
+flowchart TD
+  A[Keep exactly k values in a max heap] --> B[The root is the largest kept value]
+  B --> C[A larger value is dropped at one comparison]
+  C --> D[A smaller value takes the root and walks down]
+  D --> E[At the end the root is the kth smallest]

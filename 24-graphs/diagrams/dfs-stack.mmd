@@ -1,0 +1,6 @@
+flowchart LR
+    A[Push the source] --> B[Pop a vertex]
+    B --> C[Read it]
+    C --> D[Push unmarked neighbours]
+    D --> E[Newest is read next]
+    E --> B

@@ -1,0 +1,10 @@
+flowchart TD
+ A["Values 1, -1, 5, -2, 3; target 3"] --> B["Start boundary 0: prefix 0 first seen here"]
+ B --> C["Boundary 1: prefix 1; need -2, absent"]
+ C --> D["Boundary 2: prefix 0; need -3, absent"]
+ D --> E["Keep prefix 0 at boundary 0, not boundary 2"]
+ E --> F["Boundary 3: prefix 5; need 2, absent"]
+ F --> G["Boundary 4: prefix 3; need 0 at boundary 0"]
+ G --> H["Range 0 to 4 has sum 3 and length 4"]
+ H --> I["Boundary 5: prefix 6; need 3 at boundary 4"]
+ I --> J["Length 1 does not beat length 4"]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input 2, 1, 1<br/>Original indices 0, 1, 2"] --> B["Sort indices by value, then index<br/>Stable rank order: 1, 2, 0"]
+ B --> C["Compare original index with rank<br/>Distances: 1, 1, 2"]
+ C --> D["k = 1 fails, k = 2 passes<br/>Checker uses a general sort"]
+ D --> E["Separate O(n log n) validation<br/>Not hidden inside the fast sorter"]

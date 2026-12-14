@@ -1,0 +1,6 @@
+flowchart TD
+ A["remaining = -1200"] --> B["remainder 0<br/>store 0; remaining -120"]
+ B --> C["remainder 0<br/>store 0; remaining -12"]
+ C --> D["remainder -2<br/>store 2; remaining -1"]
+ D --> E["remainder -1<br/>store 1; remaining 0"]
+ E --> F["output magnitude digits<br/>least first: 0, 0, 2, 1"]

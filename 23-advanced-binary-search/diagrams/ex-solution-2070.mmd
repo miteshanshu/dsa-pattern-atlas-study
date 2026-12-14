@@ -1,0 +1,9 @@
+flowchart TD
+    A[Items of price and beauty] --> B[Sort by price]
+    B --> C[Running maximum of beauty]
+    C --> D[Price table with the best beauty so far]
+    E[Query] --> F[Last price at or below the query]
+    D --> F
+    F --> G{Any price fits?}
+    G -->|yes| H[Best beauty at that price]
+    G -->|no| I[Nothing]

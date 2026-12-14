@@ -1,0 +1,12 @@
+flowchart TB
+ subgraph E["Easy 1876"]
+ a["Exactly 3 positions<br/>count every distinct triple"]
+ end
+ subgraph M["Medium 3"]
+ b["Longest duplicate-free range<br/>repair only when invalid"]
+ end
+ subgraph H["Hard 76"]
+ c["Shortest covering range<br/>shrink while valid"]
+ end
+ E ~~~ M
+ M ~~~ H

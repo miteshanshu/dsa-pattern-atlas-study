@@ -1,0 +1,10 @@
+flowchart TD
+ A[Which operations are allowed?] --> B[Insert delete replace, cost one]
+ A --> C[Delete only from either string]
+ A --> D[Adjacent swap is one operation]
+ B --> E[Levenshtein prefix DP]
+ C --> F[Deletion distance or LCS]
+ D --> G[Different recurrence and state assumptions]
+ E --> H{Need witness?}
+ H -->|yes| I[Retain full table]
+ H -->|no| J[Rolling row]

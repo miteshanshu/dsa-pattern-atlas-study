@@ -1,0 +1,7 @@
+flowchart TD
+ A["Original: 1, 2, 5, 2, 3"] --> B["Target 2: less = 1; equal = 2"]
+ B --> C["Sorted groups"]
+ C --> D["Smaller group: 1 item; index 0"]
+ D --> E["Equal group: 2 items; indices 1 and 2"]
+ E --> F["Larger group: 2 items; indices 3 and 4"]
+ F --> G["Emit 1, 2; input stays unchanged"]

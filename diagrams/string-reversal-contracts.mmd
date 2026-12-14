@@ -1,0 +1,7 @@
+flowchart TD
+ A["Must the caller array change?"] --> B["Yes: choose a unit contract"]
+ A --> C["No: construct a String result"]
+ B --> D["Need constant workspace?<br/>Use endpoint swaps"]
+ B --> E["Buffering allowed?<br/>Stack is an order model"]
+ C --> F["Code points preserve existing pairs<br/>but not grapheme clusters"]
+ F --> G["Malformed surrogates may re-pair<br/>double reversal can fail"]

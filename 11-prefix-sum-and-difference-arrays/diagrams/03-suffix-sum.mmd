@@ -1,0 +1,5 @@
+flowchart TD
+ A["Walk the array from the right"] --> B
+ B["suf[i] = a[i] + suf[i + 1]"] --> C
+ C["Any tail is one cell"] --> D
+ D["Any range: suf[l] minus suf[r + 1]"]

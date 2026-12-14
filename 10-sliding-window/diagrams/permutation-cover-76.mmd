@@ -1,0 +1,8 @@
+flowchart TD
+ N0["Expand right and update deficits"] --> N1
+ N1["If a required copy is missing, keep expanding"] --> N2
+ N2["Once covered, record the current range"] --> N3
+ N3["Remove the left occurrence"] --> N4
+ N4["If still covered, record and shrink again"] --> N5
+ N5["If a quota is lost, stop shrinking"] --> N6
+ N6["Resume expansion to find later covers"]

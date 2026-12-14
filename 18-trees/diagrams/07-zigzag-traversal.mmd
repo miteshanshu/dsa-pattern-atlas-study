@@ -1,0 +1,6 @@
+flowchart TD
+  A[One level is read left to right] --> B[The next level is read right to left]
+  B --> C[The level after that turns again]
+  C --> D[So every level alternates direction]
+  D --> E[The queue reads each level forward]
+  E --> F[The direction decides how it is written out]

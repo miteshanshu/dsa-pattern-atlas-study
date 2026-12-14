@@ -1,0 +1,18 @@
+flowchart TD
+ subgraph S[Symmetric work]
+ direction TB
+ A[Compare or swap endpoints] --> B[Both positions final]
+ B --> C[Move both inward]
+ end
+ subgraph P[Sorted pair search]
+ direction TB
+ D[Compare long sum] --> E[Prove one row or column impossible]
+ E --> F[Retire that endpoint]
+ end
+ subgraph H[Container search]
+ direction TB
+ G[Record current area] --> I[Shorter wall is dominated with nearer partners]
+ I --> J[Retire that wall]
+ end
+ C ~~~ D
+ F ~~~ G

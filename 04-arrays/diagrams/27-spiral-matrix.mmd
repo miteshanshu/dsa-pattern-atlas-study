@@ -1,0 +1,12 @@
+flowchart TD
+ A["Unvisited rectangle: top..bottom, left..right"] --> B["Top: write left to right; top increases"]
+ B --> C["Right: write downward; right decreases"]
+ C --> D{"Bottom row remains?"}
+ D -- yes --> E["Bottom: write right to left; bottom decreases"]
+ D -- no --> F{"Left column remains?"}
+ E --> F
+ F -- yes --> G["Left: write upward; left increases"]
+ F -- no --> H{"Both bound pairs valid?"}
+ G --> H
+ H -- yes --> A
+ H -- no --> I["Every position assigned once"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Each update touches two cells of diff"] --> B
+ B["diff[l] += delta, diff[r+1] -= delta"] --> C
+ C["After all updates: one prefix walk"] --> D
+ D["value[i] = sum of diff[0..i]"] --> E
+ E["Many updates, one rebuild"]

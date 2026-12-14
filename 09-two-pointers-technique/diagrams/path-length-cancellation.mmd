@@ -1,0 +1,11 @@
+flowchart TD
+ A[Unequal private prefixes a and b] --> B[A walk: a plus c next steps]
+ A --> C[B walk: b plus c next steps]
+ B --> D[One null-to-head update]
+ C --> E[One null-to-head update]
+ D --> F[Then b private steps]
+ E --> G[Then a private steps]
+ F --> H[Both totals: a plus b plus c plus 1]
+ G --> H
+ H --> I[First shared suffix node
+or null if disjoint]

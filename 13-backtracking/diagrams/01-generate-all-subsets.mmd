@@ -1,0 +1,8 @@
+flowchart TD
+ A["Decide about one item"] --> B
+ B["Keep it or leave it out"] --> C
+ C["Every item decided"] --> D
+ D["One subset at a leaf"] --> E
+ E["Copy the current list"] --> F
+ F["2 to the n subsets"] --> G
+ G["Check the count with a mask"]

@@ -1,0 +1,10 @@
+flowchart TD
+ A[Positive values
+Score equals sum times length] --> B[Insert right value into sum]
+ B --> C{Score at least k?}
+ C -->|yes| D[Subtract value at left
+Advance left and reduce length]
+ D --> C
+ C -->|no| E[All starts from left through right valid]
+ E --> F[Add their count
+Empty retained range adds zero]

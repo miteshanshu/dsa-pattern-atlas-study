@@ -1,0 +1,4 @@
+flowchart TD
+ A["nums1 valid prefix 1, 2, 3<br/>nums2 = 2, 5, 6"] --> B["Use free capacity at the back<br/>Write 6, then 5, then 3"]
+ B --> C["Equal remaining values are 2 and 2<br/>Take nums2 value into the suffix"]
+ C --> D["nums2 exhausted, prefix stays<br/>Result 1, 2, 2, 3, 5, 6"]

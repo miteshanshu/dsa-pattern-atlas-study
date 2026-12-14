@@ -1,0 +1,12 @@
+flowchart TD
+ A["Start: 2A 2B 1C"] --> B["Distant swap indices 0 and 2"]
+ B --> C["1C 2B 2A
+A crossed B: unstable"]
+ C --> D["Restart: 2A 2B 1C
+Try stable movement instead"]
+ D --> E["Save C
+Shift B, then A right"]
+ E --> F["Insert C
+1C 2A 2B"]
+ F --> G["Three writes, zero pair swaps
+Tie order preserved"]

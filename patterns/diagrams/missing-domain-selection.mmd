@@ -1,0 +1,5 @@
+flowchart TD
+ A["First write the fixed input contract<br/>Universe, multiplicities, output, mutation"] --> B["Case A: distinct 0 through n<br/>One absent value<br/>Read-only XOR or exact long sum"]
+ B -. "Separate input contract" .-> C["Case B: repeated 1 through n<br/>All absent values<br/>Read-only presence storage"]
+ C -. "Same Case B, different permission" .-> D["If input may be rearranged<br/>Guarded value-to-home placement<br/>Constant auxiliary state, plus result"]
+ D -. "Outside both contracts" .-> E["Unknown universe or multiplicities<br/>Validate or derive another algorithm<br/>Do not apply a familiar formula blindly"]

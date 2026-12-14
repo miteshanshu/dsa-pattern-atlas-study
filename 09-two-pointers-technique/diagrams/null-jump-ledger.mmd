@@ -1,0 +1,7 @@
+flowchart TD
+ A[A0 id 0] --> B[A1 id 1]
+ B --> C[C0 id 2]
+ D[B0 id 4] --> C
+ C --> E[C1 id 3]
+ E --> F[null id -1]
+ G[Update 6: both cursors id 2] -. query result .-> C

@@ -1,0 +1,7 @@
+flowchart TD
+ A["What must output preserve?"] --> B["Only category grouping<br/>Mutation allowed"]
+ B --> C["In-place binary partition<br/>Order within groups not promised"]
+ A --> D["Grouping plus both encounter orders"]
+ D --> E["Stable buffered partition<br/>Count category then fill regions"]
+ A --> F["Positive-first alternation plus order"]
+ F --> G["Check balanced nonzero signs<br/>Fill even and odd output slots"]

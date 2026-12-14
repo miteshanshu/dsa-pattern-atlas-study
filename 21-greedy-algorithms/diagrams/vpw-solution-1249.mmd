@@ -1,0 +1,5 @@
+flowchart TD
+    A[Read left to right] --> B[Drop a close with nothing open]
+    B --> C[Read right to left]
+    C --> D[Drop an open never closed]
+    D --> E[Keep every other character]

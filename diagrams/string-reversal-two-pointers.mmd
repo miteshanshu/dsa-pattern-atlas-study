@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input a b c d e<br/>left0 right4"] --> B["Swap outer pair<br/>e b c d a"]
+ B --> C["Final destinations are0 and4<br/>left1 right3"]
+ C --> D["Swap inner pair<br/>e d c b a"]
+ D --> E["Final destinations now0,1,3,4<br/>left2 right2"]
+ E --> F["Stop: center maps to itself"]

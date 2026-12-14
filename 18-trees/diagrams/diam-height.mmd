@@ -1,0 +1,5 @@
+flowchart TD
+  A[Ask the left subtree for its height] --> B[Ask the right subtree for its height]
+  B --> C[The path through this node is both heights added]
+  C --> D[Keep it if it beats the best so far]
+  D --> E[Return one plus the larger height]

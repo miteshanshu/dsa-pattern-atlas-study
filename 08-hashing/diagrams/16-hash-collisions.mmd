@@ -1,0 +1,4 @@
+flowchart TB
+ A["Different keys 7,15,23<br/>same home 7 in capacity 8"] --> B["Hash narrows a location<br/>equality decides identity"]
+ B ~~~ C["Chaining alternative<br/>bucket 7 holds three nodes<br/>search the selected chain"]
+ C ~~~ D["Probing alternative<br/>slots 7,0,1 hold three keys<br/>stop only at true empty"]

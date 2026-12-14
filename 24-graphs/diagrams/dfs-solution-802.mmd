@@ -1,0 +1,8 @@
+flowchart TD
+    A[Enter a vertex] --> B{Verdict already known?}
+    B -->|yes| C[Answer from it]
+    B -->|no| D[Mark unsafe]
+    D --> E[Walk each neighbour]
+    E --> F{All safe?}
+    F -->|yes| G[Mark safe]
+    F -->|no| H[Stay unsafe]

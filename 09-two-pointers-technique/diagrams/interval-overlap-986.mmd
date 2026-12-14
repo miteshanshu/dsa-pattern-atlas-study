@@ -1,0 +1,5 @@
+flowchart TD
+ A["A interval and B interval"] --> B["lo = later start<br/>hi = earlier end"]
+ B --> C["If lo <= hi<br/>Emit fresh overlap row"]
+ C --> D["Expire earlier-ending interval<br/>Equal ends expire both"]
+ D --> E["Continue while both lists remain"]

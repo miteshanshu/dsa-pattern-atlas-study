@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input A: 0, 4, 9<br/>Input B: 0, 7, 9"] --> B["Both global summaries<br/>minimum 0; maximum 9"]
+ B --> C["But the second distinct ranks differ<br/>A: second min 4; second max 4<br/>B: second min 7; second max 7"]
+ C --> D["Global bounds discarded<br/>the needed interior value<br/>More rank state is necessary"]
+ D --> E["Another separate choice<br/>9, 9, 4 has second largest<br/>distinct 4; positional 9"]
+ style D fill:#e5f2ed,stroke:#347568

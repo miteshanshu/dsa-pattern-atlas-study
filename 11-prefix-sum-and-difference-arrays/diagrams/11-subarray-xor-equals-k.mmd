@@ -1,0 +1,6 @@
+flowchart TD
+ A["pre[0] = 0, map holds 0 once"] --> B
+ B["Fold each value into the running XOR"] --> C
+ C["Look up pre ^ k among earlier boundaries"] --> D
+ D["Add how often it appeared"] --> E
+ E["Count comes before the record"]

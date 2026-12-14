@@ -1,0 +1,11 @@
+flowchart TD
+ A["Read incoming letter"] --> B{"Already chosen?"}
+ B -->|Yes| C["Skip this copy"]
+ B -->|No| D{"Top is larger?"}
+ D -->|No| G["Push incoming
+Mark chosen"]
+ D -->|Yes| E{"Top occurs later?"}
+ E -->|No| G
+ E -->|Yes| F["Pop top
+Clear chosen flag"]
+ F --> D

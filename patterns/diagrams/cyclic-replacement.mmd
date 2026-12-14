@@ -1,0 +1,6 @@
+flowchart TD
+ A["Six slots, right shift 2<br/>Carry original value 0 from index 0"] --> B["Destination 2: save displaced 2<br/>Write carried 0 at index 2"]
+ B --> C["Destination 4: save displaced 4<br/>Write carried 2 at index 4"]
+ C --> D["Destination 0: write carried 4<br/>First cycle closes after three placements"]
+ D --> E["A second cycle starts at index 1<br/>Destinations 3,5,1 settle the other slots"]
+ E --> F["All six positions finish exactly once<br/>A carried value prevents overwrite loss"]

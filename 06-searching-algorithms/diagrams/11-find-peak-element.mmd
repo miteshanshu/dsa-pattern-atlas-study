@@ -1,0 +1,7 @@
+flowchart TD
+ A["[1,9,1,2,3,2]: peaks at 1 and 4"] --> B["[low,high]=[0,5], mid=2"]
+ B --> C["1 less than 2: keep [3,5]"]
+ C --> D["mid=4: 3 greater than 2"]
+ D --> E["Keep [3,4], including mid"]
+ E --> F["mid=3: 2 less than 3"]
+ F --> G["[4,4]: both neighbours lower"]

@@ -1,0 +1,4 @@
+flowchart TD
+ A["Read x; compute bucket<br/>Width = valueDiff + 1"] --> B["Same bucket occupied?<br/>Return true if yes"]
+ B --> C["Check adjacent buckets<br/>Verify actual long difference"]
+ C --> D["No match: insert x<br/>Then expire oldest allowed index"]

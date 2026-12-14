@@ -1,0 +1,5 @@
+flowchart TD
+ A["read max n and output contract"] --> B["compute candidate work<br/>expressions"]
+ B --> C["check memory and stack growth"]
+ C --> D["discard invalid contracts or<br/>excessive growth"]
+ D --> E["test surviving implementations;<br/>no universal ops-per-second rule"]

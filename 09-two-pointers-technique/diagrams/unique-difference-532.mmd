@@ -1,0 +1,5 @@
+flowchart TD
+ A["Sorted 1,1,3,4,5; k 2"] --> B["Match 1,3 once; skip lower 1 s"]
+ B --> C["Value 3 may become lower later"]
+ C --> D["Match 3,5; total 2"]
+ E["Singleton 1,k 0"] --> F["No distinct positions; zero pairs"]

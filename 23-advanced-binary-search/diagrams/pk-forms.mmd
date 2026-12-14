@@ -1,0 +1,8 @@
+graph TD
+    A[A grid and a question] --> B{What is searched?}
+    B -->|columns| C[Row maximum decides the side]
+    B -->|flat index| D[One sorted array in disguise]
+    B -->|values| E[A staircase count decides the side]
+    C --> F[A peak cell]
+    D --> G[Found or not found]
+    E --> H[A value from the grid]

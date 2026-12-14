@@ -1,0 +1,10 @@
+graph TD
+    A[Boards, painters] --> B[Floor: longest board]
+    B --> C[Ceiling: total length]
+    C --> D[Test the middle time]
+    D --> E[Scan counts painters]
+    E --> F{Within the budget?}
+    F -->|yes| G[Keep it, search below]
+    F -->|no| H[Search above]
+    G --> I[Smallest time that fits]
+    H --> I

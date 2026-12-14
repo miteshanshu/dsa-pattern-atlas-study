@@ -1,0 +1,6 @@
+flowchart TD
+  A[A range skips a side] --> B[Too small goes right]
+  B --> C[Too large goes left]
+  C --> D[Inside reads both sides]
+  D --> E[Five visits for a window]
+  E --> F[Seven for the whole tree]

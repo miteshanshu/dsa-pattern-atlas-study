@@ -1,0 +1,9 @@
+flowchart TD
+    A[Enter the source] --> B{Unmarked neighbour?}
+    B -->|yes| C[Enter that neighbour]
+    C --> B
+    B -->|no| D[Leave this vertex]
+    D --> E{Back at the source?}
+    E -->|no| B
+    E -->|yes| F[Walk finished]
+    D --> G[Postorder adds it]

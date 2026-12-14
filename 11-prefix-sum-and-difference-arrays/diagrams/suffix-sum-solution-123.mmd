@@ -1,0 +1,5 @@
+flowchart TD
+ A["Best trade from day i to the end, built from the right"] --> B
+ B["Walk the days from the left"] --> C
+ C["Keep the lowest price and the best trade so far"] --> D
+ D["Answer: largest of left plus right"]

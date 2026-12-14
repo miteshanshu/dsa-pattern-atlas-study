@@ -1,0 +1,8 @@
+flowchart TD
+ subgraph S["Signed mathematical value"]
+ A["value -1, base 16"] --> B["sign then magnitude<br/>-1"]
+ end
+ subgraph U["Unsigned 32-bit pattern"]
+ C["same int bits<br/>32 ones"] --> D["value 2^32 minus 1<br/>ffffffff"]
+ end
+ B ~~~ C

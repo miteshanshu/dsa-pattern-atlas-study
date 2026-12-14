@@ -1,0 +1,7 @@
+flowchart TD
+    A["Scan the cells"] --> B["Land still standing"]
+    B --> C["Sink it and count its cells"]
+    C --> D["Keep the largest"]
+    D --> A
+    A --> E["Every cell read"]
+    E --> F["Answer is the largest area"]

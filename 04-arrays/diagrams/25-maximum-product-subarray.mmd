@@ -1,0 +1,6 @@
+flowchart TD
+ A["Old ending high and low"] --> B["Read x, save both extensions"]
+ B --> C["Candidates: x, oldHigh times x, oldLow times x"]
+ C --> D["New high is maximum; new low is minimum"]
+ D --> E["At zero: both witnesses start at 0"]
+ E --> F["Compare new high with global best"]

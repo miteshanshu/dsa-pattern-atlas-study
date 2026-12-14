@@ -1,0 +1,4 @@
+flowchart TD
+  A[The same task must wait n intervals] --> B[Max heap gives the most frequent allowed]
+  B[Max heap gives the most frequent allowed] --> C[Queue holds the tasks cooling down]
+  C[Queue holds the tasks cooling down] --> D[Idle only when the queue blocks all]

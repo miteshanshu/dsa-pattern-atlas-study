@@ -1,0 +1,8 @@
+flowchart TD
+ A[Choose one anchor] --> B[Read later point]
+ B --> C{Zero displacement?}
+ C -->|yes| D[Count duplicate copy]
+ C -->|no| E[Reduce dy,dx by gcd]
+ E --> F[Fix one sign convention]
+ F --> G[Count direction for this anchor]
+ G --> H[Best group plus duplicate copies]

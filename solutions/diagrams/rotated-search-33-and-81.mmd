@@ -1,0 +1,7 @@
+flowchart TD
+ N0["33: midpoint equality returns index"] --> N1
+ N1["Ordered-half range preserves a match"] --> N2
+ N2["Each unsuccessful probe halves candidates"] --> N3
+ N3["81: tied endpoint values known not to match"] --> N4
+ N4["Trim ties; otherwise use ordered-half logic"] --> N5
+ N5["Any membership answer, not first occurrence"]

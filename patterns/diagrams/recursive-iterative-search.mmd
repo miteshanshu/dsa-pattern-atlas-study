@@ -1,0 +1,6 @@
+flowchart TD
+  A[One comparison per level] --> B[A loop keeps the pending node]
+  B --> C[A recursion keeps the call frames]
+  C --> D[Both stop at the same empty link]
+  D --> E[The depth is the cost]
+  E --> F[Choose the loop when the tree may be a chain]

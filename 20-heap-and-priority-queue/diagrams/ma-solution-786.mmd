@@ -1,0 +1,5 @@
+flowchart TD
+  A[Each top place starts a stream of fractions] --> B[Its front is the fraction with the last place]
+  B --> C[A min heap holds the fronts]
+  C --> D[Take the smallest and move that stream left]
+  D --> E[The kth taken is the answer]

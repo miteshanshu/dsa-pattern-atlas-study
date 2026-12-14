@@ -1,0 +1,5 @@
+flowchart TD
+ A["One decision per step"] --> B["Test the rule before placing"]
+ B --> C["A candidate that breaks it is skipped"]
+ C --> D["The rule reads the neighbours only"]
+ D --> E["Swap the rule, keep the shape"]

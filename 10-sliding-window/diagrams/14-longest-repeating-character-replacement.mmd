@@ -1,0 +1,7 @@
+flowchart TD
+ A[Choose a contiguous range] --> B[Keep one target letter]
+ B --> C[Cost is width minus target count]
+ C --> D[Choose a live mode for minimum cost]
+ D --> E[Discard starts whose exact deficit is too large]
+ E --> F[Score a genuinely feasible range]
+ F --> G[Return earliest best and actual edit indices]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Read exact problem promise"] --> B["125: printable ASCII, ignore punctuation and case"]
+ B --> C["Validate, skip ignored endpoints, compare folded values"]
+ C --> D["680: lowercase English, at most one deletion"]
+ D --> E["At first mismatch test left skip or right skip once"]
+ E --> F["Both are Easy; later longest-substring work stays separate"]

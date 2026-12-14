@@ -1,0 +1,6 @@
+flowchart TD
+ A["7 candidates"] --> B["Probe the middle once"]
+ B --> C["Discard 4 candidates<br/>by sorted-order proof"]
+ C --> D["Search only 3 candidates"]
+ D --> E["One subproblem, not two<br/>T(n) = T(floor n/2) + constant"]
+ E --> F["No combine step<br/>No visit to the discarded half"]

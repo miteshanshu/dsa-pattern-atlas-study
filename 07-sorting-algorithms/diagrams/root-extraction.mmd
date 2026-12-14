@@ -1,0 +1,6 @@
+flowchart TD
+ A["Max heap over active prefix"] --> B["Root is the greatest active value"]
+ B --> C["Exchange root with last active element"]
+ C --> D["Reduce active size by one"]
+ D --> E["Repair only the replacement root"]
+ E --> F["Heap restored; ascending suffix is one longer"]

@@ -1,0 +1,6 @@
+graph TD
+    A[Search the shorter array] --> B[Cut zero: no lower value]
+    B --> C[Cut full: no upper value]
+    C --> D[Sentinels cover both edges]
+    D --> E[Too far left: move right]
+    E --> F[Too far right: move left]

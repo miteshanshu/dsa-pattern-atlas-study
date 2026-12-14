@@ -1,0 +1,10 @@
+flowchart TD
+    N0["Original nodes: 4 to 2 to 1 to 3"]
+    N1["Width 1: detach two singleton runs"]
+    N2["Relink sorted runs: 2,4 and 1,3"]
+    N3["Width 2: stable merge original nodes"]
+    N4["Return original node 1 as new head"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4

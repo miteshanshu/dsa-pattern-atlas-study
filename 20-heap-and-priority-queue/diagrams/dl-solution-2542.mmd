@@ -1,0 +1,4 @@
+flowchart TD
+  A[Sort the pairs by the second value, largest first] --> B[Add the first value to a heap of k]
+  B --> C[Drop the smallest when the heap is too big]
+  C --> D[When k are held, score the sum against the current second value]

@@ -1,0 +1,9 @@
+flowchart TD
+    A[Cost of a list] --> B[Space: one entry per edge]
+    A --> C[Lookup: scan one row]
+    A --> D[Walk: read one row]
+    B --> E{Sparse?}
+    E -->|yes| F[Cheap to hold]
+    E -->|no| G[Table wins per lookup]
+    C --> H[Costs the degree]
+    D --> I[Costs the neighbours]

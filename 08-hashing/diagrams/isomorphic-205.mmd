@@ -1,0 +1,6 @@
+flowchart TB
+ A["egg versus add"] --> B["e:a and a:e"]
+ B --> C["g:d and d:g"]
+ C --> D["Repeated g,d agrees<br/>accept"]
+ E["ab versus xx"] --> F["x already belongs to a<br/>b cannot claim x, reject"]
+ D ~~~ E

@@ -1,0 +1,8 @@
+flowchart TB
+ subgraph A["Accept distinct window"]
+ a["4 2 9<br/>sum 15, keys 3<br/>width 3 equals key count"]
+ end
+ subgraph B["Reject repeated window"]
+ b["2 9 9<br/>sum 20, keys 2<br/>larger sum is not enough"]
+ end
+ A ~~~ B

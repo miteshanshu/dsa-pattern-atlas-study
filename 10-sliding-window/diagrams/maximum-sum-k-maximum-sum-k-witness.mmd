@@ -1,0 +1,9 @@
+flowchart TD
+ A[Observe complete candidate] --> B{First candidate?}
+ B -- Yes --> C[Save valid witness]
+ B -- No --> D{Sum strictly greater?}
+ D -- Yes --> C
+ D -- No --> E[Keep earlier best]
+ C --> F[Best covers observed starts]
+ E --> F
+ F --> G[At end all starts covered]

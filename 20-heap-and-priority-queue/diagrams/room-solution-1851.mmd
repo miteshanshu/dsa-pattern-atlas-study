@@ -1,0 +1,5 @@
+flowchart TD
+  A[Sort intervals by left end] --> B[Answer the queries in order]
+  B[Answer the queries in order] --> C[Push every interval that has started]
+  C[Push every interval that has started] --> D[Drop the ones that ended]
+  D[Drop the ones that ended] --> E[The front is the smallest open one]

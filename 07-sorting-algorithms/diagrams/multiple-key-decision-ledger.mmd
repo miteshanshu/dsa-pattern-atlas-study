@@ -1,0 +1,5 @@
+flowchart TD
+ A["A: group 2, score 90, b<br/>B: group 1, score 70, z"] --> B["B precedes A<br/>Group decides"]
+ B --> C["C: group 1, score 90, c<br/>C precedes B: score decides"]
+ C --> D["D: group 1, score 90, a<br/>D precedes C: label decides"]
+ D --> E["Label policy: D, C, B, A<br/>Input ties: C, D, B, A"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Split the window: lower half, upper half"] --> B
+ B["New value joins the half it fits"] --> C
+ C["Old value leaves its half"] --> D
+ D["Rebalance: halves differ by at most one"] --> E
+ E["Read the median at the edge"]

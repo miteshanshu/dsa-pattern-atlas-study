@@ -1,0 +1,6 @@
+flowchart TD
+ A["Same input<br/>9, 9, 1, 1, 5"] --> B["Distinct sorted view<br/>1, 5, 9<br/>Second ranks: 5 and 5"]
+ B -. "Different definition, same input" .-> C["Positional sorted view<br/>1, 1, 5, 9, 9<br/>Second ranks: 1 and 9"]
+ C --> D["Equal payloads may occupy<br/>different positions<br/>Name the policy before coding"]
+ style B fill:#e5f2ed,stroke:#347568
+ style C fill:#e5f2ed,stroke:#347568

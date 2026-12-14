@@ -1,0 +1,5 @@
+flowchart TD
+ A["Question 1: leftmost pivot<br/>Compare sums strictly on each side"] --> B["Prepare total once<br/>Scan candidates left to right<br/>First equality is leftmost"]
+ B -->|"Different output question"| C["Question 2: greatest value strictly right<br/>Retain a suffix summary"]
+ C --> D["Scan from the right<br/>Write old suffix maximum first<br/>Then include current original value"]
+ D --> E["Both can have linear work<br/>State and stopping rule follow the output"]

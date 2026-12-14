@@ -1,0 +1,9 @@
+flowchart TD
+    A[Pairs] --> B[Lists]
+    B --> C[Push the source]
+    C --> D[Pop a vertex]
+    D --> E{Is it the target?}
+    E -->|yes| F[True]
+    E -->|no| G[Push unseen neighbours]
+    G --> D
+    D --> H[Frontier empty: false]

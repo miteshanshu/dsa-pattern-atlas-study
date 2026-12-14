@@ -1,0 +1,6 @@
+flowchart TD
+ A["One column:<br/>12345, 2, 1"] --> B["Exclusive prefixes mod 12345:<br/>1, 0, 0"]
+ B --> C["Exclusive suffixes mod 12345:<br/>2, 1, 1"]
+ C --> D["Combine matching cells:<br/>2, 0, 0"]
+ D --> E["The first cell excludes 12345.<br/>Other cells retain that factor."]
+ E --> F["No inverse needed.<br/>12345 is composite."]

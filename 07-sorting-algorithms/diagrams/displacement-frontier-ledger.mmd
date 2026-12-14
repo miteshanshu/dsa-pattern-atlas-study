@@ -1,0 +1,5 @@
+flowchart TD
+ A["Candidates 2, 3, 5, 6<br/>Emit 2, admit 8"] --> B["Candidates 3, 5, 6, 8<br/>Emit 3, admit 10"]
+ B --> C["Candidates 5, 6, 8, 10<br/>Emit 5, admit 9"]
+ C --> D["Candidates 6, 8, 9, 10<br/>No unread values remain"]
+ D --> E["Drain 6, 8, 9, 10<br/>Output 2, 3, 5, 6, 8, 9, 10"]

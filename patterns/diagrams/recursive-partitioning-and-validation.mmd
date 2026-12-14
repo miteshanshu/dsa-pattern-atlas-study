@@ -1,0 +1,7 @@
+flowchart TD
+ A["A text and a start"] --> B["Try a piece length"]
+ B --> C["The piece must pass the rule"]
+ C --> D["Refused: try the next length"]
+ D --> E["Accepted: recurse from its end"]
+ E --> F["Characters left cannot fill the slots: prune"]
+ F --> G["All slots used: record the cut"]

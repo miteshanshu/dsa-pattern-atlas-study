@@ -1,0 +1,8 @@
+flowchart TD
+ A[Contiguous range with type budget] --> B[Count positive copies per type]
+ B --> C[Add one incoming occurrence]
+ C --> D[While support exceeds K expire left]
+ D --> E[Erase a key only at zero copies]
+ E --> F[Repeat repair until support fits]
+ F --> G[First valid left is earliest valid left]
+ G --> H[Update best and count valid suffixes]

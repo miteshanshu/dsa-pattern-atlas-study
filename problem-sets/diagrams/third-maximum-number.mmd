@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input: 2, 1, 4, 3<br/>Descending distinct ranks<br/>Seed: 2, absent, absent"] --> B["Read 1<br/>Ranks: 2, 1, absent"]
+ B --> C["Read 4<br/>Old second 1 moves to third<br/>Old first 2 moves to second<br/>Ranks: 4, 2, 1"]
+ C --> D["Read 3<br/>Old second 2 moves to third<br/>Ranks: 4, 3, 2"]
+ D --> E["Third rank exists<br/>Return 2"]
+ style E fill:#e5f2ed,stroke:#347568

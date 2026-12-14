@@ -1,0 +1,5 @@
+flowchart TD
+    A[Sort on the left end] --> B[Carry the current interval]
+    B --> C[Next starts at or before the end]
+    C --> D[End becomes the larger]
+    D --> E[Otherwise push and carry the next]

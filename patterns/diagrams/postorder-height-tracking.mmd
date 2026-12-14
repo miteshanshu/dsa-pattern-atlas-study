@@ -1,0 +1,6 @@
+flowchart TD
+  A[A postorder walk returns a height from every subtree] --> B[The node above uses both heights]
+  B --> C[A path that turns at the node is both sides added]
+  C --> D[The walk keeps the best such path it has seen]
+  D --> E[Only one side may be carried upward]
+  E --> F[So one pass answers the question]

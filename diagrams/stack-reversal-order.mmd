@@ -1,0 +1,5 @@
+flowchart TD
+ A["Read a then b then c"] --> B["Push at front<br/>top c, then b, then a"]
+ B --> C["Pop c to output0<br/>top is now b"]
+ C --> D["Pop b to output1<br/>top is now a"]
+ D --> E["Pop a to output2<br/>stack empty, output c b a"]

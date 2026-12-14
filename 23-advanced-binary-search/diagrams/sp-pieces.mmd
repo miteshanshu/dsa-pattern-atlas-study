@@ -1,0 +1,8 @@
+graph TD
+    A[Walk the array] --> B[Add to the piece sum]
+    B --> C{Would it overflow?}
+    C -->|no| D[Keep it in this piece]
+    C -->|yes| E[Close the piece, start a new one]
+    D --> F[Next element]
+    E --> F
+    F --> G[Count the pieces]

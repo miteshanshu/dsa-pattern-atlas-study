@@ -1,0 +1,6 @@
+flowchart TD
+ A["LINEAR: height n, width 1"] --> B
+ B["HALVING: height log n, width 1"] --> C
+ C["SPLIT: height log n, same work per level"] --> D
+ D["FIBONACCI: width grows with the level"] --> E
+ E["NESTED: work shrinks by one per level"]

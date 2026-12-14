@@ -1,0 +1,6 @@
+graph TD
+    A[Sorted array with repeats] --> B[Search the first boundary]
+    B --> C{Found?}
+    C -->|no| D[Answer minus one twice]
+    C -->|yes| E[Search the last boundary]
+    E --> F[Answer first and last]

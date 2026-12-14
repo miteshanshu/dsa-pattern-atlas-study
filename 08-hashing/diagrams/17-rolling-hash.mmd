@@ -1,0 +1,7 @@
+flowchart TD
+ A["Current width-m polynomial"] --> B["Remove outgoing times B^(m-1)"]
+ B --> C["Normalize residue"]
+ C --> D["Multiply remaining terms by B"]
+ D --> E["Add incoming encoded unit"]
+ E --> F["Next fingerprint"]
+ F --> G["Equal target? Verify actual units"]

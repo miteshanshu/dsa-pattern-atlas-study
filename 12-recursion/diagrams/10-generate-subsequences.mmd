@@ -1,0 +1,7 @@
+flowchart TD
+ A["Call for the item at position i"] --> B
+ B["Past the last item: record the path"] --> C
+ C["Otherwise keep the item"] --> D
+ D["Call for position i + 1"] --> E
+ E["Take the item back out"] --> F
+ F["Call for position i + 1 again"]

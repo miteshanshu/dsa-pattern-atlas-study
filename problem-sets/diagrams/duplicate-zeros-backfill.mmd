@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original: 1,0,2,3,0,4,5,0<br/>n 8, original zeroes 3<br/>Virtual length 11, write 10"] --> B["read 7: original zero<br/>Virtual outputs 10 and 9<br/>Skip both, outside capacity"]
+ B --> C["read 6: original 5<br/>Skip virtual output 8<br/>read 5: write original 4 at 7"]
+ C --> D["read 4: original zero<br/>Write zero at 6 and 5<br/>read 3: write original 3 at 4"]
+ D --> E["read 2: write original 2 at 3<br/>read 1: write zero at 2 and 1"]
+ E --> F["read 0: write original 1 at 0<br/>Final: 1,0,0,2,3,0,0,4<br/>Physical length remains 8"]

@@ -1,0 +1,6 @@
+flowchart TD
+  A[Sort every value again] --> B[Merge two arrays at a time, in order]
+  B --> C[Merge pairs round by round]
+  C --> D[Keep one cursor per array in a min heap]
+  D --> E[Streams and many arrays favour the heap]
+  E --> F[Arrays in memory favour the pairs]

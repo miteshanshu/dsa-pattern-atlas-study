@@ -1,0 +1,6 @@
+flowchart TD
+ A["Physical positions: 2 4 6 8"] --> B["Retained values: A b C a"]
+ B --> C["Folded outer pair A / a matches"]
+ C --> D["Skip excluded positions on either side"]
+ D --> E["Next retained pair: b / C"]
+ E --> F["Return original positions 4 and 6"]

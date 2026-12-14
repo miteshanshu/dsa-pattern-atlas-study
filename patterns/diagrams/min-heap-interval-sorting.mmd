@@ -1,0 +1,5 @@
+flowchart TD
+  A[Sort the intervals by their start] --> B[A heap holds what is still open]
+  B[A heap holds what is still open] --> C[Free everything that ended by now]
+  C[Free everything that ended by now] --> D[Read the front or the size]
+  D[Read the front or the size] --> E[That is the answer at this moment]

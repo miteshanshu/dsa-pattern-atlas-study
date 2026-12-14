@@ -1,0 +1,6 @@
+flowchart TD
+ A["skip ASCII whitespace"] --> B{"EOF before token?"}
+ B -->|yes| C["return null"]
+ B -->|no| D["read optional sign, require digit"]
+ D --> E["checked negative accumulation"]
+ E --> F["return int or reject malformed range"]

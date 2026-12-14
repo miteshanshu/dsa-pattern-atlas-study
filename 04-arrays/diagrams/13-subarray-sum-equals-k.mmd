@@ -1,0 +1,6 @@
+flowchart TD
+ A["Count nonempty contiguous ranges with exact target"] --> B["Signed values allowed: no monotone sum window"]
+ B --> C["Prefix equation: earlier = current - target"]
+ C --> D["Need every matching start: store frequencies"]
+ D --> E["Seed zero once; query before insertion"]
+ E --> F["Expected linear scan; linear map storage"]

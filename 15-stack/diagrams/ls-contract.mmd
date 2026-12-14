@@ -1,0 +1,7 @@
+flowchart TD
+ A["What each call promises"]
+ A --> B["Push returns nothing"]
+ B --> C["Pop returns the top and removes it"]
+ C --> D["Peek returns the top and keeps it"]
+ D --> E["Empty has no top"]
+ E --> F["Guard the empty case"]

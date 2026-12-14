@@ -1,0 +1,5 @@
+flowchart TD
+ A["Distinct values 1,2,3"] --> B["First value 1<br/>1,2,3 and 1,3,2"]
+ B -->|"undo; next first value"| C["First value 2<br/>2,1,3 and 2,3,1"]
+ C -->|"undo; next first value"| D["First value 3<br/>3,1,2 and 3,2,1"]
+ D --> E["Six independent output snapshots"]

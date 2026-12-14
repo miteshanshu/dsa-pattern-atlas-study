@@ -1,0 +1,7 @@
+flowchart TD
+ A["Decide about one item"] --> B
+ B["Leave it out and recurse"] --> C
+ C["Take it and recurse"] --> D
+ D["Leaf keeps a copy"] --> E
+ E["Two to the n leaves"] --> F
+ F["Two to the n plus 1 minus 1 calls"]

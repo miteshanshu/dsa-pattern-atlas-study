@@ -1,0 +1,8 @@
+flowchart TD
+    A[Original node] --> B[Copy the node]
+    B --> C[Look for each neighbour]
+    C --> D{Already copied?}
+    D -->|no| E[Copy it and queue it]
+    D -->|yes| F[Take the copy]
+    E --> G[Add the copy to the list]
+    F --> G

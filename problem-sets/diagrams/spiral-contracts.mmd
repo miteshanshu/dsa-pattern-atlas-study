@@ -1,0 +1,8 @@
+flowchart TD
+ A["Read the output contract"] --> B["54: return existing values in bounded spiral order"]
+ B --> C["Use the GridWalks boundary reader; keep input unchanged"]
+ C --> D["59: return a fresh numbered square"]
+ D --> E["Use SpiralLayouts; assign every fresh position once"]
+ E --> F["885: return coordinates from an inside start"]
+ F --> G["Reject shrinking bounds; use growing legs"]
+ G --> H["Keep moving outside; record only inside"]

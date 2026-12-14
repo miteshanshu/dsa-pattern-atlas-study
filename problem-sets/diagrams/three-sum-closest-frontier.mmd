@@ -1,0 +1,5 @@
+flowchart TD
+ A["Sorted -4,-1,1,2; target 1"] --> B["Anchor -4: sum -3; best -3; move left"]
+ B --> C["Sum -1; best -1; move left and finish anchor"]
+ C --> D["Anchor -1: sum 2; distance 1 beats distance 2"]
+ D --> E["Move right; suffix ends; return 2"]

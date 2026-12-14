@@ -1,0 +1,10 @@
+flowchart TB
+ subgraph A["Same relation, two settings"]
+ a["205 Easy<br/>one aligned pair"]
+ b["890 Medium<br/>independent candidates"]
+ a ~~~ b
+ end
+ subgraph B["Explicit contrast"]
+ c["30 Hard<br/>dictionary multiset<br/>not a positional bijection"]
+ end
+ A ~~~ B

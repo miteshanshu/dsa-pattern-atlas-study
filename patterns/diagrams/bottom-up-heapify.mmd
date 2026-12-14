@@ -1,0 +1,5 @@
+flowchart TD
+  A[The last half of the array is already heaps] --> B[Start at the last node with a child]
+  B --> C[Repair it, then move one index left]
+  C --> D[Every repair meets heaps below it]
+  D --> E[The whole array is a heap in one pass]

@@ -1,0 +1,9 @@
+flowchart TD
+ N0["Count the target letters"] --> N1
+ N1["Insert the new right letter"] --> N2
+ N2["Expire the letter width places behind"] --> N3
+ N3["Do not query a short warm-up prefix"] --> N4
+ N4["At full width compare all 26 bins"] --> N5
+ N5["Equality returns true immediately"] --> N6
+ N6["Without equality continue through the end"] --> N7
+ N7["No matching endpoint returns false"]

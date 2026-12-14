@@ -1,0 +1,8 @@
+flowchart TD
+ A["Choose the needed result"] --> B["Need a sequence: keep full table"]
+ B --> C["Backtrack through best neighbors"]
+ C --> D["Only length: keep shorter row"]
+ D --> E["Save old above before writing"]
+ E --> F["Carry it as the next diagonal"]
+ F --> G["Learning recursion: memoize pairs"]
+ G --> H["Include table and stack costs"]

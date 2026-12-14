@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input units DC00 D800<br/>two unpaired surrogate values"] --> B["Decode two items<br/>DC00 then D800"]
+ B --> C["Reverse and encode<br/>D800 DC00"]
+ C --> D["Output now decodes as one pair<br/>U10000"]
+ D --> E["Reverse that one item again<br/>D800 DC00 remains unchanged"]
+ E --> F["Not equal to initial units<br/>code-point double reversal fails here"]

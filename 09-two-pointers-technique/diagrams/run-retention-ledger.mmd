@@ -1,0 +1,6 @@
+flowchart TD
+ A["-3,-3,0,2,2,2,7; write=0"] --> B["Run [0,2): reject -3; write=0"]
+ B --> C["Run [2,3): retain0; write=1"]
+ C --> D["Run [3,6): reject2; write=1"]
+ D --> E["Run [6,7): retain7; write=2"]
+ E --> F["Answer [0,2): 0,7"]

@@ -1,0 +1,2 @@
+flowchart TD
+ A["A chain grows by a join"] --> B["Head: one write, no walk"] --> C["Tail: one write if the tail is kept"] --> D["Middle: walk to the node before"] --> E["Two writes in the safe order"] --> F["A removal is the same writes reversed"]

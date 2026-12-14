@@ -1,0 +1,6 @@
+flowchart TD
+ A[Exact width and additive score] --> B[Rolling sum: one optimum, constant state]
+ B --> C[Prefix array: repeated static range queries]
+ C --> D[Variable length: needs a new boundary proof]
+ D --> E[End picks: prove fixed leftover block]
+ E --> F[Several ranges: enforce compatibility]

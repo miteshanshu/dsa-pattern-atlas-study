@@ -1,0 +1,4 @@
+flowchart TD
+  A[The caller asks for a value] --> B[Lazy reads the left edge only]
+  B --> C[Eager reads the whole tree first]
+  C --> D[Both emit the same order]

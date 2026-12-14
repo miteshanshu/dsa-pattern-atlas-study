@@ -1,0 +1,8 @@
+flowchart TD
+ A["Ordered finite domain"] --> B["Stable predicate: false prefix then true suffix"]
+ B --> C["Known false positions before low"]
+ C --> D["Unknown elements from low to high exclusive"]
+ D --> E["Known true positions from high onward"]
+ E --> F["Probe only real candidates, never endpoint sentinel"]
+ F --> G["At convergence: unknown elements empty"]
+ G --> H["Shared coordinate is first true or to"]

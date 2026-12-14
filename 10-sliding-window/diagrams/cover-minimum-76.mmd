@@ -1,0 +1,7 @@
+flowchart TD
+ A[Count required English letters] --> B[Expand right and update formed]
+ B --> C[If covered record shorter indices]
+ C --> D[Remove left while still covered]
+ D --> E[Stop shrinking after losing a type]
+ E --> F[Continue scanning later ends]
+ F --> G[Slice final best answer once]

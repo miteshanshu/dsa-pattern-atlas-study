@@ -1,0 +1,8 @@
+flowchart TD
+ A[Need every target copy] --> B[Expand right]
+ B --> C[Update one required count]
+ C --> D{All required types satisfied}
+ D -->|no| B
+ D -->|yes| E[Record current range]
+ E --> F[Remove left token]
+ F --> D

@@ -1,0 +1,8 @@
+flowchart TD
+ A["Requested output?"] --> B["Count of exact integer statistic"]
+ A --> C["Longest or witness"]
+ B --> D["Nested cumulative counts"]
+ D --> E{"At-most window has safe discard proof?"}
+ E -->|yes| F["Two passes or two frontiers"]
+ E -->|no| G["Find another cumulative counter"]
+ C --> H["Do not subtract lengths or witnesses"]

@@ -1,0 +1,6 @@
+flowchart TB
+ A["Bucket 7 owns chain head"] --> B["Key 23 node"]
+ B --> C["Key 15 node"]
+ C --> D["Key 7 node"]
+ D --> E["Remove 15<br/>previous 23, current 15"]
+ E --> F["Connect 23.next to 7<br/>all other keys still reachable"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Two counters: opened, closed"] --> B["Open while opened is under n"]
+ B --> C["Close while closed is under opened"]
+ C --> D["Both counters reach n: record"]
+ D --> E["A choice the counters refuse is skipped"]
+ E --> F["So no string is ever repaired"]

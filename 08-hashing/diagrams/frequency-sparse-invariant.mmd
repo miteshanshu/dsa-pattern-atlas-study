@@ -1,0 +1,5 @@
+flowchart TD
+ A["Current count of key x is c<br/>Missing means zero"] --> B["Validate positive copies<br/>Check count and total sums"]
+ B --> C["Replace only count of x<br/>Keep other keys unchanged"]
+ C --> D["Total increases by copies<br/>New key changes distinct"]
+ D --> E["Invariant restored<br/>Each key counts its copies"]

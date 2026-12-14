@@ -1,0 +1,8 @@
+flowchart TD
+ A["Static pairs: i before j and value i greater"] --> B["Only total needed?<br/>Merge counting is a direct choice"]
+ A --> C["Per-position suffix count useful?<br/>Fenwick produces it directly"]
+ B --> D["Sorted private halves<br/>Count cross pairs in batches"]
+ C --> E["Known coordinate universe<br/>Count strict rank prefixes"]
+ D --> F["Both handle duplicates and negatives<br/>Both use linear extra storage here"]
+ E --> F
+ F --> G["Arbitrary edits or changed predicate?<br/>Re-derive; neither template is automatic"]

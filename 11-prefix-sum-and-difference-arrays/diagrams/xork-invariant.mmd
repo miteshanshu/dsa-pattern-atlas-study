@@ -1,0 +1,5 @@
+flowchart TD
+ A["Map holds the earlier prefix XORs"] --> B
+ B["Boundary needed = pre ^ k"] --> C
+ C["Each match closes one run with XOR k"] --> D
+ D["No boundary pairs with itself"]

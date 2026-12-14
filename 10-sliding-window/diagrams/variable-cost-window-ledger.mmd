@@ -1,0 +1,6 @@
+flowchart TD
+ A["Costs: 2, 0, 3, 1, 0, 4; bound 4"] --> B["Upper-budget settled widths: 1, 2, 2, 3, 4, 2"]
+ B --> C["Longest interval is [1,5), cost 4"]
+ C --> D["Counting objective: sum those widths to get 14"]
+ D --> E["Separate lower-target scan records before removal"]
+ E --> F["Shortest sufficient interval is [5,6), cost 4"]

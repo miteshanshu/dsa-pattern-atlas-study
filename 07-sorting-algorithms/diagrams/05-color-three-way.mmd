@@ -1,0 +1,12 @@
+flowchart TD
+ N0["Maintain 0-prefix, 1-middle, unknown and 2-suffix"]
+ N1["Read value at scan; choose exactly one case"]
+ N2["Zero: swap to low; move low and scan"]
+ N3["One: move scan only"]
+ N4["Two: shrink high and swap; scan stays"]
+ N5["Stop when scan meets high"]
+ N0 --- N1
+ N1 --- N2
+ N2 --- N3
+ N3 --- N4
+ N4 --- N5

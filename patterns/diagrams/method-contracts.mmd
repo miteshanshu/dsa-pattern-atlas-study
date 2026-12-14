@@ -1,0 +1,4 @@
+flowchart TD
+ A["caller provides 9, 3, 8"] --> B["validate interval"]
+ B --> C["helper computes clamp = 8"]
+ C --> D["return value 8; arguments remain caller-owned"]

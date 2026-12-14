@@ -1,0 +1,5 @@
+flowchart TD
+    A["Input text"] --> B["Parsing: identify signed digit prefix"]
+    B --> C["State tracking: never reopen leading space or sign"]
+    C --> D["Overflow handling: check next decimal update first"]
+    D --> E["Return parsed int or sign-specific clamp"]

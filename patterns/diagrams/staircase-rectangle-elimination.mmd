@@ -1,0 +1,6 @@
+flowchart TD
+  A["Rows: 1 4 7 / 2 5 8; target 6"] --> B["Top right 0,2 is 7"]
+  B --> C["Too large: discard column 2"]
+  C --> D["Cell 0,1 is 4; too small, discard row 0"]
+  D --> E["Cell 1,1 is 5; too small, discard row 1"]
+  E --> F["No candidate rows remain: return false"]

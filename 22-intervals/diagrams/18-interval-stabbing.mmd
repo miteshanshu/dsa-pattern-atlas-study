@@ -1,0 +1,7 @@
+flowchart TD
+    A[Every interval must contain a point] --> B[Sort by the end]
+    B[Sort by the end] --> C[The first end frees the most room]
+    C[The first end frees the most room] --> D[Place a point at that end]
+    D[Place a point at that end] --> E[It stabs every interval starting no later]
+    E[It stabs every interval starting no later] --> F[Repeat on what is left]
+    F[Repeat on what is left] --> G[The count is the fewest points]

@@ -1,0 +1,12 @@
+flowchart TD
+ subgraph E["Easy 88"]
+ E1["Supplied spare tail"] --> E2["Backward merge<br/>Protect unread prefix"]
+ end
+ subgraph M["Medium 986"]
+ M1["Sorted disjoint intervals"] --> M2["Emit overlap<br/>Expire earlier end"]
+ end
+ subgraph H["Hard 1537"]
+ H1["Strictly increasing paths"] --> H2["Join best histories<br/>At equal keys only"]
+ end
+ E2 ~~~ M1
+ M2 ~~~ H1

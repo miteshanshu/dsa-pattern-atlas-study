@@ -1,0 +1,6 @@
+flowchart TD
+ A["Signed course input<br/>-10, -9, 5, 6"] --> B["Two largest: 6 and 5<br/>Shifted: 5 and 4<br/>Product 20"]
+ B --> C["Two smallest: -10 and -9<br/>Shifted: -11 and -10<br/>Product 110"]
+ C --> D["Maximum is 110<br/>Largest values alone fail<br/>outside the positive contract"]
+ D --> E["Track both endpoint pairs<br/>Widen before subtraction<br/>Then compare the two products"]
+ style D fill:#e5f2ed,stroke:#347568

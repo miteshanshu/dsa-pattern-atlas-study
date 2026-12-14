@@ -1,0 +1,6 @@
+flowchart TD
+    A[Read left to right] --> B[Count opens and closes]
+    B --> C[Equal counts give a candidate]
+    C --> D[Too many closes restarts]
+    D --> E[Read again from the right]
+    E --> F[The larger answer wins]

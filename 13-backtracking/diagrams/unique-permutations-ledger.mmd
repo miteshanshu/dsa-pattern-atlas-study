@@ -1,0 +1,7 @@
+flowchart TD
+ A["[1, 1, 2] sorted"] --> B["Take the first 1"]
+ B --> C["Second 1 is free"]
+ C --> D["Record 1 1 2"]
+ D --> E["Undo, take the 2 next"]
+ E --> F["Record 1 2 1"]
+ F --> G["From the 2 first, one order left"]

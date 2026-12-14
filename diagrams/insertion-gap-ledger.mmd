@@ -1,0 +1,5 @@
+flowchart TD
+ A["4a, 2b, 3c, 2d"] --> B["Pass 1: key 2b<br/>shift 4a once<br/>2b, 4a, 3c, 2d"]
+ B --> C["Pass 2: key 3c<br/>shift 4a once<br/>2b, 3c, 4a, 2d"]
+ C --> D["Pass 3: key 2d<br/>shift 4a and 3c<br/>2b, 2d, 3c, 4a"]
+ D --> E["4 strict inversions<br/>4 shifts, 7 array writes<br/>6 key comparisons"]

@@ -1,0 +1,5 @@
+flowchart TD
+  A[Push the left edge] --> B[The smallest value is on top]
+  B --> C[Pop one and emit it]
+  C --> D[Push the left edge of its right subtree]
+  D --> E[The stack holds the height]

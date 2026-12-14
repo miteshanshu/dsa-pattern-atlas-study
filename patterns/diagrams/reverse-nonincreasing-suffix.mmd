@@ -1,0 +1,9 @@
+flowchart TD
+ A["Input: 1 3 2 2"] --> B["Pivot value 1 at index 0"]
+ B --> C["Choose rightmost 2, index 3"]
+ C --> D["Swap: 2 3 2 1"]
+ D --> E["Suffix 3 2 1 remains non-increasing"]
+ E --> F["Reverse suffix: 2 1 2 3"]
+ F --> G["Counterexample: choose index 2 instead"]
+ G --> H["Swap gives 2 3 1 2, not an ordered suffix"]
+ H --> I["Reversing gives 2 2 1 3: skips the answer"]

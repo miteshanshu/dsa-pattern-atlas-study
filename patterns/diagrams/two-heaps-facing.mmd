@@ -1,0 +1,5 @@
+flowchart TD
+  A[A stream whose middle is wanted] --> B[A max heap holds the smaller half]
+  B --> C[A min heap holds the larger half]
+  C --> D[Their counts differ by one at most]
+  D --> E[The median is at a front]

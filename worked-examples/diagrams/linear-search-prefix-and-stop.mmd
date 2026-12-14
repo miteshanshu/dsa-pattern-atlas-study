@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input: 8, 3, 8, 8, 1; target 8"] --> B["First: test index 0; return 0"]
+ B --> C["Last: start at index 4; reject 1"]
+ C --> D["Then match index 3; return 3"]
+ D --> E["All: visit every index 0 through 4"]
+ E --> F["Collect 0, 2, 3; return after final test"]

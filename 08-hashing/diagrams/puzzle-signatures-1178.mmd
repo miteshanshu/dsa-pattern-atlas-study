@@ -1,0 +1,6 @@
+flowchart TD
+ A["Word letters become presence mask"] --> B["Accumulate frequency of each mask"]
+ B --> C["Puzzle: required first letter plus six optional letters"]
+ C --> D["Enumerate all 64 optional subsets, including zero"]
+ D --> E["Lookup subset OR required mask"]
+ E --> F["Sum stored word frequencies"]

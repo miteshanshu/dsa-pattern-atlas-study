@@ -1,0 +1,8 @@
+graph TD
+    A[Two sorted arrays] --> B[Take a cut of k]
+    B --> C[The other cut follows]
+    C --> D[Read four values]
+    D --> E{Cut right?}
+    E -->|yes| F[Answer the larger left]
+    E -->|too few| G[Take more]
+    E -->|too many| H[Take fewer]

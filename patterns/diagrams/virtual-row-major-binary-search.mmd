@@ -1,0 +1,6 @@
+flowchart TD
+  A["3 by 4 reading-order matrix; target 13"] --> B["Active offsets 0 to 12, upper end excluded"]
+  B --> C["mid 6: cell 1,2 is 16; high becomes 6"]
+  C --> D["mid 3: cell 0,3 is 7; low becomes 4"]
+  D --> E["mid 5: cell 1,1 is 11; low becomes 6"]
+  E --> F["Active offsets 6 to 6: empty, return false"]

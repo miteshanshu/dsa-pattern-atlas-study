@@ -1,0 +1,6 @@
+flowchart TD
+ A["Total divides by k"] --> B["Open k buckets"]
+ B --> C["Take the next number"]
+ C --> D["Bucket with room: place"]
+ D --> E["No room anywhere: undo"]
+ E --> F["Every number placed: yes"]

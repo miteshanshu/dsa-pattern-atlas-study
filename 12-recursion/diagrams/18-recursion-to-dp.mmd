@@ -1,0 +1,7 @@
+flowchart TD
+ A["Plain recursion asks the same state twice"] --> B
+ B["Name the state: every input the answer uses"] --> C
+ C["Table keyed by the whole state"] --> D
+ D["Ask the table first, store after computing"] --> E
+ E["Each state is solved once"] --> F
+ F["The table is the base of a bottom-up version"]

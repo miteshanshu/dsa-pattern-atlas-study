@@ -1,0 +1,5 @@
+flowchart TD
+ A["0 leads to 1, then 3, then entry 2"] --> B["Cycle goes 2 to 4 to 2"]
+ B --> C["Tail predecessor index 3 stores 2"]
+ C --> D["Cycle predecessor index 4 stores 2"]
+ D --> E["Different indices, equal value: duplicate 2"]

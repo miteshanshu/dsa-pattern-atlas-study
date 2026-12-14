@@ -1,0 +1,5 @@
+flowchart TD
+ A["Take a true-then-false predicate"] --> B["Negate it"]
+ B --> C["It becomes false then true"]
+ C --> D["Its first true is this row's first false"]
+ D --> E["So the two rows are one walk"]

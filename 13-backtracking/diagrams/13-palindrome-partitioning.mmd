@@ -1,0 +1,7 @@
+flowchart TD
+ A["A text and a start position"] --> B["Try the next piece length"]
+ B --> C["Read the piece both ways"]
+ C --> D["Refused: try a longer piece"]
+ D --> E["Accepted: take it and recurse"]
+ E --> F["Text runs out: record the cut"]
+ F --> G["Take the piece back"]

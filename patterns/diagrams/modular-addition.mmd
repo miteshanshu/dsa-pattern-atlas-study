@@ -1,0 +1,4 @@
+flowchart TD
+ A["a=b<br/>2147483646"] --> B["widen before plus<br/>4294967292"]
+ B --> C["reduce modulo<br/>2147483647"]
+ C --> D["result<br/>2147483645"]

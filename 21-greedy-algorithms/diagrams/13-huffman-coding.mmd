@@ -1,0 +1,6 @@
+flowchart TD
+ A["Each symbol needs a prefix code"] --> B["Weights are the symbol frequencies"]
+ B --> C["Take the two lightest and join them"]
+ C --> D["The joined weight is added to the cost"]
+ D --> E["Repeat until one tree is left"]
+ E --> F["Depths are the code lengths"]

@@ -1,0 +1,5 @@
+flowchart TD
+  A[Ask the left subtree for its depth] --> B[Ask the right subtree for its depth]
+  B --> C[Take the larger of the two]
+  C --> D[Add one for this node]
+  D --> E[An empty subtree answers zero]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["K sorted chains"]
+ A --> B["One head per chain in a heap"]
+ B --> C["Poll the smallest"]
+ C --> D["Push that chain's next"]
+ D --> E["Heap empty, chain complete"]

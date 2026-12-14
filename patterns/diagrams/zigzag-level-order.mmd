@@ -1,0 +1,6 @@
+flowchart TD
+  A[A level order walk reads a tree one level at a time] --> B[The level number decides the direction]
+  B --> C[Even levels are written left to right]
+  C --> D[Odd levels are written right to left]
+  D --> E[A reversal after the level, or a front insert during it]
+  E --> F[Both produce the same alternating lists]

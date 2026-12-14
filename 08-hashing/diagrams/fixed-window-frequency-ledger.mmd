@@ -1,0 +1,9 @@
+flowchart TB
+ A["Before observation<br/>positive counts match live positions"]
+ A --> B["Expire values at right minus width"]
+ B --> C{"Remaining count zero?"}
+ C -->|yes| D["Delete its key"]
+ C -->|no| E["Keep smaller count"]
+ D --> F["Increment incoming count"]
+ E --> F
+ F --> G["Emit number of keys<br/>after both updates"]

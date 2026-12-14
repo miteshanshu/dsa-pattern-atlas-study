@@ -1,0 +1,6 @@
+flowchart TD
+ A["Claim: move(n, s, t, v) is correct"] --> B
+ B["Base: 0 disks need no move"] --> C
+ C["Assume it for n - 1 disks"] --> D
+ D["Both calls are legal and end right"] --> E
+ E["So it holds for n disks"]

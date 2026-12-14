@@ -1,0 +1,6 @@
+flowchart TD
+ A["Open cell"] --> B["Mark it visited"]
+ B --> C["Try down, right, up, left"]
+ C --> D["Enter an open unvisited cell"]
+ D --> E["A dead end returns"]
+ E --> F["Clear the mark and undo the move"]

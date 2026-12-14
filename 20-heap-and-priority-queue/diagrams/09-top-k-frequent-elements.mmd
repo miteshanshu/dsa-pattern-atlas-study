@@ -1,0 +1,6 @@
+flowchart TD
+  A[Count every value once] --> B[Now order the distinct values by count]
+  B --> C[A heap of size k keeps the top ones]
+  C --> D[Or place each value in the bucket of its count]
+  D --> E[Walk the buckets from the top]
+  E --> F[Both answer with the same k values]

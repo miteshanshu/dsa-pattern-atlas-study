@@ -1,0 +1,6 @@
+flowchart TB
+ A["Required words foo,bar<br/>counts foo:1 bar:1"] --> B["Offset 0: bar then foo<br/>held 2, emit start 0"]
+ B --> C["Next token the is unknown<br/>clear live counts"]
+ C --> D["Later foo then bar<br/>held 2, emit start 9"]
+ E["Repeated known token exceeds cap"] --> F["Remove whole left tokens<br/>until the new token fits"]
+ D ~~~ E

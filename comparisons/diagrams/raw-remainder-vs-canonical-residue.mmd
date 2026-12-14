@@ -1,0 +1,4 @@
+flowchart TD
+ A["value -12<br/>modulus 5"] --> B["raw remainder -2<br/>raw contract stops"]
+ B -->|canonical requested| C["negative remainder<br/>add modulus 5"]
+ C --> D["canonical result 3<br/>same class as -2"]

@@ -1,0 +1,6 @@
+flowchart TD
+    A[Enter and mark] --> B[Take the first unmarked neighbour]
+    B --> C[Call the walk again]
+    C --> D[Return when nothing is left]
+    D --> E[Add to the postorder]
+    E --> F[Back up one frame]

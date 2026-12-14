@@ -1,0 +1,7 @@
+flowchart TD
+ A["Universe: nonempty positional subarrays"] --> B["A K: at most K distinct"]
+ B --> C["A K-1: nested subset"]
+ B --> D["A K without A K-1"]
+ C --> E["Subtract its cardinality"]
+ E --> D
+ D --> F["Exact count, not length subtraction"]

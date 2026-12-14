@@ -1,0 +1,11 @@
+flowchart TD
+ A["Read one token"] --> B["Add to wide map"]
+ A --> C["Add to narrow map"]
+ B --> D["Repair support to K"]
+ C --> E["Repair support to K-1"]
+ D --> F["leftK"]
+ E --> G["leftFewer"]
+ F --> H["Qualifying starts: leftK inclusive"]
+ G --> I["Stop before leftFewer"]
+ H --> J["Contribution = leftFewer - leftK"]
+ I --> J

@@ -1,0 +1,4 @@
+flowchart TD
+ A["Read absolute arrival v<br/>Home slot is v-1"] --> B["Inspect home sign<br/>Positive: mark negative<br/>Negative: append v"]
+ B --> C["Continue with next arrival<br/>Magnitudes stay unchanged"]
+ C --> D["After whole scan<br/>Restore every absolute value"]

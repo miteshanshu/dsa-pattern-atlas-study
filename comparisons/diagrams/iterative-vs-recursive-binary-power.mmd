@@ -1,0 +1,8 @@
+flowchart TD
+ subgraph LOOP["Iterative state, e=13"]
+ A["remaining 13,6,3,1"] --> B["4 bit updates<br/>constant auxiliary state"]
+ end
+ subgraph CALLS["Recursive state, e=13"]
+ C["calls 13,6,3,1,0"] --> D["5 helper frames<br/>reuse each half once"]
+ end
+ B ~~~ C

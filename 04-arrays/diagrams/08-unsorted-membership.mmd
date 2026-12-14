@@ -1,0 +1,7 @@
+flowchart TD
+ A["Input 4 2 4 1 2; empty membership"] --> B["Read 4: new; append 4; seen contains 4"]
+ B --> C["Read 2: new; append 2; seen contains 4 and 2"]
+ C --> D["Read 4: already present; skip; prefix stays 4 2"]
+ D --> E["Read 1: new; append 1; prefix becomes 4 2 1"]
+ E --> F["Read 2: already present; skip"]
+ F --> G["Input scan gives output order; never iterate HashSet for order"]

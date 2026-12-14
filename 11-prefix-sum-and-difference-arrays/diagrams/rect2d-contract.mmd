@@ -1,0 +1,6 @@
+flowchart TD
+ A["Reject null and ragged grids"] --> B
+ B["Build the table once, in long"] --> C
+ C["Half-open ranges in, sums out"] --> D
+ D["Empty range returns zero"] --> E
+ E["Bad range rejected before any read"]

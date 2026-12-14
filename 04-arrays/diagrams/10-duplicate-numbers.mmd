@@ -1,0 +1,7 @@
+flowchart TD
+ A["Any-repeat boolean, broad signed values"] --> B["Pair scan or HashSet membership"]
+ B --> C["Small checked domain 0 through D-1 instead?"]
+ C --> D["Frequency Array can use direct value indices"]
+ D --> E["Different contract: length n+1, values 1 through n"]
+ E --> F["Floyd follows valid successors from index zero"]
+ F --> G["Return reachable entry, not first collision"]

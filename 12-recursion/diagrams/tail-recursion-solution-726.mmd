@@ -1,0 +1,7 @@
+flowchart TD
+ A["Scan from a position into a map"] --> B
+ B["End or ): stop and return"] --> C
+ C["Open: scan the group in a new map"] --> D
+ D["Read the number, add it times"] --> E
+ E["Atom: read name and count"] --> F
+ F["Call for the next token"]

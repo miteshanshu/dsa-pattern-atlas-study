@@ -1,0 +1,8 @@
+graph TD
+    A[The rate to test] --> B[Ceiling each pile]
+    B --> C[Add the hours]
+    C --> D{Within the hours?}
+    D -->|yes| E[Search below]
+    D -->|no| F[Search above]
+    E --> G[The smallest rate]
+    F --> G

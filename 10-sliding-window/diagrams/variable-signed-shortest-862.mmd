@@ -1,0 +1,6 @@
+flowchart TD
+ A["New prefix boundary e"] --> B["Front sufficient? Record length and finish that start"]
+ B --> C["Back prefix no smaller? New later start dominates it"]
+ C --> D["Append e after queries to keep answers nonempty"]
+ D --> E["Candidate prefix sums stay strictly increasing"]
+ E --> F["Each boundary enters once and leaves at most once"]

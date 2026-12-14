@@ -1,0 +1,8 @@
+flowchart TD
+ A[Define state equality] --> B{Order matters?}
+ B -->|yes| C[Keep both ordered fields]
+ B -->|no| D[Canonicalize equivalent forms]
+ C --> E[Exact immutable key]
+ D --> E
+ E --> F[Hash chooses bucket]
+ F --> G[Full equality selects entry]

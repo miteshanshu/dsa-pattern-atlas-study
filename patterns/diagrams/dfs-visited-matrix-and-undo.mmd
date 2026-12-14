@@ -1,0 +1,7 @@
+flowchart TD
+ A["Enter a cell"] --> B["Mark it visited"]
+ B --> C["Try each move"]
+ C --> D["A legal move recurses"]
+ D --> E["Return and clear the mark"]
+ E --> F["Try the next move"]
+ F --> G["No move left, return"]

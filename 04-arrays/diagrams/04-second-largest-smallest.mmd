@@ -1,0 +1,6 @@
+flowchart TD
+ A["Seed with 4<br/>min 4; second min absent<br/>max 4; second max absent"] --> B["Read 2<br/>min 2; second min 4<br/>max 4; second max 2"]
+ B --> C["Read 9<br/>min 2; second min 4<br/>max 9; second max 4"]
+ C --> D["Read 7<br/>min 2; second min 4<br/>max 9; second max 7"]
+ D --> E["Distinct answers<br/>second smallest 4<br/>second largest 7"]
+ style E fill:#e5f2ed,stroke:#347568

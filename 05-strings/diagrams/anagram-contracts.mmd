@@ -1,0 +1,5 @@
+flowchart TD
+ A["Same raw surrogate units in different orders"] --> B["Unit multiset can still match"]
+ B --> C["One order forms a pair; the other does not"]
+ C --> D["Decoded-value multisets now differ"]
+ D --> E["Choose equality before choosing storage"]

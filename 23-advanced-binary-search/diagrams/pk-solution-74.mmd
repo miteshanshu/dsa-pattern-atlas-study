@@ -1,0 +1,7 @@
+graph TD
+    A[Middle of the flat index] --> B[Row is index divided by columns]
+    B --> C[Column is index remainder columns]
+    C --> D{Value equals target?}
+    D -->|yes| E[Found]
+    D -->|smaller| F[Search the upper half]
+    D -->|bigger| G[Search the lower half]

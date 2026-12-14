@@ -1,0 +1,6 @@
+flowchart TD
+ A["First fix the requested answer"] --> B["Original index in unsorted data?<br/>Scan or preserve an index mapping"]
+ B --> C["Any match in already sorted data?<br/>Exact binary search can return at equality"]
+ C --> D["First or last boundary?<br/>Equality cannot simply end the search"]
+ D --> E["Minimum feasible answer?<br/>Prove a monotone feasibility direction"]
+ E --> F["Same midpoint idea<br/>Different answer contracts and invariants"]

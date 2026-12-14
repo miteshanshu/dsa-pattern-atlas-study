@@ -1,0 +1,6 @@
+flowchart TD
+  A[The k nearest points are the k smallest distances] --> B[Keep a max heap of exactly k points]
+  B --> C[Its root is the furthest keeper]
+  C --> D[Or partition the points by distance]
+  D --> E[Keep only the near side of the pivot]
+  E --> F[Stop when k places hold the nearest]

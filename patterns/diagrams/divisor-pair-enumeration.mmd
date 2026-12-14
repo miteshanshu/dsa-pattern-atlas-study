@@ -1,0 +1,5 @@
+flowchart TD
+ A["100: successful small side<br/>1, 2, 4, 5, 10"] --> B["partners in discovery order<br/>100, 50, 25, 20"]
+ B --> C["10 pairs with itself<br/>do not add it twice"]
+ C --> D["reverse the large partners<br/>20, 25, 50, 100"]
+ D --> E["append after small side<br/>the full list is sorted"]

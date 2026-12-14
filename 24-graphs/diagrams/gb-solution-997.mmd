@@ -1,0 +1,11 @@
+flowchart TD
+    A[Trusts] --> B[Leaves: add to tail]
+    A --> C[Enters: add to head]
+    B --> D[Out degree per person]
+    C --> E[In degree per person]
+    D --> F{Out is zero?}
+    E --> G{In is n minus one?}
+    F --> H[Both hold: the judge]
+    G --> H
+    F --> I[Otherwise minus one]
+    G --> I

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Suffix empty<br/>frequency 1:0, 2:0, 3:0"] --> B["Read last 1; contribution 0<br/>frequency 1:1, 2:0, 3:0"]
+ B --> C["Read 2; contribution 1<br/>frequency 1:1, 2:1, 3:0"]
+ C --> D["Read earlier 1; contribution 0<br/>frequency 1:2, 2:1, 3:0"]
+ D --> E["Read 3; contribution 3<br/>frequency 1:2, 2:1, 3:1"]
+ E --> F["Counts by original index 3, 0, 1, 0<br/>Sum 4"]

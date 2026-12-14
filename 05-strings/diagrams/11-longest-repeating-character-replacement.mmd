@@ -1,0 +1,6 @@
+flowchart TD
+ A[Choose a contiguous range] --> B[Keep its most frequent letter]
+ B --> C[Other positions need edits]
+ C --> D[Cost equals width minus live maximum]
+ D --> E[Remove left while cost exceeds budget]
+ E --> F[Record an exact valid witness]

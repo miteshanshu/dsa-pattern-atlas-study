@@ -1,0 +1,5 @@
+flowchart TD
+  A[push takes the leftmost stack with room] --> B[Full stacks are skipped when they surface]
+  B --> C[pop takes the rightmost non-empty stack]
+  C --> D[Empty stacks are skipped when they surface]
+  D --> E[popAtStack returns the stack to the heap with room]

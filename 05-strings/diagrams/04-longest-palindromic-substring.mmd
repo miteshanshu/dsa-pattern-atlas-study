@@ -1,0 +1,7 @@
+flowchart TD
+ A["Need a contiguous symmetric range"] --> B["Choose unit or decoded-point equality"]
+ B --> C["Try every odd and even centre"]
+ C --> D["Reuse mirrored radii inside the known boundary"]
+ D --> E["Clip reuse at the right boundary"]
+ E --> F["Compare only the unknown outer pairs"]
+ F --> G["Keep longest range; earliest start breaks ties"]

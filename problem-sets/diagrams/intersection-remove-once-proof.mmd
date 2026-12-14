@@ -1,0 +1,7 @@
+flowchart TD
+ A["Before each second-input read<br/>Available is first-input membership<br/>minus values already emitted"] --> B{"remove current succeeds?"}
+ B -->|Yes| C["Present and not yet emitted<br/>Append once; membership consumed"]
+ B -->|No| D["Never present or already emitted<br/>Skip in both cases"]
+ C --> E["Advance second-input scan<br/>Output has unique common prefix"]
+ D --> E
+ E --> F["Input scan chooses result order<br/>HashSet iteration is unused"]

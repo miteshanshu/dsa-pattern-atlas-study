@@ -1,0 +1,7 @@
+flowchart TD
+ A["Need a longest contiguous range"] --> B["Is its rule exact additive equality?"]
+ B --> C["Signed values: retrieve earliest matching prefix"]
+ C --> D["Nonnegative values: monotone sum window is also valid"]
+ D --> E["Rule is at most k zeros: restore zero budget with a window"]
+ E --> F["Rule is equal zeros and ones: earliest repeated balance"]
+ F --> G["Choose by proof and objective, not keyword alone"]

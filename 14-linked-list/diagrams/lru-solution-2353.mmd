@@ -1,0 +1,6 @@
+flowchart TD
+ A["Map food to cuisine and rating"]
+ A --> B["Each cuisine keeps a sorted set"]
+ B --> C["A change removes then adds"]
+ C --> D["The first element is the answer"]
+ D --> E["A tie goes to the smaller name"]

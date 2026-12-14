@@ -1,0 +1,9 @@
+flowchart TD
+ A["Choose exactly ONE required certificate"]
+ A --> B["Category grouping<br/>binary border may be from or to"]
+ A --> C["Fixed occurrence rank<br/>pivot-final excludes that index"]
+ A --> D["Two nonempty ordered groups<br/>Hoare keeps cut in RIGHT side"]
+ A --> E["Finished equal interval<br/>DNF may skip all equals"]
+ B ~~~ C
+ C ~~~ D
+ D ~~~ E

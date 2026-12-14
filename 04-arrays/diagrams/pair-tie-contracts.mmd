@@ -1,0 +1,6 @@
+flowchart TD
+ A["Values 1, 2, 3, 4; target 5"] --> B["Valid pairs are 0 with 3 and 1 with 2"]
+ B --> C["Nested first index 0 finds pair 0 and 3"]
+ C --> D["Map first succeeds at second index 2: pair 1 and 2"]
+ D --> E["Sorted endpoint walk matches pair 0 and 3 immediately"]
+ E --> F["All answers are valid; the tie policies differ"]

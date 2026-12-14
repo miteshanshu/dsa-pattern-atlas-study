@@ -1,0 +1,7 @@
+graph TD
+    A[Count of ones] --> B[Search the base]
+    B --> C[Double until it passes]
+    C --> D[Binary search the largest]
+    D --> E{Run equals the number?}
+    E -->|yes| F[Answer this base]
+    E -->|no| G[Try one fewer one]

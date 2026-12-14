@@ -1,0 +1,8 @@
+flowchart TD
+ A["Original: 1 3 3 2"] --> B["Pivot index 0; successor index 3"]
+ B --> C["After swap: 2 3 3 1"]
+ C --> D["Reverse indices 1..3"]
+ D --> E["Next: 2 1 3 3; status true"]
+ E --> F["Now a separate maximum example: 3 3 2 1"]
+ F --> G["No pivot: reverse the whole array"]
+ G --> H["1 2 3 3; status false after mutation"]

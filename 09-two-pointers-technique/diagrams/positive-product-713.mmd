@@ -1,0 +1,10 @@
+flowchart TD
+ A[Official positive integer factors
+k greater than one] --> B[Multiply incoming factor]
+ B --> C{Product at least k?}
+ C -->|yes| D[Divide outgoing left factor
+Advance left]
+ D --> C
+ C -->|no| E[Add right minus left plus one]
+ E --> F[Next endpoint
+Retained product stays below k]

@@ -1,0 +1,12 @@
+flowchart TD
+ A["Pass 1
+4 1 3 2"] --> B["Compare 4 with 1
+1 4 3 2"]
+ B --> C["Compare 4 with 3
+1 3 4 2"]
+ C --> D["Compare 4 with 2
+1 3 2 4"]
+ D --> E["Pass 2 keeps 1 then 3
+Then swaps 3 with 2"]
+ E --> F["Pass 3 compares 1 with 2
+No swap confirms finish"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Heights: 4, 2, 0, 3, 2, 5<br/>Unit-width bars, original positions"] --> B["At index 2, height 0<br/>Left maximum 4, right maximum 5"]
+ B --> C["Water level min of 4 and 5 is 4<br/>Depth at this column is 4"]
+ C --> D["Column depths: 0, 2, 4, 1, 2, 0<br/>Total volume 9"]
+ D --> E["Choose what to finalize<br/>Store maxima, settle one column, or close a layer"]
+ E --> F["All methods preserve the same original terrain<br/>No sorting and no bar removal"]

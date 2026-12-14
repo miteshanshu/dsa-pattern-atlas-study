@@ -1,0 +1,7 @@
+graph TD
+    A[The effort to test] --> B[Walk the grid within it]
+    B --> C{Reach the far corner?}
+    C -->|yes| D[Search lower]
+    C -->|no| E[Search higher]
+    D --> F[The smallest effort]
+    E --> F

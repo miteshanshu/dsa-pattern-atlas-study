@@ -1,0 +1,6 @@
+graph TD
+    A[One first argument] --> B[Search the second]
+    B --> C{Value equals the target?}
+    C -->|yes| D[Record the pair]
+    C -->|below| E[Search higher]
+    C -->|above| F[Search lower]

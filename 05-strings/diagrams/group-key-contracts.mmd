@@ -1,0 +1,6 @@
+flowchart TD
+ A["Choose value equality before building a key"] --> B["Lowercase English: 26 private counts"]
+ B --> C["Raw units: sorted char copy"]
+ C --> D["Decoded values: sorted int copy"]
+ D --> E["Use the method for that chosen contract"]
+ E --> F["Hash finds candidates; full equality decides the bucket"]

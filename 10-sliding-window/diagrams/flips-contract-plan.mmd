@@ -1,0 +1,6 @@
+flowchart TB
+A["Clone and validate all binary values"] --> B["Find earliest longest affordable range"]
+B --> C["Scan only chosen source range"]
+C --> D["Collect actual zero indices in order"]
+D --> E["Immutable Plan: range plus flip positions"]
+E --> F["Shape checks are not source provenance"]

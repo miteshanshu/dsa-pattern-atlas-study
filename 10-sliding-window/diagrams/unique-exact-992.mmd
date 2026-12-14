@@ -1,0 +1,6 @@
+flowchart TD
+ A[Add current value to both frequency maps] --> B[Repair wide to at most K]
+ B --> C[Repair narrow to at most K minus one]
+ C --> D[Exactly K starts are between the two left boundaries]
+ D --> E[Add leftFewer minus leftK]
+ E --> F[Continue at next right]

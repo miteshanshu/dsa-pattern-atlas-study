@@ -1,0 +1,7 @@
+flowchart TD
+ A["Map exactly matches live positive counts"] --> B
+ B["Add incoming copy"] --> C
+ C["Too many types means left is invalid"] --> D
+ D["Remove one copy and erase zero"] --> E
+ E["First valid left is earliest valid left"] --> F
+ F["Update best and valid-suffix count"]

@@ -1,0 +1,6 @@
+flowchart TB
+ A["Store shorter input<br/>9,4,2,4 becomes set 9,4,2"] --> B["Scan longer input<br/>9,4,7,9,1"]
+ B --> C["remove 9 succeeds<br/>emit 9; remaining 4,2"]
+ C --> D["remove 4 succeeds<br/>emit 4; remaining 2"]
+ D --> E["7 absent; repeated 9 absent<br/>1 absent"]
+ E --> F["Unique intersection 9,4<br/>inputs unchanged"]

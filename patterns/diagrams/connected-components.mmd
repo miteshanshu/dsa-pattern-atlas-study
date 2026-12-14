@@ -1,0 +1,8 @@
+flowchart TD
+A["Clue: how many groups does the graph fall into?"] --> B["Loop over the vertices"]
+B --> C{"Already labelled?"}
+C -->|"yes"| B
+C -->|"no"| D["Start a component id"]
+D --> E["Walk and label every member"]
+E --> B
+B --> F["Count is the number of walks"]

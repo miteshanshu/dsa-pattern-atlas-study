@@ -1,0 +1,7 @@
+flowchart TD
+  A[Left subtree holds smaller values] --> B[Right subtree holds larger values]
+  B --> C[Inorder reads them in order]
+  C --> D[An ancestor sets the bounds]
+  D --> E[A child checks its own two children]
+  E --> F[The bounds decide the rule]
+  F --> G[One open interval per node]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Read [1, 2, 3]: two slots then one unequal triple"] --> B["Both residual balances become zero"]
+ B --> C["Continue [1, 2, 1, 2]"]
+ C --> D["Live candidates 1 and 2, balances two each"]
+ D --> E["Original input [1, 2, 3, 1, 2, 1, 2]"]
+ E --> F["Fresh counts: 1 has three, 2 has three"]
+ F --> G["Both 3 > original 7 / 3, return [1, 2]"]

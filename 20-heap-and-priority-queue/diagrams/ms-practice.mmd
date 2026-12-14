@@ -1,0 +1,5 @@
+flowchart TD
+  A[295 asks for the median after every add] --> B[Two heaps answer it in constant time]
+  B --> C[1882 asks which server takes each task]
+  C --> D[A min heap of free servers by weight and index]
+  D --> E[A min heap of busy servers by the time they free up]

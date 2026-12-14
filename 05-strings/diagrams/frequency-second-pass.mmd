@@ -1,0 +1,6 @@
+flowchart TD
+ A[After counting prefix P] --> B[Each count equals occurrences in P]
+ B --> C[Process next value v]
+ C --> D[Increase only count of v]
+ D --> E[Full pass gives global counts]
+ E --> F[First singleton in original order wins]

@@ -1,0 +1,10 @@
+graph TD
+    A[Books in order, one capacity] --> B[Open a group, load zero]
+    B --> C{Next book fits the capacity?}
+    C -->|yes| D[Add it to this group]
+    C -->|no| E[Open a new group with it]
+    D --> F{Books left?}
+    E --> F
+    F -->|yes| C
+    F -->|no| G{Groups used at most allowed?}
+    G --> H[Capacity is feasible]

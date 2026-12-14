@@ -1,0 +1,7 @@
+flowchart TD
+  A[One cursor per list] --> B[The cursor points at the untaken front]
+  B --> C[A min heap holds the fronts]
+  C --> D[The root is the smallest front]
+  D --> E[Take it and advance its cursor]
+  E --> F[Repair down over the fronts]
+  F --> G[A finished list leaves the heap]

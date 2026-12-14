@@ -1,0 +1,6 @@
+flowchart TD
+ A["Original indices: 0, 1, 2, 3, 4, 5, 6"] --> B["Low byte: 0, 2, 3, 4, 5, 1, 6"]
+ B --> C["Byte 8: 2, 5, 0, 4, 3, 1, 6"]
+ C --> D["Byte 16: 2, 5, 0, 4, 3, 1, 6"]
+ D --> E["Sign-adjusted byte 24: 5, 3, 1, 2, 0, 4, 6"]
+ E --> F["Equal 256 records retain indices 0 before 4"]

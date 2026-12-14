@@ -1,0 +1,6 @@
+flowchart TD
+    A[Start with zero open] --> B[An open raises both ends]
+    B --> C[A close lowers both ends]
+    C --> D[A star lowers one and raises the other]
+    D --> E[The largest below zero fails]
+    E --> F[The smallest at the end decides]

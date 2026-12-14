@@ -1,0 +1,8 @@
+flowchart TD
+ A["Loop entry: output from to write<br/>Original consumed input from to read"] --> B{"Empty output or current differs<br/>from last retained value?"}
+ B -->|Yes| C["Append current at write<br/>Advance write"]
+ B -->|No| D["Skip this repeated value<br/>Do not move write"]
+ C --> E["Advance read in either branch<br/>write never exceeds read"]
+ D --> E
+ E --> F["At to: return absolute write<br/>Prefix is unique sorted input"]
+ F --> G["Output frontier motion<br/>Not linked-list cycle detection"]

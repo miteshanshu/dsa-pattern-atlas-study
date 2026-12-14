@@ -1,0 +1,9 @@
+graph TD
+    A[Two candidates on the x range] --> B[Score each by narrowing y]
+    B --> C{Which sum is smaller?}
+    C -->|left| D[Keep the left part of x]
+    C -->|right| E[Keep the right part of x]
+    D --> F{Halvings left?}
+    E --> F
+    F -->|yes| A
+    F -->|no| G[Report the best sum]

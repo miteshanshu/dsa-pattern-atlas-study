@@ -1,0 +1,7 @@
+flowchart TD
+ A["Start at position 0"] --> B
+ B["Pick the length of the next number"] --> C
+ C["Skip a number with a leading zero"] --> D
+ D["Try plus, minus and times"] --> E
+ E["Carry the value and the last term"] --> F
+ F["Past the last digit: compare to target"]

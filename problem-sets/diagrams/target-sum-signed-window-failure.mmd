@@ -1,0 +1,6 @@
+flowchart TD
+ A["Signed values 3, -2; target 1"] --> B["Read 3: sum exceeds target"]
+ B --> C["A nonnegative-window rule removes start 0"]
+ C --> D["Next item -2 would repair full range to 1"]
+ D --> E["Discarded start cannot be recovered"]
+ E --> F["Prefix map keeps its earlier boundary instead"]

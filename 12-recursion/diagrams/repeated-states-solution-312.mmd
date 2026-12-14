@@ -1,0 +1,6 @@
+flowchart TD
+ A["State: an open interval (l, r)"] --> B
+ B["Nothing inside: return 0"] --> C
+ C["Table has it: return it"] --> D
+ D["Try each k as the last to burst"] --> E
+ E["Store the best, ask (0, n + 1)"]

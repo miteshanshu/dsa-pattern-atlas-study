@@ -1,0 +1,6 @@
+flowchart TD
+A["Present values occupy one contiguous prefix"] --> B["END occupies every later index"]
+ B --> C["Tag keeps real MAX_VALUE distinct"]
+ C --> D["Finite length guarantees a bracket"]
+ D --> E["Infinite zeros have no crossing for target 1"]
+ E --> F["Machine cap is explicit; overflow is not END"]

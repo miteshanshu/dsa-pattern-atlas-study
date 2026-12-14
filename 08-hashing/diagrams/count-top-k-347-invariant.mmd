@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input 1,1,1,2,2,3<br/>Select two keys"] --> B["Counts 1:3, 2:2, 3:1"]
+ B --> C["Bucket 3 holds key 1<br/>Bucket 2 holds key 2"]
+ C --> D["Scan counts high to low<br/>Emit 1, then 2"]
+ D --> E["Two keys emitted<br/>No excluded key ranks higher"]

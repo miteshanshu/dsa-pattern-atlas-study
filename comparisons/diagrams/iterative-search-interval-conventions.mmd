@@ -1,0 +1,15 @@
+%%{init: {"themeVariables":{"fontSize":"24px"},"flowchart":{"padding":24,"wrappingWidth":320}}}%%
+flowchart TD
+ A["What answer is requested?"] --> B["Any exact matching index
+Return only on equality"]
+ B --> C["Closed candidates
+low at most high
+high = middle - 1 when too large"]
+ C --> D["Or half-open candidates
+low less than high
+high = middle when too large"]
+ D --> E["Either exact loop
+returns minus one on exhaustion"]
+ E --> F["A boundary or insertion point?
+Needs a different postcondition
+Do not return low by habit"]

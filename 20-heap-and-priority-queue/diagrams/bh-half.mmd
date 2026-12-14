@@ -1,0 +1,5 @@
+flowchart TD
+  A[Index i has children at 2i+1 and 2i+2] --> B[A child exists only while that index is in range]
+  B --> C[So the last node with a child is the middle minus one]
+  C --> D[Everything after it is a leaf]
+  D --> E[And a leaf is a heap of one]

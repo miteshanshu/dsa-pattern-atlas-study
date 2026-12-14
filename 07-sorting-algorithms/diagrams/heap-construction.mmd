@@ -1,0 +1,6 @@
+flowchart TD
+ A["Relative indices 0 to n-1 form a complete tree"] --> B["Indices n/2 to n-1 are leaves"]
+ B --> C["Start at last internal node n/2-1"]
+ C --> D["Both child subtrees already satisfy heap order"]
+ D --> E["Sink the root through the larger child"]
+ E --> F["Move to the previous root; finish at zero"]

@@ -1,0 +1,7 @@
+graph TD
+    A[Bottom left corner] --> B{Value at or below?}
+    B -->|yes| C[Add the whole column]
+    C --> D[Move one column right]
+    B -->|no| E[Move one row up]
+    D --> F[Count the columns added]
+    E --> F

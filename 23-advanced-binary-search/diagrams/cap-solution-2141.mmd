@@ -1,0 +1,8 @@
+graph TD
+    A[The time to test] --> B[Cap each battery]
+    B --> C[Add the minutes]
+    C --> D{Enough supply?}
+    D -->|yes| E[Search above]
+    D -->|no| F[Search below]
+    E --> G[The largest time]
+    F --> G

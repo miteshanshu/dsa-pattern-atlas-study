@@ -1,0 +1,9 @@
+flowchart TD
+    A[Values] --> B[Sorted copy]
+    B --> C[For each element: floor less the value]
+    B --> D[Ceiling less the value]
+    C --> E[First partner at or above the floor]
+    D --> F[First partner above the ceiling]
+    E --> G[Partners that fit]
+    F --> G
+    G --> H[Add the difference to the total]

@@ -1,0 +1,5 @@
+flowchart TD
+  A[Carry a state down the path] --> B[Add this node's value]
+  B --> C[A leaf reads the state]
+  C --> D[Count the leaves that match]
+  D --> E[Nothing returns upward]

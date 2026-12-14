@@ -1,0 +1,7 @@
+flowchart TD
+ A["Before read: seen is distinct<br/>consumed original membership"] --> B{"add current returns true?"}
+ B -->|Yes| C["First occurrence: append now<br/>Input scan preserves order"]
+ B -->|No| D["Already seen: append nothing<br/>Keep established output"]
+ C --> E["Advance input read<br/>Never use set iteration for output"]
+ D --> E
+ E --> F["Expected costs need hash dispersion<br/>Membership entries use storage"]

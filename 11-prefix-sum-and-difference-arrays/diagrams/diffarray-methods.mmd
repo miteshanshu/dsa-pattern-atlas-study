@@ -1,0 +1,6 @@
+flowchart TD
+ A["One update: walk its cells"] --> B
+ B["Many updates: two cells each"] --> C
+ C["One prefix walk rebuilds all"] --> D
+ D["Read between updates: marks are stale"] --> E
+ E["No inverse, no batch"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A["Start i at zero<br/>State describes empty prefix"] --> B{"i is less than length?"}
+ B -->|No| E["Prefix is the whole input<br/>Return the state result"]
+ B -->|Yes| C["Read unit at i<br/>Update the prefix state"]
+ C --> D["Advance i by one<br/>State now includes that unit"]
+ D --> B

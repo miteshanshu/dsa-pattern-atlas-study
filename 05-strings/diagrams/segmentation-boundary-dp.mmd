@@ -1,0 +1,7 @@
+flowchart TD
+ A["reachable 0 is true"] --> B["Process source starts left to right"]
+ B --> C{"This prefix reachable?"}
+ C -->|No| D["Skip this start"]
+ C -->|Yes| E["Test every dictionary word"]
+ E --> F["Exact match marks its endpoint"]
+ F --> G["Answer is reachable n"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Unknown half-open interval plus saved match"] --> B["Probe a middle inside the interval"]
+ B --> C["Smaller value: discard middle and left"]
+ C --> D["Larger value: discard middle and right"]
+ D --> E["Equal value: save middle as fallback"]
+ E --> F["First needs left; last needs right"]
+ F --> G["Strict shrinkage ends with no improvement"]

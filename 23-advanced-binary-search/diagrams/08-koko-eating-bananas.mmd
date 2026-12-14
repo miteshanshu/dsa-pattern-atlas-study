@@ -1,0 +1,10 @@
+graph TD
+    A[Piles, hours] --> B[Floor: rate one]
+    B --> C[Ceiling: largest pile]
+    C --> D[Test the middle rate]
+    D --> E[Add the ceilings]
+    E --> F{Hours within budget?}
+    F -->|yes| G[Keep it, search below]
+    F -->|no| H[Search above]
+    G --> I[Smallest rate that fits]
+    H --> I

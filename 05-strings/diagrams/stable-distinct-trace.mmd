@@ -1,0 +1,8 @@
+flowchart TD
+ A[Input b a n a n a] --> B[Read b: append b]
+ B --> C[Read a: append a]
+ C --> D[Read n: append n]
+ D --> E[Read a: already seen]
+ E --> F[Read n: already seen]
+ F --> G[Read a: already seen]
+ G --> H[Return ban]

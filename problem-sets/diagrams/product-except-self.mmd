@@ -1,0 +1,5 @@
+flowchart TD
+ A["Input: -1, 1, 0, -3, 3"] --> B["At the zero position:<br/>left product = -1<br/>right product = -9"]
+ B --> C["Excluded zero:<br/>answer = 9"]
+ C --> D["Every other position<br/>still includes that zero:<br/>answer = 0"]
+ D --> E["Result: 0, 0, 9, 0, 0<br/>No division"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Counts by key: 2, 1, 0, 2"] --> B["Prefix before each key: 0, 2, 3, 3"]
+ B --> C["Intervals: [0,2), [2,3), [3,3), [3,5)"]
+ C --> D["Forward scan: earlier equal input arrives first"]
+ D --> E["Write its original index at next[key]"]
+ E --> F["Advance only that key cursor"]
+ F --> G["Every slot filled once; earlier equal record stays first"]

@@ -1,0 +1,4 @@
+flowchart TD
+  A[Carry the running state down] --> B[Update it with this node]
+  B --> C[Read it at the leaf]
+  C --> D[Never return a value upward]

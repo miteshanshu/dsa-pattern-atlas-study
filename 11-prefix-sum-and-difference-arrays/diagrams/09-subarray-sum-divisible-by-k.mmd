@@ -1,0 +1,5 @@
+flowchart TD
+ A["Map: remainder 0 seen once"] --> B
+ B["Add the next value, fold the prefix mod k"] --> C
+ C["Each earlier equal remainder closes one run"] --> D
+ D["Then record the remainder count"]

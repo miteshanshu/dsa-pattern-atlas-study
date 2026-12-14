@@ -1,0 +1,5 @@
+flowchart TD
+  A[The minimum depth is the shortest root to leaf path] --> B[A leaf is a node with no children]
+  B --> C[A node with one child is not a leaf]
+  C --> D[So the recursion must follow the only child]
+  D --> E[A queue meets the nearest leaf first]

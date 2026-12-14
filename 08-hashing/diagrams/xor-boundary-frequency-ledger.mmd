@@ -1,0 +1,5 @@
+flowchart TD
+ A["Values are 7, 7, 7<br/>Target is 7; seed 0 occurs once"] --> B["End 1: prefix 7 needs 0<br/>Add 1; answer 1"]
+ B --> C["End 2: prefix 0 needs 7<br/>Add 1; answer 2"]
+ C --> D["End 3: prefix 7 needs 0<br/>Two earlier zeros: add 2"]
+ D --> E["Answer is 4<br/>A set would lose one start"]

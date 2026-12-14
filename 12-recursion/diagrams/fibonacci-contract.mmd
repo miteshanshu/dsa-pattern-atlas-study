@@ -1,0 +1,6 @@
+flowchart TD
+ A["Reject n below 0 or above the limit"] --> B
+ B["Base cases for n below 2"] --> C
+ C["Check the table before the calls"] --> D
+ D["Two calls on smaller inputs"] --> E
+ E["Store the sum, then return it"]

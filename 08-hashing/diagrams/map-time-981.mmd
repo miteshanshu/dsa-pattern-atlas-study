@@ -1,0 +1,5 @@
+flowchart TD
+ A["foo history: 1:bar, 4:bar2<br/>Query timestamp three"] --> B["Search first time above three<br/>Interval indices zero to two"]
+ B --> C["Mid one has time four<br/>Move high to one"]
+ C --> D["Mid zero has time one<br/>Move low to one"]
+ D --> E["Boundary one, return index zero<br/>Answer bar"]

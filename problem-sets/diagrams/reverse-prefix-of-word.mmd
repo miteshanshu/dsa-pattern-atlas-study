@@ -1,0 +1,4 @@
+flowchart TD
+ A["word abcdefd; query d<br/>First d is at index 3<br/>Suffix e,f,d must stay ordered"] --> B["Copy characters, swap 0 and 3<br/>d,b,c,a,e,f,d<br/>left 1, right 2"]
+ B --> C["Swap 1 and 2<br/>d,c,b,a,e,f,d<br/>Boundaries cross"]
+ C --> D["Construct result dcbaefd<br/>Original String still abcdefd<br/>Character copies count as storage"]

@@ -1,0 +1,8 @@
+flowchart TD
+ A["777 LR movement"] --> B["Keep token order
+Check permitted direction"]
+ B --> C["Replay legal swaps for small inputs"]
+ C --> D["583 deletion-only equality"]
+ D --> E["Keep equal final units
+Otherwise compare both deletions"]
+ E --> F["Validate cost and retained subsequence"]

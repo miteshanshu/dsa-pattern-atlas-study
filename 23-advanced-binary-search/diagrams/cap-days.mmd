@@ -1,0 +1,8 @@
+graph TD
+    A[Walk the packages] --> B[Add to the day load]
+    B --> C{Would it overflow?}
+    C -->|no| D[Keep it in this day]
+    C -->|yes| E[Close the day, start a new one]
+    D --> F[Next package]
+    E --> F
+    F --> G[Count the days]

@@ -1,0 +1,9 @@
+flowchart TD
+ A["Same ORIGINAL range<br/>[4,1,4,0,3,4], pivot/threshold 4"]
+ A --> B["OPTION binary<br/>[3,1,0 | 4,4,4]<br/>absolute boundary 4"]
+ A --> C["OR pivot-final<br/>[1,0,3 | 4 | 4,4]<br/>fixed absolute index 4"]
+ A --> D["OR Hoare<br/>[4,1,3,0 | 4,4]<br/>absolute split 5"]
+ A --> E["OR stable rotation<br/>[1,0,3 | 4,4,4]<br/>boundary 4, five shifts"]
+ B ~~~ C
+ C ~~~ D
+ D ~~~ E

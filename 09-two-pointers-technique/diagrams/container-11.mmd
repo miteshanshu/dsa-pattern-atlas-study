@@ -1,0 +1,11 @@
+flowchart TD
+ A[Evaluate current widest remaining pair] --> B[Update best area]
+ B --> C{Left height no greater?}
+ C -->|Yes| D[All nearer partners with left are dominated]
+ C -->|No| E[All nearer partners with right are dominated]
+ D --> F[Increment left]
+ E --> G[Decrement right]
+ F --> H{Two indices remain?}
+ G --> H
+ H -->|Yes| A
+ H -->|No| I[Return best]

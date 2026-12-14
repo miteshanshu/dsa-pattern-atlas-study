@@ -1,0 +1,6 @@
+flowchart TD
+  A[Read right, then node, then left] --> B[The values arrive decreasing]
+  B --> C[So the first visit is the largest]
+  C --> D[A count gives a position from the top]
+  D --> E[A running total gives sums of larger values]
+  E --> F[The shape decides the cost]

@@ -1,0 +1,5 @@
+flowchart TD
+ A["Official example: 5, 4, -1, 7, 8"] --> B["Ending sums: 5,9,8,15,23"]
+ B --> C["The negative -1 stays inside the best range"]
+ C --> D["Dropping every negative would break contiguity"]
+ D --> E["Best range is 0..5, sum 23"]

@@ -1,0 +1,6 @@
+flowchart TD
+ A[Matched prefix ababa has length five] --> B[Next text b differs from pattern c]
+ B --> C[Longest proper border is aba of length three]
+ C --> D[Keep text position and retry pattern position three]
+ D --> E[Text b now matches pattern b]
+ E --> F[Matched length becomes four]

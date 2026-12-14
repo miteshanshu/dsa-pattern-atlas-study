@@ -1,0 +1,7 @@
+flowchart TD
+ A["Boundary 0"] -->|abc| B["Boundary 3: dead end"]
+ A -->|ab| C["Boundary 2"]
+ C -->|cd| D["Boundary 4"]
+ D --> E["previous 4 is 2: collect cd"]
+ E --> F["previous 2 is 0: collect ab"]
+ F --> G["Reverse collected words: ab, cd"]

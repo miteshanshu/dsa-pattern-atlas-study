@@ -1,0 +1,6 @@
+flowchart TD
+ A["Call for one cell"] --> B
+ B["Outside, blocked or seen: return"] --> C
+ C["Mark the cell as seen"] --> D
+ D["Call for the four neighbours"] --> E
+ E["Add up or keep what they return"]

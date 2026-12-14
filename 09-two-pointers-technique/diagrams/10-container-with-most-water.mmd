@@ -1,0 +1,11 @@
+flowchart TD
+ A["Pair score: width times shorter height"] --> B["Record widest surviving pair"]
+ B --> C{"Which endpoint is no taller?"}
+ C -->|Left| D["Every nearer partner of left is bounded"]
+ C -->|Right| E["Every nearer partner of right is bounded"]
+ D --> F["Retire left; keep saved best"]
+ E --> G["Retire right; keep saved best"]
+ F --> H{"Distinct active pair remains?"}
+ G --> H
+ H -->|Yes| B
+ H -->|No| I["All pairs measured or bounded"]

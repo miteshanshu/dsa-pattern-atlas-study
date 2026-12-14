@@ -1,0 +1,8 @@
+flowchart TD
+ A[Choose a start] --> B[Reset required counts]
+ B --> C[Extend one token]
+ C --> D[Check every required multiplicity]
+ D --> E{Covered}
+ E -->|no| C
+ E -->|yes| F[Keep first cover for this start]
+ F --> G[Try next start]

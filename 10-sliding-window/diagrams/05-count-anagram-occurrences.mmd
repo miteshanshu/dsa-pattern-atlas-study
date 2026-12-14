@@ -1,0 +1,6 @@
+flowchart TD
+ A["Pattern aab needs two a and one b"] --> B["Only width three can match"]
+ B --> C["aba has equal multiplicities"]
+ C --> D["abb has the same set but wrong counts"]
+ D --> E["Slide by one: remove left, add right"]
+ E --> F["Query all differences zero"]

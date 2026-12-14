@@ -1,0 +1,6 @@
+flowchart TD
+ A["Input 0,1,1<br/>Required result 1,1,0"] --> B["Only slots 0 and 2 differ<br/>Any array-slot solution needs at least 2 writes"]
+ B --> C["Overwrite: slot 0 becomes 1<br/>Slot 1 already equals 1, skip it<br/>Suffix slot 2 becomes 0"]
+ C --> D["Exactly 2 changed-slot writes<br/>Every destination is visited once"]
+ D -. "Different cost" .-> E["Swap frontier does 2 swaps<br/>4 slot writes, including an intermediate zero<br/>Still linear and stable for nonzeros"]
+ E --> F["More comparisons can save writes<br/>No claim of globally fewest operations<br/>Literal zero labels have no identity"]

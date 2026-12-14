@@ -1,0 +1,7 @@
+flowchart TD
+    A["Scan route"] --> B["Each cell read once"]
+    B --> C["Each cell turned once"]
+    C --> D["Queue route"]
+    D --> E["Frontier is one ring"]
+    E --> F["Recursion route"]
+    F --> G["Frontier is one line"]

@@ -1,0 +1,5 @@
+flowchart TD
+  A[Start at the root, not a left child] --> B[Go down, remembering the side]
+  B --> C[A node with no children is a leaf]
+  C --> D[Add it only when it came from the left]
+  D --> E[Otherwise add nothing and keep walking]

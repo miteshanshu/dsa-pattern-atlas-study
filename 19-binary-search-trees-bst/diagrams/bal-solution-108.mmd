@@ -1,0 +1,5 @@
+flowchart TD
+  A[Take the range low to high] --> B{Low above high}
+  B -->|yes| C[Return nothing]
+  B -->|no| D[Take the middle value as the node]
+  D --> E[Recurse on both halves]

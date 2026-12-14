@@ -1,0 +1,7 @@
+flowchart TD
+ A["Three references per step"]
+ A --> B["prev holds the reversed part"]
+ B --> C["curr is the first unreversed"]
+ C --> D["next is saved before the write"]
+ D --> E["Stop when curr is empty"]
+ E --> F["Splice a segment with two writes"]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Input: 4, 2, 3, 2<br/>Consume first 4"] --> B["Consumed: 4<br/>Unread: 2, 3, 2"]
+ B --> C["Insert 2<br/>Consumed: 2, 4"]
+ C --> D["Insert 3<br/>Consumed: 2, 3, 4"]
+ D --> E["Insert later 2 after earlier 2<br/>Consumed: 2, 2, 3, 4"]
+ E --> F["No unread values<br/>Whole sequence sorted"]
+ B -.-> G["Prefix positions may change<br/>These are not final minima"]

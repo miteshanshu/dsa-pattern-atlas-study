@@ -1,0 +1,6 @@
+flowchart TD
+ A["width 2: accept 0"] --> B["count 1: warm-up, no complete window"]
+ B --> C["accept 4: range 0 to 2"]
+ C --> D["Complete window, no negative: index -1, value 0"]
+ D --> E["accept -7: range 1 to 3"]
+ E --> F["Stable answer: index 2, value -7"]

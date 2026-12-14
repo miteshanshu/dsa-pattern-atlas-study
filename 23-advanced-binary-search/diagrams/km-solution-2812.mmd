@@ -1,0 +1,7 @@
+graph TD
+    A[Grid with thieves] --> B[Spread from thieves]
+    B --> C[Guess a safeness]
+    C --> D[Walk the safe cells]
+    D --> E{Corner reached?}
+    E -->|yes| F[Search higher]
+    E -->|no| G[Search lower]

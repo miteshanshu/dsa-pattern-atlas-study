@@ -1,0 +1,10 @@
+graph TD
+    A[Books, readers] --> B[Floor: heaviest book]
+    B --> C[Ceiling: total pages]
+    C --> D[Test the middle limit]
+    D --> E[Scan counts readers]
+    E --> F{Readers within budget?}
+    F -->|yes| G[Keep it, search below]
+    F -->|no| H[Search above]
+    G --> I[Smallest limit that fits]
+    H --> I

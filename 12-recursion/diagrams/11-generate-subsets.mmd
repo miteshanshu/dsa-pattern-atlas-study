@@ -1,0 +1,6 @@
+flowchart TD
+ A["Call for the item at i"] --> B
+ B["No items left: record"] --> C
+ C["May the item be included?"] --> D
+ D["Yes: include, call, take it out"] --> E
+ E["Exclude it and call for the next"]

@@ -1,0 +1,14 @@
+%%{init: {"themeVariables":{"fontSize":"24px"},"flowchart":{"padding":24,"wrappingWidth":320}}}%%
+flowchart TD
+ A["Target 9 in -1,0,3,5,9,12
+Candidates 0 through 5"] --> B["Half-open 0,6
+center 3 stores 5
+left becomes 4"]
+ B --> C["Half-open 4,6
+center 5 stores 12
+right becomes 5"]
+ C --> D["Half-open 4,5
+center 4 stores 9
+Return 4"]
+ D --> E["Original index preserved
+No sorting or mutation"]

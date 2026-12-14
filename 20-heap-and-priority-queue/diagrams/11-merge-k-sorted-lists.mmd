@@ -1,0 +1,6 @@
+flowchart TD
+  A[Each list is already sorted] --> B[The smallest untaken value is a list front]
+  B --> C[Keep every front in a min heap]
+  C --> D[Take the root and move that list on]
+  D --> E[One heap step per value]
+  E --> F[The merged run comes out in order]

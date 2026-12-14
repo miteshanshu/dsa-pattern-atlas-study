@@ -1,0 +1,6 @@
+flowchart TD
+ A["Nine by nine grid"] --> B["Find the first empty cell"]
+ B --> C["Test a digit against row, column and box"]
+ C --> D["Place it and go deeper"]
+ D --> E["Undo when the branch dies"]
+ E --> F["A full grid ends the search"]

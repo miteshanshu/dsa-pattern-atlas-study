@@ -1,0 +1,6 @@
+flowchart TD
+ A["State: range left to right, k boxes waiting"] --> B
+ B["Join equal neighbors at the start into one run"] --> C
+ C["Option 1: remove the run now"] --> D
+ D["Option 2: clear the boxes before a later equal box"] --> E
+ E["Store the best score for the state"]

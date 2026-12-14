@@ -1,0 +1,6 @@
+flowchart TD
+ A["Letters of the words and the result"] --> B["Work from the rightmost column"]
+ B --> C["Assign a digit to each letter of the column"]
+ C --> D["Add the column with the carry"]
+ D --> E["A wrong column is refused at once"]
+ E --> F["The last carry must be zero"]

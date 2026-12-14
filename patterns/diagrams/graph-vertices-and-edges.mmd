@@ -1,0 +1,9 @@
+flowchart TD
+A["Clue: things joined in pairs"] --> B["Vertices as labels"]
+A --> C["Edges as pairs"]
+C --> D{"Directed?"}
+D -->|"no"| E["One degree per vertex"]
+D -->|"yes"| F["Out degree and in degree"]
+E --> G["Self-loop adds two"]
+E --> H["Degrees sum to twice the edges"]
+F --> I["Each column sums to the edges"]

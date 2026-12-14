@@ -1,0 +1,7 @@
+flowchart TD
+ A["Original contiguous range, nonnegative values"] --> B
+ B["Add next value to a long sum"] --> C
+ C["While nonempty and sufficient, record candidate"] --> D
+ D["Retire left start only after recording"] --> E
+ E["Stop shrink when remaining sum is insufficient"] --> F
+ F["Return shortest range, earliest equal start"]

@@ -1,0 +1,6 @@
+flowchart TD
+  A[Inorder needs no stack if the tree lends space] --> B[A node with no left child is read at once]
+  B --> C[Otherwise find the rightmost node of its left subtree]
+  C --> D[Point that node's empty right reference at the current one]
+  D --> E[Walk left, and later follow the thread back]
+  E --> F[Give the reference back before reading the node]

@@ -1,0 +1,7 @@
+flowchart TD
+ A["Ask whether a fixed length is feasible"] --> B
+ B["A valid range contains shorter valid ranges"] --> C
+ C["Feasible lengths form a prefix"] --> D
+ D["Test candidate with fixed-width counts"] --> E
+ E["Binary search maximum feasible length"] --> F
+ F["Run earliest feasible scan for witness"]

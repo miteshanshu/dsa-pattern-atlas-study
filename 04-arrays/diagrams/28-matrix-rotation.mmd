@@ -1,0 +1,8 @@
+flowchart TD
+ A["Source r,c"] --> B["Clockwise: c,n-1-r"]
+ B --> C["First choose ownership"]
+ C --> D["Same square: validate rows"]
+ D --> E["Transpose, then reverse rows"]
+ E --> F["Alternative: four-cell layers"]
+ F --> G["Fresh output allowed? Copy coordinates"]
+ G --> H["Only equality? Compare four maps"]

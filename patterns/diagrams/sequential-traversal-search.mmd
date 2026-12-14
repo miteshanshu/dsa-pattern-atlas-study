@@ -1,0 +1,11 @@
+flowchart TD
+ A["Start: processed region is empty"] --> H{"More values?"}
+ H -->|Yes| B["Read next value"]
+ H -->|No| I["Return collected answer or absence"]
+ B --> C{"Does it match?"}
+ C -->|No| D["Extend proved region"]
+ C -->|Yes| E{"Required result?"}
+ E -->|First in this direction| F["Return current position"]
+ E -->|All or count| G["Record contribution"]
+ G --> D
+ D --> H

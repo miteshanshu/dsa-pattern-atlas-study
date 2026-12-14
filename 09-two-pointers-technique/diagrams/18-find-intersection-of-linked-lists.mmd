@@ -1,0 +1,8 @@
+flowchart TD
+ A[Two finite chains with stable links] --> B[Compare current references]
+ B --> C{Same object or both null?}
+ C -->|yes| D[Return that reference]
+ C -->|no| E[Update both cursors once]
+ E --> F[Non-null follows next
+Null jumps to other original head]
+ F --> B

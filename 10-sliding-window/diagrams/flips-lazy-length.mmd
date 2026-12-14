@@ -1,0 +1,7 @@
+flowchart TB
+A["Input 1,1,0,0 with budget 0"] --> B["First two values establish feasible width 2"]
+B --> C["Each zero shifts left once; width stays 2"]
+C --> D["Final conceptual range [2,4) is invalid"]
+D --> E["Return length 2 only"]
+B --> F["Actual witness remains [0,2)"]
+E ~~~ F

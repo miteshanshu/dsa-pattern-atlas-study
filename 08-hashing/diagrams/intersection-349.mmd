@@ -1,0 +1,6 @@
+flowchart TB
+ A["nums 1:1,2,2,1<br/>nums 2:2,2"] --> B["Store shorter input<br/>set 2"]
+ B --> C["Scan 1:absent"]
+ C --> D["Scan 2:remove success<br/>answer 2"]
+ D --> E["Repeated 2:no eligibility<br/>last 1:absent"]
+ E --> F["Return 2 once"]

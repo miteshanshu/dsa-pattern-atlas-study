@@ -1,0 +1,6 @@
+graph TD
+    A[Floor: divisor one] --> B[Ceiling: largest element]
+    B --> C{Budget below the count?}
+    C -->|yes| D[Answer minus one]
+    C -->|no| E[Search the divisors]
+    E --> F[The smallest that fits]

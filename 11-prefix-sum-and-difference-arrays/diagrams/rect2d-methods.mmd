@@ -1,0 +1,6 @@
+flowchart TD
+ A["One question: scan its cells"] --> B
+ B["Many questions: build once"] --> C
+ C["Each query: four reads"] --> D
+ D["Updates: rebuild or pick another structure"] --> E
+ E["No subtraction, no table"]

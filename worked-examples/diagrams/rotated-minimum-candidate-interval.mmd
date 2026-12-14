@@ -1,0 +1,7 @@
+flowchart TD
+ N0["Start: indices 0 to 6"] --> N1
+ N1["7 exceeds 2: keep 4 to 6"] --> N2
+ N2["1 is less than 2: keep 4 to 5"] --> N3
+ N3["0 is less than 1: keep 4 to 4"] --> N4
+ N4["Stop at one candidate; return 0"] --> N5
+ N5["No array value was changed"]

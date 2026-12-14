@@ -1,0 +1,12 @@
+flowchart TB
+ subgraph L["Latest positions after abba"]
+ a["a at 3, b at 2<br/>left boundary 2"]
+ end
+ subgraph F["Live frequencies after abba"]
+ b["b count 1, a count 1<br/>range indices 2 through 3"]
+ end
+ subgraph X["After more unique input"]
+ c["History may retain expired keys<br/>live map must remove zero keys"]
+ end
+ L ~~~ F
+ F ~~~ X

@@ -1,0 +1,8 @@
+flowchart TD
+    A[Table of n squared cells] --> B[Edge lookup: one cell]
+    A --> C[Add an edge: one assignment]
+    A --> D[Walk neighbours: one row, n cells]
+    A --> E[Space: n squared whatever the edges]
+    B --> F[Dense graphs suit it]
+    E --> G[Sparse graphs do not]
+    D --> G

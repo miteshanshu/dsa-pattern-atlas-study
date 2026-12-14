@@ -1,0 +1,7 @@
+flowchart TD
+ A["139 Word Break"] --> B["Only whole-word edges"]
+ B --> C["OR over reachable boundaries"]
+ D["2707 Extra Characters"] --> E["Word edges plus one-character skips"]
+ E --> F["Minimum remaining uncovered cost"]
+ C --> G["Cost zero must agree with full coverage"]
+ F --> G

@@ -1,0 +1,5 @@
+flowchart TD
+ A["fit is yes up to an edge, no after it"] --> B
+ B["Invariant: lo fits, answer is at most hi"] --> C
+ C["Yes: lo becomes mid. No: hi becomes mid minus 1"] --> D
+ D["The gap shrinks until lo equals hi"]
